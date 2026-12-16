@@ -1,0 +1,9 @@
+tested 35 passed 35 left 0 counts 35 0 0 0 mean calls 19.71 mean CPU 785.86us CPU 0.0275
+tested 224 passed 219 left 5 counts 183 31 5 0 mean calls 42.05 mean CPU 1777.01us CPU 0.3980
+tested 5 passed 0 left 5 counts 0 0 0 0 mean calls 402.00 mean CPU 19554.80us CPU 0.0978
+tested 1374 passed 1285 left 89 counts 870 372 43 0 mean calls 60.92 mean CPU 2451.06us CPU 3.3678
+tested 89 passed 1 left 88 counts 0 0 1 0 mean calls 398.67 mean CPU 16600.11us CPU 1.4774
+tested 1 passed 1 left 0 counts 1 0 0 0 mean calls 17.00 mean CPU 859.00us CPU 0.0009
+tested 7257 passed 5813 left 1444 counts 3250 2109 454 0 mean calls 99.42 mean CPU 3552.57us CPU 25.7810
+tested 1444 passed 7 left 1437 counts 0 0 7 0 mean calls 397.26 mean CPU 14497.75us CPU 20.9347
+tested 20768 passed 8983 left 11785 counts 822 6532 1629 0 mean calls 195.87 mean CPU 5374.91us CPU 111.6262

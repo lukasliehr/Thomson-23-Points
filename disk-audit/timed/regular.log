@@ -1,0 +1,21 @@
+PASS 1043 lower 203.93677773502 pairnodes 30885 facenodes 470140 cpu 0.408
+PASS 1205 lower 203.940458160547 pairnodes 25594 facenodes 357960 cpu 0.197
+PASS 1240 lower 203.930530613795 pairnodes 30651 facenodes 683794 cpu 0.58
+PASS 145 lower 203.939828730863 pairnodes 25278 facenodes 363344 cpu 0.202
+PASS 147 lower 203.935800551218 pairnodes 31567 facenodes 500620 cpu 0.455
+PASS 1705 lower 203.931527037417 pairnodes 30849 facenodes 634560 cpu 0.565
+PASS 1707 lower 203.93179187489 pairnodes 32639 facenodes 658926 cpu 0.698
+PASS 175 lower 203.935458502793 pairnodes 25478 facenodes 408184 cpu 0.357
+PASS 188 lower 203.932436432455 pairnodes 30929 facenodes 558958 cpu 0.513
+PASS 190 lower 203.930595652125 pairnodes 32627 facenodes 768408 cpu 0.682
+PASS 202 lower 203.933476887513 pairnodes 26980 facenodes 722734 cpu 0.457
+PASS 273 lower 203.935314199999 pairnodes 24824 facenodes 419134 cpu 0.238
+PASS 806 lower 203.934216475487 pairnodes 25648 facenodes 801608 cpu 0.515
+PASS 822 lower 203.935812059779 pairnodes 25208 facenodes 504780 cpu 0.299
+PASS 972 lower 203.930930246774 pairnodes 31749 facenodes 778770 cpu 1.143
+PASS tree 1037 leaves 13 nodes 8152251 lower 203.930322829099 cpu 7.0
+PASS tree 1078 leaves 9 nodes 6619671 lower 203.930331549185 cpu 5.758
+PASS tree 139 leaves 14 nodes 10189278 lower 203.93026584453 cpu 8.898
+PASS tree 268 leaves 4 nodes 2694764 lower 203.930701754102 cpu 2.291
+PASS tree 820 leaves 4 nodes 2508882 lower 203.930500489998 cpu 2.175
+covered 20 remaining [129, 130, 142, 486, 600, 744, 800, 821, 1044, 1049, 1052, 1068, 1069, 1072, 1075, 1076, 1077, 1081]

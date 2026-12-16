@@ -1,0 +1,3 @@
+tested 83280 passed 82854 left 426 counts 81513 1199 142 mean calls 8.36 mean CPU 269.31us CPU 22.4285
+tested 83280 passed 82809 left 471 counts 81373 1281 155 mean calls 8.51 mean CPU 268.08us CPU 22.3257
+tested 83280 passed 82598 left 682 counts 81069 1320 209 mean calls 9.19 mean CPU 288.24us CPU 24.0049

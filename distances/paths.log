@@ -1,0 +1,10 @@
+No third label on tested arc at distance 4 upper -87/1000
+No third label on tested arc at distance 5 upper -451/1000
+No third label on tested arc at distance 6 upper -441/500
+No graph distance above six
+t>=-259/1000 w=105 l=105 r=530 tilt=0 pass nodes=7825 depth=55
+t>=-690/1000 w=-259 l=-259 r=105 tilt=0 pass nodes=3261 depth=40
+t>=-950/1000 w=-690 l=-690 r=-259 tilt=0 pass nodes=12009 depth=27
+t>=0/1000 w=460 l=460 r=808 tilt=550 pass nodes=21011 depth=48
+t>=0/1000 w=460 l=105 r=530 tilt=0 pass nodes=271 depth=23
+t>=0/1000 w=105 l=105 r=530 tilt=-550 pass nodes=521 depth=31

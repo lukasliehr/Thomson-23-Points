@@ -1,0 +1,2 @@
+./bands6exact -m4c4g 23 1/24 
+48240 triangulations written to stdout; cpu=14.96 sec

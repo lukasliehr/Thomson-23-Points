@@ -1,0 +1,21 @@
+tested 747 passed 317 left 430 visited 15287 positive leaves 1251 mean calls 2117.32 mean CPU 85048.18us CPU 63.5310
+tested 747 passed 229 left 518 visited 17356 positive leaves 907 mean calls 2453.71 mean CPU 101686.85us CPU 75.9601
+tested 747 passed 148 left 599 visited 19369 positive leaves 643 mean calls 2851.06 mean CPU 117656.08us CPU 87.8891
+tested 747 passed 175 left 572 visited 18622 positive leaves 705 mean calls 2733.81 mean CPU 116803.98us CPU 87.2526
+tested 747 passed 159 left 588 visited 18949 positive leaves 616 mean calls 2758.64 mean CPU 112924.28us CPU 84.3544
+tested 747 passed 290 left 457 visited 15890 positive leaves 1122 mean calls 2237.36 mean CPU 90937.82us CPU 67.9305
+tested 747 passed 275 left 472 visited 16093 positive leaves 1007 mean calls 2258.71 mean CPU 86924.51us CPU 64.9326
+tested 747 passed 280 left 467 visited 16186 positive leaves 1122 mean calls 2277.70 mean CPU 90191.65us CPU 67.3732
+tested 747 passed 222 left 525 visited 17479 positive leaves 853 mean calls 2499.29 mean CPU 90893.06us CPU 67.8971
+tested 747 passed 221 left 526 visited 17718 positive leaves 958 mean calls 2492.85 mean CPU 99909.43us CPU 74.6323
+tested 747 passed 334 left 413 visited 14682 positive leaves 1215 mean calls 2082.65 mean CPU 82971.25us CPU 61.9795
+tested 747 passed 266 left 481 visited 16493 positive leaves 1047 mean calls 2334.21 mean CPU 94027.67us CPU 70.2387
+tested 747 passed 358 left 389 visited 13675 positive leaves 1093 mean calls 1922.52 mean CPU 75895.48us CPU 56.6939
+tested 747 passed 366 left 381 visited 13890 positive leaves 1320 mean calls 1914.78 mean CPU 75696.59us CPU 56.5454
+tested 747 passed 331 left 416 visited 14706 positive leaves 1171 mean calls 2051.52 mean CPU 78327.90us CPU 58.5109
+tested 747 passed 321 left 426 visited 14978 positive leaves 1152 mean calls 2082.94 mean CPU 78414.36us CPU 58.5755
+c078f62657752b5fa5afda8a2bcf6ddf77903953b60661a012042a02983fe699  sparse/original
+47d820d223a0554fb87503248c096d5dd45c8c6b7b03837a660fefdf9fa8001a  sparse/remaining.g6
+ 11952 sparse/original
+  7660 sparse/remaining.g6
+ 19612 total

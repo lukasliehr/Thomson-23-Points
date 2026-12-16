@@ -1,0 +1,48 @@
+PASS arc, inclination, empty triangles and hinge lower bound
+mode 0 t>=.193 pass nodes=352215 depth=97
+mode 1 t>=.498 pass nodes=2325 depth=45
+  radial checks S 3
+  radial checks D 22
+  radial checks X 21
+  radial checks Y 21
+cycle 5 mean 31/40 raw 203.9328547880057
+SSD scale 46 magnitude 0.29062305204506345
+SSD boxes 87 loss 0.0
+SXX scale 46 magnitude 1.438119423915893
+SXX boxes 2181 loss 0.0
+DXX scale 46 magnitude 2.1573129649176224
+DXX boxes 6567 loss 0.0
+XXY scale 46 magnitude 7.3773512853992855
+XXY boxes 3257 loss 0.0
+YYY scale 46 magnitude 1.0420597564667702
+YYY boxes 1269 loss 0.0
+SDD scale 46 magnitude 0.33343794100937885
+SDD boxes 67 loss 0.0
+bound 203.9328547880057
+PASS every cycle of 5 distinct labels has mean product below 31/40
+  radial checks S 3
+  radial checks D 21
+  radial checks X 21
+  radial checks Y 21
+  radial checks E 21
+cycle 6 mean 783/1000 raw 203.93031368793126
+SSD scale 46 magnitude 0.06455512738369862
+SSD boxes 55 loss 0.0
+SXX scale 46 magnitude 3.106057238126212
+SXX boxes 7179 loss 0.0
+DXX scale 46 magnitude 0.9832047263503085
+DXX boxes 3569 loss 0.0
+XXY scale 46 magnitude 12.006171183239744
+XXY boxes 3797 loss 0.0
+YYY scale 46 magnitude 1.3010262772612435
+YYY boxes 4925 loss 0.0
+SDE scale 46 magnitude 2.9203599188494564
+SDE boxes 345 loss 0.0
+DDD scale 46 magnitude 0.1285049794026918
+DDD boxes 15 loss 0.0
+EXX scale 46 magnitude 23.182549411875613
+EXX boxes 833 loss 0.0
+bound 203.93031368793126
+PASS every cycle of 6 distinct labels has mean product below 783/1000
+mode 0 cycle mean <.783 t>=.105 pass nodes=24392561 depth=62
+mode 1 cycle mean <.775 t>=.460 pass nodes=2675639 depth=62

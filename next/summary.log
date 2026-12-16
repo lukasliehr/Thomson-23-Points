@@ -1,0 +1,29 @@
+all19 1788526 8745 35 0 0 CPU 100.6162
+all20 8051023 26063 224 0 0 CPU 447.7552
+all21 36356611 249840 1579 3 0 CPU 2054.7149
+order22_b4 57958 45364 7257 430 76 CPU 120.0823
+order22_b5 162528 90347 3433 7 0 CPU 75.0774
+order22_b6 496855 183767 2021 0 0 CPU 97.5779
+sample22 651692 7299 9 0 0 CPU 36.2537
+  tails [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] by defect {}
+order23_b4 123052 79459 20768 11785 8746 8439 8439 CPU 553.5679
+order23_b5 371850 157763 16776 6086 3766 3515 3513 CPU 370.1775
+order23_b6 1202472 326086 15649 4025 2449 2232 CPU 402.569
+sample23 2784271 15048 137 35 26 25 CPU 152.4201
+  tails [0, 0, 0, 0, 0, 1, 1, 0, 0, 13, 0, 0, 0, 9, 1, 0] by defect {6: 10, 7: 12, 8: 3}
+trees31 11952 7660 CPU 1104.2968
+trees6 2232 1109 CPU 174.7035
+sites0 187 117 CPU 59.3644
+sites1 184 64 CPU 48.1488
+fixed22 3040 371 CPU 18.8086
+extra low-defect closures from deeper pilot 22
+one-insertion sites 181 distinct cores 32
+full strata 48610875 additional high defect sample 3428866
+residual at order 23 through defect 6 including deeper trials 8746
+sample d>6 15 after deeper 4
+extrapolated workload model CPU seconds 56195.3 CPU hours 15.61
+projected difficult cases before extra subtree runs 12767
+8 effective cores, seconds per residual 49.74
+16 effective cores, seconds per residual 103.88
+24 effective cores, seconds per residual 158.02
+32 effective cores, seconds per residual 212.16

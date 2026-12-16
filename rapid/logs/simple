@@ -1,0 +1,22 @@
+checked simple 250 28.71
+checked simple 500 59.31
+checked simple 750 88.42
+checked simple 1000 118.6
+checked simple 1250 148.45
+checked simple 1500 176.47
+checked simple 1750 205.46
+checked simple 2000 233.42
+checked simple 2250 262.1
+checked simple 2500 290.74
+checked simple 2750 320.07
+checked simple 3000 348.28
+checked simple 3250 376.73
+checked simple 3500 403.86
+checked simple 3750 430.35
+checked simple 4000 457.51
+checked simple 4250 484.85
+checked simple 4500 511.22
+checked simple 4750 542.73
+checked simple 5000 574.96
+proved s 3cd8a9ecf979c11650c3f512c26f49031934ef97f59ab1f64ecf41983ed61cec 5214 2777187352 0.0001307540011899 634.04012 0
+PASS simple 5214 leaves 5214 least 0.0001307540011898921 fallback count 0 CPU 634.0401

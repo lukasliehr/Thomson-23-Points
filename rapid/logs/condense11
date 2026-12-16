@@ -1,0 +1,10 @@
+trees 2 leaves 892
+leaves 100 /  892 CPU 30.247
+leaves 200 /  892 CPU 57.121
+leaves 300 /  892 CPU 80.365
+leaves 400 /  892 CPU 107.167
+leaves 500 /  892 CPU 130.709
+leaves 600 /  892 CPU 156.109
+leaves 700 /  892 CPU 184.671
+leaves 800 /  892 CPU 212.948
+done Counter({0: 891, 1: 1}) 239.215

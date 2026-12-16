@@ -1,0 +1,7 @@
+* text=auto
+*.g6 -text
+*.xz binary
+*.gz binary
+*.bin binary
+*.jsonl -text
+*.table binary

@@ -1,0 +1,124 @@
+PASS spoke > .68, rim < .56, all edge products > .3122
+PASS pole gain [0.03629900000000000000000000 +/- 3.70e-28] boxes 14649
+PASS outer gain [-0.02184600000000000000000000 +/- 1.40e-28] boxes 27753
+type 0 edge 1 pieces 3
+type 1 edge 0 pieces 15
+type 2 edge 1 pieces 6
+type 3 edge 1 pieces 8
+type 4 edge 1 pieces 6
+type 4 edge 0 pieces 9
+type 5 edge 1 pieces 6
+type 5 edge 0 pieces 7
+Bound 20393398378234889761887/100000000000000000000 excess 0.003793119348897619
+PASS degree-three vertex excluded using order 6 and integer bound in 1e-12 units 203933983782348
+r1.json
+nonedge panels 25
+face 000 passed 5045
+face 001 passed 14003
+face 002 passed 13127
+face 011 passed 28209
+face 012 passed 21611
+face 022 passed 13551
+face 111 passed 4511
+face 112 passed 7275
+face 122 passed 5211
+face 222 passed 1457
+PASS boxes 114000 CPU 0.067612
+affine lower estimate of excess (millionths) -138933 9604 10533
+r2.json
+nonedge panels 24
+face 000 passed 2431
+face 001 passed 5603
+face 002 passed 5575
+face 011 passed 13653
+face 012 passed 13813
+face 022 passed 15627
+face 111 passed 2205
+face 112 passed 2499
+face 122 passed 1803
+face 222 passed 591
+PASS boxes 63800 CPU 0.036208
+affine lower estimate of excess (millionths) -145589 8228 25253
+r3.json
+nonedge panels 24
+face 000 passed 3023
+face 001 passed 8805
+face 002 passed 5947
+face 011 passed 14985
+face 012 passed 13491
+face 022 passed 20703
+face 111 passed 2585
+face 112 passed 2729
+face 122 passed 1867
+face 222 passed 531
+PASS boxes 74666 CPU 0.042555
+affine lower estimate of excess (millionths) -162582 6371 39668
+largest possible b by number of vertices of degree eight
+0 14
+1 13
+2 11
+3 6
+smallest certified excess, truncated to 1e-12 1023942301
+outstanding before graph filter 171946087 removed 576468935
+charts 129 43 inputs each. Alternative minimum-edge upper bounds [(0.48828125, 6), (0.50390625, 63), (0.515625, 27), (0.52, 1), (0.5283203125, 25), (0.529296875, 2), (0.544921875, 3), (0.545, 1)]
+alternatives requiring weak edge 124 total 128 largest bound 0.545
+all-contact alternatives [(530, 486, 0.545), (2458, 800, 0.544921875), (3822, 130, 0.544921875), (4060, 1049, 0.544921875)]
+alternative edge representatives 7186
+PASS SHA256 of uncompressed charts eb9217b830139003d9c57352127bab6bf25cfa42a600a5f0241dcb7441b96915
+band 0 6 parts 64 input by b [(0, 45), (1, 483), (2, 3693), (3, 21089), (4, 97742), (5, 371850), (6, 1202472)]
+counts 1697374 563308 53193 21897 14962 14187 5396 5391 tail by b [(0, 38), (1, 260), (2, 907), (3, 1448), (4, 1430), (5, 879), (6, 429)]
+cpu 413.36 101.87 551.53 250.35 159.4 147.09 246.14 728.84 sum 2598.576
+band 7 10 parts 144 input by b [(7, 3315879), (8, 7917688), (9, 16455071), (10, 30065170)]
+counts 57753808 2546235 17304 2643 1881 1711 212 212 tail by b [(7, 157), (8, 44), (9, 11)]
+cpu 1255.33 3271.52 656.96 51.98 20.49 18.98 14.88 30.01 sum 5320.157
+band 11 14 parts 192 input by b [(11, 46172184), (12, 32663650), (13, 31481661), (14, 2839683)]
+counts 113157178 725457 123 2 2 2 0 0 tail by b []
+cpu 2509.97 6160.48 101.84 0.23 0.02 0.02 0.01 0.0 sum 8772.563
+total distinct scanned 172608360 already excluded 662273 tail 5603 CPU 16691.3
+direct certificates 5214 left 389
+regular comparisons 20 left 378
+individual masks removed 374 including 125 from the previous 129
+all compact records 24539 leaves 20015055591 boxes minimum excess 1.41369493889e-09 CPU 5769.519
+remaining 4 including candidate
+profiles n4,n7 [((0, 0), 4)]
+PASS graph union 4fecd9e5aafcf5d9ef9d586ecc9313ad84fc8ade1b29668823109664ff66f34f
+common disk 4 cases 58 permanent edges 10 optional 5 per mask depth 6
+common triangular faces 32 outside union 185
+PASS 43 products for all masks. Common quadrilateral diagonal changes from 2-6 to 13-17.
+PASS 32 triangles plus 5 quadrilaterals [([0, 17], [2, 19]), ([2, 6], [13, 17]), ([5, 7], [15, 18]), ([11, 19], [0, 16]), ([14, 21], [1, 20])]
+Every alternative omits 2–6, 0–17, and at least one of 5–7 and 14–21
+candidate mask 0, distinguished bit 1 masks [0, 15, 19, 27]
+number of diagonal changes [(0, 1), (3, 1), (4, 2)]
+common data 35e24c9893c22b16bdcf91771ede66ecc217caad445d1ca4e97e21353be493c1
+530 486 [(0, 2), (5, 7)] [(15, 18), (17, 22)] edges retained 61
+1755 600 [] [] edges retained 63
+2458 800 [(2, 6)] [(13, 17)] edges retained 62
+3822 130 [(0, 2)] [(17, 22)] edges retained 62
+PASS at most two changes in an alternative labeling of every graph, with the same 43 input pairs
+PASS 60 common edges, 36 common faces, three quadrilaterals [{'rim': [2, 13, 6, 17], 'zero': [2, 6], 'one': [13, 17]}, {'rim': [0, 22, 2, 17], 'zero': [0, 2], 'one': [17, 22]}, {'rim': [5, 15, 7, 18], 'zero': [5, 7], 'one': [15, 18]}]
+codes {530: 6, 1755: 0, 2458: 1, 3822: 2}
+37 tested on [(1755, 580598595, 0), (2458, 526400000, 0)]
+38 tested on [(530, 526400000, 0), (1755, 591942365, 6), (3822, 526400000, 0)]
+PASS regular graphs 4 irregular graphs with a verified one-flip neighbor 0
+530 eligible 4 adjacent 0 max independent 2 targets Counter({2458: 2, 3822: 2})
+1755 eligible 12 adjacent 0 max independent 3 targets Counter({2458: 6, 3822: 6})
+2458 eligible 2 adjacent 0 max independent 2 targets Counter({530: 1, 1755: 1})
+3822 eligible 4 adjacent 0 max independent 3 targets Counter({3822: 2, 530: 1, 1755: 1})
+All simultaneous flat facets are quadrilaterals, at most three
+PASS flip constraints 4 keys
+mask 19 queue 2458 closed 907 open after relabeling 156 fraction 49/16384
+mask 15 queue 3822 closed 956 open after relabeling 132 fraction 157/65536
+mask 27 queue 530 closed 1004 open after relabeling 1219 fraction 49869/33554432
+PASS additional subregions 2867 closed leaves on 3 unfinished graphs
+2458 conjunctions 156 orbits 156 forced strong count 11 mass 49/16384
+3822 conjunctions 132 orbits 132 forced strong count 10 mass 157/65536
+530 conjunctions 1219 orbits 628 forced strong count 10 mass 49869/33554432
+PASS alternative disjunction, representatives 916
+PASS unreduced input box admits every remaining mask
+PASS both ordered tests retain exactly the expected masks at the root
+PASS the second labeling admits all alternatives
+PASS the short comparison covers codes 0 and 1, then 0, 2 and 6
+PASS small reference box retains only the candidate [203.930 +/- 5.86e-4]
+PASS reference box disjoint from remaining comparisons
+PASS impossible input near lower endpoints excluded
+PASS audit. See families/open/three.json and families/open/tests.json for the two covers.

@@ -1,0 +1,29 @@
+graphs 1 leaves 666
+leaves 25 of 666 CPU 56.483
+leaves 50 of 666 CPU 115.817
+leaves 75 of 666 CPU 162.072
+leaves 100 of 666 CPU 214.464
+leaves 125 of 666 CPU 263.154
+leaves 150 of 666 CPU 316.451
+leaves 175 of 666 CPU 362.173
+leaves 200 of 666 CPU 419.879
+leaves 225 of 666 CPU 471.258
+leaves 250 of 666 CPU 519.718
+leaves 275 of 666 CPU 561.584
+leaves 300 of 666 CPU 607.141
+leaves 325 of 666 CPU 660.938
+leaves 350 of 666 CPU 718.111
+leaves 375 of 666 CPU 768.75
+leaves 400 of 666 CPU 817.39
+leaves 425 of 666 CPU 866.255
+leaves 450 of 666 CPU 915.194
+leaves 475 of 666 CPU 963.575
+leaves 500 of 666 CPU 1018.476
+leaves 525 of 666 CPU 1073.86
+leaves 550 of 666 CPU 1127.206
+leaves 575 of 666 CPU 1175.939
+leaves 600 of 666 CPU 1221.427
+leaves 625 of 666 CPU 1269.132
+leaves 650 of 666 CPU 1318.68
+proved 1846 7b5a3175b1cdfaff37bf3d7d9cd0c5b0f10c712982a317555aaa14ebb4380328 666 603076691 3.256195866719e-06 1349.994888
+PASS records 1 leaves 666 face and pair boxes 588180116 14896575 least 3.2561958667187666e-06 CPU 1349.9949

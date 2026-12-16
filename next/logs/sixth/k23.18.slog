@@ -1,0 +1,3 @@
+D 6 410 79 30 267 34 0
+open proposal losses -0.00045853 0.00689327 0.0357043
+tested 410 passed 331 left 79 counts 30 267 34 0 mean calls 122.77 mean CPU 3122.77us CPU 1.2803

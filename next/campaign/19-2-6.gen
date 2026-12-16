@@ -1,0 +1,2 @@
+./fullcores -m4c4g 19 2/6 
+296637 triangulations written to stdout; cpu=0.85 sec

@@ -1,0 +1,10 @@
+checked trees 250 56.95
+checked trees 500 109.62
+checked trees 750 161.78
+checked trees 1000 212.83
+checked trees 1250 266.86
+checked trees 1500 319.98
+checked trees 1750 370.14
+checked trees 2000 421.97
+proved 4060 98bc29d39095692f4d192c9f9f7f1c550d8a607a00968e0e2bc713d4cab67536 2054 1730932091 1.298881868728e-06 433.84561 0
+PASS trees 1 leaves 2054 least 1.2988818687276183e-06 fallback count 0 CPU 433.8456

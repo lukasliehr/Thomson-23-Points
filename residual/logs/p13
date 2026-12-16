@@ -1,0 +1,13 @@
+graphs 1 leaves 262
+leaves 25 of 262 CPU 57.491
+leaves 50 of 262 CPU 109.524
+leaves 75 of 262 CPU 159.13
+leaves 100 of 262 CPU 210.258
+leaves 125 of 262 CPU 257.655
+leaves 150 of 262 CPU 307.751
+leaves 175 of 262 CPU 357.65
+leaves 200 of 262 CPU 404.082
+leaves 225 of 262 CPU 450.129
+leaves 250 of 262 CPU 497.9
+proved 1847 9c53b407f93a3e3b6d6227d173ec8a8608bee52fb030c0b63963fe4349b4fb2b 262 235650690 1.324681352255e-05 519.862194
+PASS records 1 leaves 262 face and pair boxes 229653308 5997382 least 1.3246813522549405e-05 CPU 519.8622

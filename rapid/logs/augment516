@@ -1,0 +1,14 @@
+leaves 3007 partial False
+checked 250 of 3007 0.0
+checked 500 of 3007 0.89
+checked 750 of 3007 4.86
+checked 1000 of 3007 12.86
+checked 1250 of 3007 16.79
+checked 1500 of 3007 20.52
+checked 1750 of 3007 24.71
+checked 2000 of 3007 30.26
+checked 2250 of 3007 32.05
+checked 2500 of 3007 43.28
+checked 2750 of 3007 55.36
+checked 3000 of 3007 68.75
+done Counter({0: 3003, 1: 4}) 70.87

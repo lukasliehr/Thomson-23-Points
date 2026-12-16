@@ -1,0 +1,6 @@
+tested 35 passed 35 left 0 counts 35 0 0 0 mean calls 1.29 mean CPU 164.34us CPU 0.0057
+tested 0 closed 0 left 0 nodes 0 positive leaves 0 empty 0 maxdepth 0 calls 0 CPU 0.0000
+tested 224 passed 224 left 0 counts 224 0 0 0 mean calls 2.63 mean CPU 236.50us CPU 0.0530
+tested 0 closed 0 left 0 nodes 0 positive leaves 0 empty 0 maxdepth 0 calls 0 CPU 0.0000
+tested 1579 passed 1576 left 3 counts 1555 18 3 0 mean calls 9.92 mean CPU 475.61us CPU 0.7510
+tested 3 closed 3 left 0 nodes 147 positive leaves 75 empty 0 maxdepth 6 calls 7454 CPU 0.2737

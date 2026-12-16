@@ -1,0 +1,12 @@
+Replay directory /home/lukas/N23-route/disk-release/stage-20261216-051148/N23-disk/../full.diNlCAbh
+2026-12-16T05:11:51,184936032+01:00
+workers 30 12 6 4 3
+Stage regular ended with status 0 at 2026-12-16T05:12:27,613879982+01:00
+Stage shared ended with status 0 at 2026-12-16T05:12:55,043037733+01:00
+Stage inputs ended with status 0 at 2026-12-16T05:18:02,633989892+01:00
+Stage endpoint ended with status 0 at 2026-12-16T05:19:20,672469804+01:00
+Stage compact ended with status 0 at 2026-12-16T05:20:54,199484097+01:00
+Stage bulk ended with status 0 at 2026-12-16T05:22:12,917022831+01:00
+Stage audit ended with status 0 at 2026-12-16T05:22:21,755723347+01:00
+2026-12-16T05:22:21,756865882+01:00
+PASS complete reduction. The two exterior comparisons remain open.

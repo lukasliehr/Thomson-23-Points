@@ -1,0 +1,8 @@
+trees 1 leaves 624
+leaves 100 /  624 CPU 27.338
+leaves 200 /  624 CPU 57.727
+leaves 300 /  624 CPU 86.327
+leaves 400 /  624 CPU 114.439
+leaves 500 /  624 CPU 143.508
+leaves 600 /  624 CPU 176.272
+done Counter({0: 615, 1: 9}) 182.584

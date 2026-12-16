@@ -1,0 +1,27 @@
+graphs 1 leaves 624
+leaves 25 of 624 CPU 45.746
+leaves 50 of 624 CPU 93.319
+leaves 75 of 624 CPU 138.669
+leaves 100 of 624 CPU 188.412
+leaves 125 of 624 CPU 236.412
+leaves 150 of 624 CPU 285.607
+leaves 175 of 624 CPU 334.131
+leaves 200 of 624 CPU 387.82
+leaves 225 of 624 CPU 434.405
+leaves 250 of 624 CPU 484.616
+leaves 275 of 624 CPU 532.827
+leaves 300 of 624 CPU 582.0
+leaves 325 of 624 CPU 634.079
+leaves 350 of 624 CPU 680.768
+leaves 375 of 624 CPU 730.33
+leaves 400 of 624 CPU 777.549
+leaves 425 of 624 CPU 827.491
+leaves 450 of 624 CPU 876.946
+leaves 475 of 624 CPU 924.94
+leaves 500 of 624 CPU 976.597
+leaves 525 of 624 CPU 1025.303
+leaves 550 of 624 CPU 1073.747
+leaves 575 of 624 CPU 1122.886
+leaves 600 of 624 CPU 1171.75
+proved 1750 02ccbdc4a20f9648d963ebe7f878e8d3c5874341dd0582fd7f74b56fc2c516c0 624 549090713 3.561592932577e-06 1211.593791
+PASS records 1 leaves 624 face and pair boxes 535189136 13901577 least 3.5615929325771815e-06 CPU 1211.5938

@@ -1,0 +1,94 @@
+PASS spoke > .68, rim < .56, all edge products > .3122
+PASS pole gain [0.03629900000000000000000000 +/- 3.70e-28] boxes 14649
+PASS outer gain [-0.02184600000000000000000000 +/- 1.40e-28] boxes 27753
+type 0 edge 1 pieces 3
+type 1 edge 0 pieces 15
+type 2 edge 1 pieces 6
+type 3 edge 1 pieces 8
+type 4 edge 1 pieces 6
+type 4 edge 0 pieces 9
+type 5 edge 1 pieces 6
+type 5 edge 0 pieces 7
+Bound 20393398378234889761887/100000000000000000000 excess 0.003793119348897619
+PASS degree-three vertex excluded using order 6 and integer bound in 1e-12 units 203933983782348
+r1.json
+nonedge panels 25
+face 000 passed 5045
+face 001 passed 14003
+face 002 passed 13127
+face 011 passed 28209
+face 012 passed 21611
+face 022 passed 13551
+face 111 passed 4511
+face 112 passed 7275
+face 122 passed 5211
+face 222 passed 1457
+PASS boxes 114000 CPU 0.116429
+affine lower estimate of excess (millionths) -138933 9604 10533
+r2.json
+nonedge panels 24
+face 000 passed 2431
+face 001 passed 5603
+face 002 passed 5575
+face 011 passed 13653
+face 012 passed 13813
+face 022 passed 15627
+face 111 passed 2205
+face 112 passed 2499
+face 122 passed 1803
+face 222 passed 591
+PASS boxes 63800 CPU 0.058131
+affine lower estimate of excess (millionths) -145589 8228 25253
+r3.json
+nonedge panels 24
+face 000 passed 3023
+face 001 passed 8805
+face 002 passed 5947
+face 011 passed 14985
+face 012 passed 13491
+face 022 passed 20703
+face 111 passed 2585
+face 112 passed 2729
+face 122 passed 1867
+face 222 passed 531
+PASS boxes 74666 CPU 0.068318
+affine lower estimate of excess (millionths) -162582 6371 39668
+largest possible b by number of vertices of degree eight
+0 14
+1 13
+2 11
+3 6
+smallest certified excess, truncated to 1e-12 1023942301
+outstanding before graph filter 171946087 removed 576468935
+band 0 6 parts 64 input by b [(0, 45), (1, 483), (2, 3693), (3, 21089), (4, 97742), (5, 371850), (6, 1202472)]
+counts 1697374 563308 53193 21897 14962 14187 5396 5391 tail by b [(0, 38), (1, 260), (2, 907), (3, 1448), (4, 1430), (5, 879), (6, 429)]
+cpu 413.36 101.87 551.53 250.35 159.4 147.09 246.14 728.84 sum 2598.576
+band 7 10 parts 144 input by b [(7, 3315879), (8, 7917688), (9, 16455071), (10, 30065170)]
+counts 57753808 2546235 17304 2643 1881 1711 212 212 tail by b [(7, 157), (8, 44), (9, 11)]
+cpu 1255.33 3271.52 656.96 51.98 20.49 18.98 14.88 30.01 sum 5320.157
+band 11 14 parts 192 input by b [(11, 46172184), (12, 32663650), (13, 31481661), (14, 2839683)]
+counts 113157178 725457 123 2 2 2 0 0 tail by b []
+cpu 2509.97 6160.48 101.84 0.23 0.02 0.02 0.01 0.0 sum 8772.563
+total distinct scanned 172608360 already excluded 662273 tail 5603 CPU 16691.3
+exact 5363 relabeled by full adjacency 21 extra 7 not used 0
+full tail 5603 covered by direct new witnesses 219 mapped 5384
+direct distinct additional exclusions 4720
+opposite distinct additional exclusions 21
+bounded hinge distinct additional exclusions 254
+fullerene distinct additional exclusions 11
+last comparisons 249 single 125 leaves 719 boxes 780403048 least margin 7.852717629042e-06 CPU 1765.17
+open 129 including the candidate
+n4 n7 n8 count [((0, 0, 0), 18), ((0, 1, 0), 30), ((0, 2, 0), 2), ((1, 0, 0), 26), ((1, 1, 0), 37), ((1, 2, 0), 5), ((2, 0, 0), 3), ((2, 1, 0), 8)]
+by defect [(0, 18), (1, 56), (2, 42), (3, 13)]
+indices in min5 [129, 130, 142, 486, 600, 744, 800, 821, 1044, 1049, 1052, 1068, 1069, 1072, 1075, 1076, 1077, 1081]
+Open graph list (SHA256) e284e5b63dd32a8419e4aa42f70604c9a0ffe31cfd085b72269e5661cc997d8e
+remaining/open.g6: OK
+remaining/alternatives.g6: OK
+remaining/open.csv: OK
+charts 129 43 inputs each. Alternative minimum-edge upper bounds [(0.48828125, 6), (0.50390625, 63), (0.515625, 27), (0.52, 1), (0.5283203125, 25), (0.529296875, 2), (0.544921875, 3), (0.545, 1)]
+alternatives requiring weak edge 124 total 128 largest bound 0.545
+all-contact alternatives [(530, 486, 0.545), (2458, 800, 0.544921875), (3822, 130, 0.544921875), (4060, 1049, 0.544921875)]
+alternative edge representatives 7186
+PASS SHA256 of uncompressed charts eb9217b830139003d9c57352127bab6bf25cfa42a600a5f0241dcb7441b96915
+PASS task cover 7186 alternative edge orbits + 17 candidate comparisons
+PASS audit. Reduction only. The remaining graph cells and exterior slabs require proof.

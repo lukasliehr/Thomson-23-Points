@@ -1,0 +1,13 @@
+tested 279 passed 144 left 135 visited 4803 positive leaves 412 mean calls 1789.47 mean CPU 74088.34us CPU 20.6706
+tested 279 passed 151 left 128 visited 4768 positive leaves 511 mean calls 1781.26 mean CPU 73882.42us CPU 20.6132
+tested 279 passed 148 left 131 visited 4837 positive leaves 492 mean calls 1795.54 mean CPU 71698.71us CPU 20.0039
+tested 279 passed 143 left 136 visited 4899 positive leaves 448 mean calls 1857.21 mean CPU 79595.58us CPU 22.2072
+tested 279 passed 147 left 132 visited 4915 positive leaves 522 mean calls 1856.95 mean CPU 74076.86us CPU 20.6674
+tested 279 passed 119 left 160 visited 5536 positive leaves 391 mean calls 2071.39 mean CPU 87142.03us CPU 24.3126
+tested 279 passed 134 left 145 visited 5076 positive leaves 393 mean calls 1931.68 mean CPU 81069.09us CPU 22.6183
+tested 279 passed 137 left 142 visited 5295 positive leaves 555 mean calls 1964.61 mean CPU 84624.68us CPU 23.6103
+f731b2a25120e484e883b2c677eae15172cfc06ba509061f0b32e81d5ee93b5e  results/sixth23.g6
+c99394aa6f21f597058ff6b5d4011e332de45094d261ddf4e3a214bc6d50d6f6  sparse6/remaining6.g6
+  2232 results/sixth23.g6
+  1109 sparse6/remaining6.g6
+  3341 total

@@ -1,0 +1,49 @@
+r1.json
+nonedge panels 25
+face 000 passed 5045
+face 001 passed 14003
+face 002 passed 13127
+face 011 passed 28209
+face 012 passed 21611
+face 022 passed 13551
+face 111 passed 4511
+face 112 passed 7275
+face 122 passed 5211
+face 222 passed 1457
+PASS boxes 114000 CPU 0.086631
+affine lower estimate of excess (millionths) -138933 9604 10533
+r2.json
+nonedge panels 24
+face 000 passed 2431
+face 001 passed 5603
+face 002 passed 5575
+face 011 passed 13653
+face 012 passed 13813
+face 022 passed 15627
+face 111 passed 2205
+face 112 passed 2499
+face 122 passed 1803
+face 222 passed 591
+PASS boxes 63800 CPU 0.064262
+affine lower estimate of excess (millionths) -145589 8228 25253
+r3.json
+nonedge panels 24
+face 000 passed 3023
+face 001 passed 8805
+face 002 passed 5947
+face 011 passed 14985
+face 012 passed 13491
+face 022 passed 20703
+face 111 passed 2585
+face 112 passed 2729
+face 122 passed 1867
+face 222 passed 531
+PASS boxes 74666 CPU 0.051627
+affine lower estimate of excess (millionths) -162582 6371 39668
+largest possible b by number of vertices of degree eight
+0 14
+1 13
+2 11
+3 6
+smallest certified excess, truncated to 1e-12 1023942301
+outstanding before graph filter 171946087 removed 576468935

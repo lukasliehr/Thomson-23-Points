@@ -1,0 +1,7 @@
+PASS unreduced input box admits every remaining mask
+PASS both ordered tests retain exactly the expected masks at the root
+PASS the second labeling admits all alternatives
+PASS the short comparison covers codes 0 and 1, then 0, 2 and 6
+PASS small reference box retains only the candidate [203.930 +/- 5.86e-4]
+PASS reference box disjoint from remaining comparisons
+PASS impossible input near lower endpoints excluded

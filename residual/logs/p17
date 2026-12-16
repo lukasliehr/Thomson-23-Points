@@ -1,0 +1,28 @@
+graphs 1 leaves 630
+leaves 25 of 630 CPU 53.125
+leaves 50 of 630 CPU 103.721
+leaves 75 of 630 CPU 153.941
+leaves 100 of 630 CPU 206.822
+leaves 125 of 630 CPU 266.666
+leaves 150 of 630 CPU 314.338
+leaves 175 of 630 CPU 362.57
+leaves 200 of 630 CPU 408.235
+leaves 225 of 630 CPU 451.225
+leaves 250 of 630 CPU 501.54
+leaves 275 of 630 CPU 547.939
+leaves 300 of 630 CPU 595.377
+leaves 325 of 630 CPU 646.543
+leaves 350 of 630 CPU 695.595
+leaves 375 of 630 CPU 742.356
+leaves 400 of 630 CPU 793.612
+leaves 425 of 630 CPU 837.46
+leaves 450 of 630 CPU 878.603
+leaves 475 of 630 CPU 919.023
+leaves 500 of 630 CPU 966.105
+leaves 525 of 630 CPU 1012.041
+leaves 550 of 630 CPU 1059.367
+leaves 575 of 630 CPU 1105.133
+leaves 600 of 630 CPU 1153.14
+leaves 625 of 630 CPU 1193.169
+proved 514 4e108e398ec9d0712510539e1ad422d2583387da7fa4f83d1e61878c7e6ee333 630 519981246 4.918185990643e-05 1202.180707
+PASS records 1 leaves 630 face and pair boxes 505954270 14026976 least 4.918185990643305e-05 CPU 1202.1807

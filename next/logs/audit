@@ -1,0 +1,8 @@
+inputs/test19.g6 scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+inputs/test20.g6 scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+inputs/test21.g6 scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+inputs/test22.g6 scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+inputs/test23.g6 scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+results/all19.r scalar-check PASS 35 graphs at all depths and 3 grouped bounds
+results/all20.r scalar-check PASS 60 graphs at all depths and 3 grouped bounds
+results/all21.r scalar-check PASS 60 graphs at all depths and 3 grouped bounds

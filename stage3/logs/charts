@@ -1,0 +1,5 @@
+charts 129 43 inputs each. Alternative minimum-edge upper bounds [(0.48828125, 6), (0.50390625, 63), (0.515625, 27), (0.52, 1), (0.5283203125, 25), (0.529296875, 2), (0.544921875, 3), (0.545, 1)]
+alternatives requiring weak edge 124 total 128 largest bound 0.545
+all-contact alternatives [(530, 486, 0.545), (2458, 800, 0.544921875), (3822, 130, 0.544921875), (4060, 1049, 0.544921875)]
+alternative edge representatives 7186
+PASS SHA256 of uncompressed charts eb9217b830139003d9c57352127bab6bf25cfa42a600a5f0241dcb7441b96915

@@ -1,0 +1,313 @@
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] python-flint 0.8.0 numpy 2.5.5
+N=23  OK  ||grad||<1e-105  E_floor_100=203.9301906628785361625711746375921873625629992865384612333789737795671338727815034909012213560492584470
+k,mu,sigma,L,r=(32, '.022', '30', -1, '.032')  Gram_radius=846/10000  energy_growth_coefficient>=1e-6
+23 458 63 42 [(5, 12), (6, 11)] 0.301611 0.613599 6 6 48
+PASS N=23 Gram radius 0.37 penalty 0.001, sigma < 0.98.
+For the enclosed stationary root P and aligned Y,
+E(Y) - E(P) >= 0.001 sum_{i<j} Delta_ij^2 + 0.001 ||Y-P||_F^2.
+PASS N=23 Gram halfwidth 0.028 penalty 0.001, sigma < 0.98.
+For the enclosed stationary root P and aligned Y,
+E(Y) - E(P) >= 0.001 sum_{i<j} Delta_ij^2 + 0.001 ||Y-P||_F^2.
+PASS 63 edge products within 0.0065, opposite products at most 0.53.
+Global Gram distance < 1.305. Aligned displacement < 0.11.
+PASS cover only. All 63 contacts, 11 orbits, 22 remaining slabs.
+0 (6, 21) 1 < -0.55120788 energy >= 203.9358791658
+1 (2, 5) 3 < -0.49567147 energy >= 203.9331532332
+2 (1, 17) 3 < -0.20831724 energy >= 203.9338917065
+3 (0, 12) 6 < -0.20831724 energy >= 203.9334604735
+4 (8, 16) 3 < -0.20831724 energy >= 203.9335164662
+5 (1, 3) 6 < -0.20831724 energy >= 203.933512467
+6 (1, 19) 6 < -0.04140017 energy >= 203.9335986509
+7 (1, 6) 6 < -0.04140017 energy >= 203.9334811932
+8 (0, 5) 6 < -0.15936119 energy >= 203.9332539707
+9 (2, 18) 6 < 0.11311545 energy >= 203.9337634324
+10 (2, 21) 6 > -0.93687087 energy >= 203.9336411637
+10 (2, 21) 6 < -0.04140017 energy >= 203.9336601248
+11 (1, 2) 6 > -0.93687087 energy >= 203.9334900244
+11 (1, 2) 6 < 0.11311545 energy >= 203.9334250943
+12 (0, 1) 6 > -0.93687087 energy >= 203.9336100805
+12 (0, 1) 6 < 0.11311545 energy >= 203.9335829406
+13 (2, 12) 6 > -0.93687087 energy >= 203.9335793042
+13 (2, 12) 6 < 0.15498495 energy >= 203.9335599071
+14 (0, 4) 3 > -0.93687087 energy >= 203.933629474
+14 (0, 4) 3 < 0.11311545 energy >= 203.9336619828
+15 (8, 18) 6 > -0.93687087 energy >= 203.9335983584
+15 (8, 18) 6 < 0.25522962 energy >= 203.9335933948
+16 (1, 10) 3 > -0.90568594 energy >= 203.9332885826
+16 (1, 10) 3 < 0.19584209 energy >= 203.9334915858
+17 (2, 16) 6 > -0.90568594 energy >= 203.9332336041
+17 (2, 16) 6 < 0.19584209 energy >= 203.9334246657
+18 (1, 16) 6 > -0.93687087 energy >= 203.9336951187
+18 (1, 16) 6 < 0.25522962 energy >= 203.9337271937
+19 (2, 11) 3 < 0.29569886 energy >= 203.9335734494
+20 (1, 13) 3 < 0.39968817 energy >= 203.9331904659
+21 (6, 12) 6 < 0.38714353 energy >= 203.9326142298
+22 (0, 13) 6 < 0.38714353 energy >= 203.932017088
+23 (1, 11) 6 < 0.39968817 energy >= 203.9337014797
+24 (0, 6) 6 < 0.46306625 energy >= 203.9333478469
+25 (1, 22) 6 < 0.4953754 energy >= 203.9332038394
+28 (2, 14) 3 < 0.49638216 energy >= 203.933393956
+32 (0, 8) 6 > -0.3726597 energy >= 203.9335355058
+33 (1, 8) 6 > -0.3726597 energy >= 203.9336270514
+34 (1, 18) 6 > -0.35467838 energy >= 203.931961242
+35 (2, 19) 6 > -0.3726597 energy >= 203.9336301674
+36 (1, 15) 6 > -0.35467838 energy >= 203.9320930616
+PASS 41 orbit cuts, 211 individual endpoints on 163 pairs
+Energy at least 203.931961242 before eliminating each forbidden region.
+Boxes use a = 259/500 h = 259/500 b = 102/125
+0 (6, 21) 1 < -0.3542926 energy >= 203.9334000587
+1 (2, 5) 3 < -0.19996692 energy >= 203.9333830182
+2 (1, 17) 3 < -0.03171583 energy >= 203.933484549
+3 (0, 12) 6 < -0.03171583 energy >= 203.9335865042
+4 (8, 16) 3 < 0.01402274 energy >= 203.9330242429
+5 (1, 3) 6 < -0.03171583 energy >= 203.9335523508
+6 (1, 19) 6 < 0.1238324 energy >= 203.9335086072
+7 (1, 6) 6 < 0.1238324 energy >= 203.9332265627
+8 (0, 5) 6 < 0.1238324 energy >= 203.9333782586
+9 (2, 18) 6 < 0.22716102 energy >= 203.9331564698
+10 (2, 21) 6 < 0.1238324 energy >= 203.9336106862
+11 (1, 2) 6 < 0.26667776 energy >= 203.9334694178
+12 (0, 1) 6 < 0.26667776 energy >= 203.9331175784
+13 (2, 12) 6 < 0.28604728 energy >= 203.9331130878
+14 (0, 4) 3 > -0.96792762 energy >= 203.9331072211
+14 (0, 4) 3 < 0.20701378 energy >= 203.9328628408
+15 (8, 18) 6 < 0.3609329 energy >= 203.9334695441
+16 (1, 10) 3 > -0.96792762 energy >= 203.9333448033
+16 (1, 10) 3 < 0.34260036 energy >= 203.9332249427
+17 (2, 16) 6 > -0.96792762 energy >= 203.9335064116
+17 (2, 16) 6 < 0.32400857 energy >= 203.9334836203
+18 (1, 16) 6 < 0.3609329 energy >= 203.9333888339
+19 (2, 11) 3 < 0.42720358 energy >= 203.933049287
+34 (1, 18) 6 > -0.49141697 energy >= 203.9332961661
+35 (2, 19) 6 > -0.51259419 energy >= 203.9326795887
+36 (1, 15) 6 > -0.51259419 energy >= 203.9331539121
+PASS 26 orbit cuts, 127 individual endpoints on 115 pairs
+Energy at least 203.9326795887 before eliminating each forbidden region.
+Boxes use a = 23/50 h = 53/100 b = 102/125
+N=23: explicit normalized competitor E < 2039301906628785498/10000000000000000 < 203930190663/1000000000.
+  With one pair >= 883/1000, the energy exceeds U by at least 49578182299/10000000000000.
+Degree 10 minorant, 24 pieces.
+  Excluded [169/200, 883/1000] with third point limits 883/1000, 883/1000 using 414 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [41/50, 169/200] with third point limits 169/200, 169/200 using 600 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [409/500, 41/50] with third point limits 41/50, 41/50 using 725 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [817/1000, 409/500] with third point limits 409/500, 409/500 using 1006 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [102/125, 817/1000] with third point limits 817/1000, 817/1000 using 1358 rectangles.
+PASS N=23: stationary E <= 203930190663/1000000000 forces all pair products below 102/125. 4103 rectangles.
+Pair bound 101/125 102/125 target 20393019067/100000000
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.93206830838452
+DXX scale 46 magnitude 0.20989797483461814
+(0, 0, 0) 1503 0
+DXX scale 46 magnitude 74.68404546512339
+(0, 0, 1) 271 0
+DXX scale 46 magnitude 0.6189105280138847
+(0, 1, 1) 499 0
+DXX nodes 2273 loss 0.0
+XXY scale 46 magnitude 667.2587284473623
+(0, 0, 0) 1073 0
+XXY scale 46 magnitude 1.6186077436894237
+(0, 0, 1) 717 0
+XXY scale 46 magnitude 3.45953177554091
+(0, 1, 0) 621 0
+XXY scale 46 magnitude 114.03171731735524
+(0, 1, 1) 1055 0
+XXY scale 46 magnitude 164.51428232582822
+(1, 1, 0) 2429 0
+XXY scale 46 magnitude 0.6642681832800434
+(1, 1, 1) 807 0
+XXY nodes 6702 loss 0.0
+YYY scale 46 magnitude 907.6899991740321
+(0, 0, 0) 1385 0
+YYY scale 46 magnitude 3.089910354979338
+(0, 0, 1) 3053 0
+YYY scale 46 magnitude 181.0325517197412
+(0, 1, 1) 3627 0
+YYY scale 46 magnitude 0.2535289913418808
+(1, 1, 1) 4939 0
+YYY nodes 13004 loss 0.0
+Bound 203.93206830838452 margin 0.0018776383845162054
+PASS pair excluded, margin in units of 1e-9 >= 1877638
+Checking N 23 target 20393019067/100000000 threshold 501/1000 upper 81/100
+Additional hypothesis of diagonal sum >= 129/125
+  radial checks S 3
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.9314379158217
+SSD scale 46 magnitude 0.12133919674734273
+SSD nodes 31 loss 0.0
+SXX scale 46 magnitude 1.3649031725861107
+SXX nodes 2247 loss 0.0
+DXX scale 46 magnitude 1.5142986743691722
+DXX nodes 3007 loss 0.0
+XXY scale 46 magnitude 6.712761339277421
+XXY nodes 5663 loss 0.0
+YYY scale 46 magnitude 1.934317842040869
+YYY nodes 2273 loss 0.0
+Bound 203.9314379158217 margin 0.0012472458217020997
+PASS crossing excluded, margin in units of 1e-9 >= 1247245
+Checking cap obstruction, constant 81/100 degrees (28, 28, 43) terms 3054 norm bits 73
+nodes 1000000 products 109239733 depth 41
+nodes 2000000 products 227777095 depth 43
+SUCCESS. Nodes 2223115 certified 497415 outside 614143 max_depth 44 products 261600381
+Proved for every unit y some x.y > 81/100
+Matrices, hinge weight and other pairs passed. 1 boxes
+PASS geometric angle obstruction to all degrees >= 11. Boxes 2290
+Degree 10 target [203.96936238989200000000 +/- 2.95e-21]
+Matrices, hinge weight and other pairs passed. 1114 boxes
+PASS degree 10 face boxes 5405 lower bound [203.96936238989200000000 +/- 2.95e-21]
+Degree 9 target [203.93079724334600000000 +/- 2.48e-21]
+Matrices, hinge weight and other pairs passed. 3113 boxes
+PASS degree 9 face boxes 32741 lower bound [203.93079724334600000000 +/- 2.48e-21]
+Matrices, hinge weight and other pairs passed. 53 boxes
+boxes 100000 stack 7 sec 8.98
+boxes 200000 stack 10 sec 18.05
+boxes 300000 stack 7 sec 26.98
+PASS universal edge polynomial. Boxes 349743
+N 23 degree 2 exact 0 threshold 53/100 cap 102/125 raw 203.93292607785006
+0 scale 46 magnitude 60.576943535051
+boxes 351 loss 0.0
+1 scale 46 magnitude 60.19003087979358
+boxes 905 loss 0.0
+2 scale 46 magnitude 59.090261821905955
+boxes 2607 loss 0.0
+3 scale 46 magnitude 91.98002810046398
+boxes 13789 loss 0.0003103588477415542
+verified lower bound 203.9326157190023 margin 0.002425056002324539
+PASS degree <= 2 excluded, margin >= 2425056 x 10^-9
+N 23 degree 8 exact 0 threshold 53/100 cap 102/125 raw 203.94570735651672
+0 scale 46 magnitude 4.098540006972527
+boxes 6297 loss 0.0
+1 scale 46 magnitude 6.3356340972428455
+boxes 2207 loss 0.0
+2 scale 46 magnitude 8.622081616374075
+boxes 2277 loss 0.0
+3 scale 46 magnitude 15.787863070386749
+boxes 965 loss 0.0
+verified lower bound 203.94570735651672 margin 0.015516693516717113
+PASS degree >= 8 excluded, margin >= 15516693 x 10^-9
+Testing H
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 38.30914463478828
+  subdivisions 6025 per-triple loss 0
+1 scale 46 magnitude 1.0168724524425272
+  subdivisions 1587 per-triple loss 0
+2 scale 46 magnitude 1465.6320836350937
+  subdivisions 1707 per-triple loss 0
+3 scale 46 magnitude 0.08636173371918687
+  subdivisions 171 per-triple loss 0
+raw 203.7986424605915 constant loss 0.014168 weighted False bound 1009091841277980966441096281207993097/4951760157141521099596496896000000
+checked: 0 m -1 H +0 V >= -3.797295068
+PASS H <= 3
+Testing m
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 64.18017800212512
+  subdivisions 4121 per-triple loss 0
+1 scale 46 magnitude 2.475885297308281
+  subdivisions 4245 per-triple loss 0
+2 scale 46 magnitude 2483.399910507773
+  subdivisions 2211 per-triple loss 0
+3 scale 46 magnitude 0.06745415751751693
+  subdivisions 251 per-triple loss 0
+raw 204.70824594287228 constant loss 0.008855 weighted False bound 202724457652410180291459603807687809/990352031428304219919299379200000
+checked: 1 m +0 H +0 V >= 49.233788422
+PASS m >= 50
+Testing v
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 173.68760252852914
+  subdivisions 14697 per-triple loss 0
+1 scale 46 magnitude 12.861166061461375
+  subdivisions 14929 per-triple loss 4227495/17592186044416
+2 scale 46 magnitude 1078.8663384320814
+  subdivisions 21949 per-triple loss 5807961/70368744177664
+3 scale 46 magnitude 0.07761547420918191
+  subdivisions 201 per-triple loss 0
+raw 203.7967909930288 constant loss 0.0030820806314290567 weighted False bound 1009137568068506183112682094606511401/4951760157141521099596496896000000
+checked: -8.05746e-13 m +0 H -1 V >= -20.635806850
+PASS V <= 20
+N 23 K 14 cap 102/125 raw 114763341105371497/562949953421312 allowance 1/5000000
+0 scale 45 magnitude 16402.97702213938
+boxes 12533 additional per-triple loss 0
+1 scale 46 magnitude 3.249309595341643
+boxes 9321 additional per-triple loss 0
+2 scale 46 magnitude 81.82948567967523
+boxes 5317 additional per-triple loss 0
+3 scale 46 magnitude 0.004450157731810123
+boxes 475 additional per-triple loss 0
+Verified energy >= 8965870445976405872757/43980465111040000000
+Strict floor in 1e-9 units 203860291683
+PASS E > 203.860291683
+PASS t_A > .680 and average t_A > .766
+PASS 59248 possible triples out of 374660
+M <=  t_B <  t_AA <  (all in thousandths)
+770 460 458
+775 471 470
+780 484 482
+785 496 495
+790 509 508
+793 517 516
+795 522 521
+800 536 535
+805 549 548
+810 560 560
+PASS every neighbor-neighbor product > .358
+N 23 degree 3 exact 1 threshold 17/25 cap 811/1000 raw 203.9343648059711
+0 scale 46 magnitude 3.308682634900137
+boxes 289 loss 0.0
+1 scale 46 magnitude 2.0880923098808353
+boxes 2489 loss 0.0
+2 scale 46 magnitude 36.70206097552507
+boxes 21343 loss 0.0
+3 scale 46 magnitude 52.63035384905291
+boxes 13753 loss 0.0
+verified lower bound 203.9343648059711 margin 0.004174142971089396
+PASS excluded, three selected products at least 17/25 and mean at least 159/200 all remaining products at most 113/200
+PASS Delaunay degree 3 implies .766 < M < .795, t_B < .522, .358 < t_AA < .521
+N 23 degree 3 exact 1 threshold 17/25 cap 81/100 raw 203.93114949174876
+0 scale 46 magnitude 3.477404259538673
+boxes 439 loss 0.0
+1 scale 46 magnitude 2.6163494320766603
+boxes 3571 loss 0.0
+2 scale 46 magnitude 60.50931080363753
+boxes 46077 loss 0.0
+3 scale 46 magnitude 89.12272603275552
+boxes 22181 loss 0.0
+verified lower bound 203.93114949174876 margin 0.0009588287487586064
+PASS excluded, three selected products at least 17/25 and mean at least 793/1000 all remaining products at most 27/50
+PASS Delaunay degree 3 implies .766 < M < .793, t_B < .517, .358 < t_AA < .516
+Blocked pair >= 53/100 gives crossing product >= 9409/18625
+Blocked pair >= 103/200 gives crossing product >= 16943/35375
+Face area > .1788, short triangle area < .851, at most three subfaces.
+All degree-three rims have negative incident cotangents.
+Local solution has 6 proper symmetries with orders 1,2,2,2,3,3. Group D3.
+target [203.9344032632394506226 +/- 6.69e-20] part all
+pairs OK 43314 nodes 1.02
+face OK 0 12719 nodes 1.35
+face OK 1 9730 nodes 1.6
+face OK 2 10363 nodes 1.86
+face OK 3 9057 nodes 2.1
+face OK 4 13511 nodes 2.45
+face OK 5 7847 nodes 2.66
+face OK 6 7702 nodes 2.86
+face OK 7 7306 nodes 3.06
+face OK 8 13216 nodes 3.4
+face OK 9 5542 nodes 3.55
+face OK 10 7632 nodes 3.75
+face OK 11 8846 nodes 3.98
+face OK 12 7734 nodes 4.18
+verified energy lower bound [203.9344032632394506226 +/- 6.69e-20]
+tight.json graph 744 bounds 0.55 0.44 0.79 -0.1 0.3 atoms 144 energy < 203910084723764e-12 exact PD through 430 tail from 431
+PASS. Verified N23 reductions, local result and the two graph 744 tests. No global exclusion census is claimed.
+
+real	2m24.055s
+user	2m22.351s
+sys	0m1.589s

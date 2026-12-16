@@ -1,0 +1,4 @@
+trees 4 leaves 291
+leaves 100 /  291 CPU 30.833
+leaves 200 /  291 CPU 62.211
+done Counter({0: 289, 1: 2}) 97.665

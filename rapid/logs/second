@@ -1,0 +1,5 @@
+archive 92a8d39b9b7b8404fca313af732350dbb6a8cf8447e6300d6bb33c3ebb5ae0d4 representatives 158 leaves 323
+graph 530 representatives 32 leaves 94 strict second bounds /1024 [(542, 53), (560, 2), (563, 2), (566, 6)]
+graph 2458 representatives 63 leaves 110 strict second bounds /1024 [(542, 59), (552, 1), (560, 2), (566, 1)]
+graph 3822 representatives 63 leaves 119 strict second bounds /1024 [(542, 59), (552, 1), (560, 2), (563, 1)]
+PASS second smallest 566 /1024, minimum excess 6.352698902922776e-06 boxes 151460135 fallback count 0 CPU 30.734298933

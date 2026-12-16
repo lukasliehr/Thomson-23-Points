@@ -1,0 +1,21 @@
+Strengthened sum hypothesis for sigma 12819/12500
+Checking N 23 target 20393019067/100000000 threshold 249/500 upper 101/125
+Additional hypothesis of diagonal sum >= 128/125
+  radial checks S 3
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.93033500754035
+SSD scale 46 magnitude 0.1171843040462619
+SSD nodes 61 loss 0.0
+SXX scale 46 magnitude 5.539343543122584
+SXX nodes 1195 loss 0.0
+DXX scale 46 magnitude 4.279724615245513
+DXX nodes 2487 loss 0.0
+XXY scale 46 magnitude 50.28236916157604
+XXY nodes 4419 loss 0.0
+YYY scale 46 magnitude 51.987798507393734
+YYY nodes 3907 loss 0.0
+Bound 203.93033500754035 margin 0.00014433754033813548
+PASS crossing excluded, margin in units of 1e-9 >= 144337
+PASS t < .5264 for every hull nonedge

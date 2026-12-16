@@ -1,0 +1,200 @@
+[
+ {
+  "orbit": 37,
+  "pair": [
+   2,
+   6
+  ],
+  "direction": "<=",
+  "boundary_e9": 580598595
+ },
+ {
+  "orbit": 37,
+  "pair": [
+   2,
+   6
+  ],
+  "direction": ">=",
+  "boundary_e9": 646598593
+ },
+ {
+  "orbit": 38,
+  "pair": [
+   0,
+   2
+  ],
+  "direction": "<=",
+  "boundary_e9": 591942365
+ },
+ {
+  "orbit": 38,
+  "pair": [
+   0,
+   2
+  ],
+  "direction": ">=",
+  "boundary_e9": 657942363
+ },
+ {
+  "orbit": 39,
+  "pair": [
+   0,
+   17
+  ],
+  "direction": "<=",
+  "boundary_e9": 610836159
+ },
+ {
+  "orbit": 39,
+  "pair": [
+   0,
+   17
+  ],
+  "direction": ">=",
+  "boundary_e9": 676836157
+ },
+ {
+  "orbit": 40,
+  "pair": [
+   2,
+   8
+  ],
+  "direction": "<=",
+  "boundary_e9": 638858516
+ },
+ {
+  "orbit": 40,
+  "pair": [
+   2,
+   8
+  ],
+  "direction": ">=",
+  "boundary_e9": 704858514
+ },
+ {
+  "orbit": 41,
+  "pair": [
+   1,
+   5
+  ],
+  "direction": "<=",
+  "boundary_e9": 660329626
+ },
+ {
+  "orbit": 41,
+  "pair": [
+   1,
+   5
+  ],
+  "direction": ">=",
+  "boundary_e9": 726329624
+ },
+ {
+  "orbit": 42,
+  "pair": [
+   2,
+   22
+  ],
+  "direction": "<=",
+  "boundary_e9": 661287566
+ },
+ {
+  "orbit": 42,
+  "pair": [
+   2,
+   22
+  ],
+  "direction": ">=",
+  "boundary_e9": 727287564
+ },
+ {
+  "orbit": 43,
+  "pair": [
+   1,
+   21
+  ],
+  "direction": "<=",
+  "boundary_e9": 698031805
+ },
+ {
+  "orbit": 43,
+  "pair": [
+   1,
+   21
+  ],
+  "direction": ">=",
+  "boundary_e9": 764031803
+ },
+ {
+  "orbit": 44,
+  "pair": [
+   1,
+   12
+  ],
+  "direction": "<=",
+  "boundary_e9": 698434855
+ },
+ {
+  "orbit": 44,
+  "pair": [
+   1,
+   12
+  ],
+  "direction": ">=",
+  "boundary_e9": 764434853
+ },
+ {
+  "orbit": 45,
+  "pair": [
+   1,
+   14
+  ],
+  "direction": "<=",
+  "boundary_e9": 708852441
+ },
+ {
+  "orbit": 45,
+  "pair": [
+   1,
+   14
+  ],
+  "direction": ">=",
+  "boundary_e9": 774852439
+ },
+ {
+  "orbit": 46,
+  "pair": [
+   8,
+   22
+  ],
+  "direction": "<=",
+  "boundary_e9": 715964821
+ },
+ {
+  "orbit": 46,
+  "pair": [
+   8,
+   22
+  ],
+  "direction": ">=",
+  "boundary_e9": 781964819
+ },
+ {
+  "orbit": 47,
+  "pair": [
+   0,
+   19
+  ],
+  "direction": "<=",
+  "boundary_e9": 716174111
+ },
+ {
+  "orbit": 47,
+  "pair": [
+   0,
+   19
+  ],
+  "direction": ">=",
+  "boundary_e9": 782174109
+ }
+]

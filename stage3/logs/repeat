@@ -1,0 +1,24 @@
+Replay scratch /home/lukas/N23-route/stage3/check.50abLiVv
+atan encloses long-double values at 60003 test points
+plain 4724 proofs
+opp 21 proofs
+odd 332 new exclusions 254
+regular 20 new exclusions 11
+Verified complement 378
+opp.6 PASS 2 minimum gap 0.000895307 boxes 1489134 + 44524 CPU 2.61127
+opp.5 PASS 2 minimum gap 0.000208073 boxes 1438580 + 42538 CPU 2.89988
+opp.7 PASS 2 minimum gap 0.000159749 boxes 1577394 + 42550 CPU 3.03459
+opp.0 PASS 3 minimum gap 0.0006136 boxes 2031144 + 64803 CPU 3.77587
+opp.3 PASS 3 minimum gap 0.00043049 boxes 2167302 + 64753 CPU 4.03782
+opp.2 PASS 3 minimum gap 6.99289e-07 boxes 2258708 + 65253 CPU 4.2831
+opp.4 PASS 3 minimum gap 7.83873e-06 boxes 2348230 + 64455 CPU 4.36259
+opp.1 PASS 3 minimum gap 2.89942e-05 boxes 2380228 + 65097 CPU 4.54417
+plain.1 PASS 591 minimum gap 0.000364535 boxes 202799092 + 8661230 CPU 260.809
+plain.2 PASS 591 minimum gap 0.0003029 boxes 200940214 + 8668332 CPU 257.418
+plain.0 PASS 591 minimum gap 1.61579e-05 boxes 202457286 + 8665116 CPU 261.088
+plain.4 PASS 590 minimum gap 8.14604e-06 boxes 200431556 + 8646142 CPU 260.471
+plain.7 PASS 590 minimum gap 3.43807e-05 boxes 199921682 + 8649120 CPU 259.705
+plain.6 PASS 590 minimum gap 9.04778e-05 boxes 201214130 + 8651806 CPU 259.905
+plain.5 PASS 590 minimum gap 1.40848e-05 boxes 199879268 + 8636572 CPU 260.997
+plain.3 PASS 591 minimum gap 1.50899e-06 boxes 201169932 + 8660596 CPU 263.006
+certificates 4745 min 6.99289e-07 faces 1624503880 pairs 69692887 CPU 2112.95
