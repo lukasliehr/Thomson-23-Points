@@ -1,0 +1,7 @@
+Replay scratch /home/lukas/N23-route/disk-release/git-four/source/toward/check.AYlWeN5k
+sha256 9929ceceecef60aaf8b9780748535070174c29a463c0e3b1b8a20606b751d5d3
+PASS 38 band 90 105 37 floor 543 leaves 240 excess 4.9068996750279e-06 boxes 210377980 CPU 85.0818 fallback 0
+PASS trigger leaves 240
+sha256 9a47be89a7e0f4b158ba3592d2a4b4c7ae19df16bb69227fdcfa2384b57e09e9
+PASS 38 band 105 125 37 floor 528 leaves 637 excess 1.3287956246444e-07 boxes 490073441 CPU 197.8061 fallback 0
+PASS trigger leaves 637

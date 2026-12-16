@@ -22,3 +22,5 @@ The [earlier partial proof](https://github.com/lukasliehr/Thomson-23-Points/tree
 ## Further work
 
 One sufficient plan is to choose a minimum edge of orbit 37 and exclude $1024a\le543$ on the whole candidate domain. Then exclude $1024b\le545$ assuming all six products in orbit 37 are at least $543/1024$. Each representative is justified by the graph action. Bounds proved only inside the higher rectangle cannot be used unconditionally here. The cost of the missing regions is unknown.
+
+[The later 63-contact result](../toward/README.md) removes every configuration whose 63 edge products are all at least $542/1024$.

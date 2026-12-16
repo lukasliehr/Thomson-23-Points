@@ -34,6 +34,7 @@ if [[ "$mode" == full || "$mode" == records || "$mode" == endpoint ]]; then
     bash terminal/check.sh
     bash crown/validate.sh
     bash paired/replay.sh
+    bash toward/trigger.sh
 fi
 (cd stage3 && python3 -B charts.py)
 python3 -B families/coverage.py
@@ -48,4 +49,4 @@ python3 -B families/filter.py
 python3 -B continuation/refinement.py --lists
 python3 -B continuation/topology.py
 python3 -B continuation/last.py --lists
-echo "PASS $mode. Graph 600 only. Candidate exterior remains open."
+echo "PASS $mode. Graph 600 only. The weak-edge exterior remains open."

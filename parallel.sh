@@ -1,5 +1,5 @@
 #!/bin/bash
-# Timed complete replay of the four-graph reduction in isolated copies.
+# Timed replay of the graph and candidate reductions in isolated copies.
 set -euo pipefail
 cd "$(dirname "$0")"
 root=$PWD
@@ -54,4 +54,4 @@ mkdir "$out/audit"
 cp -a --reflink=auto "$root/." "$out/audit/"
 timed_reduction_stage audit bash reduction.sh audit
 date -Ins |tee "$out/end"
-echo 'PASS complete reduction. The two exterior comparisons remain open.'
+echo 'PASS reduction and contact theorem. The weak-edge exterior remains open.'

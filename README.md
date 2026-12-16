@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](paired/FRONTIER.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). Let $a$ and $b$ be the minimum edge products in orbits 37 and 38 of graph 600. [Any different global minimizer](paired/FRONTIER.md) must satisfy $1024a<543$ or $1024b<545$. The 17 boxes from the previous checkpoint are closed. The lower product ranges still need proof.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Any different global minimizer would have to have the same graph as the candidate and an edge product strictly below $542/1024=0.529296875$. If $a$ and $b$ are the minimum products in orbits 37 and 38, it must also satisfy $1024a<543$ or $1024b<545$. The weak-edge problem remains open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

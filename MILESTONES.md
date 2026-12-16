@@ -41,3 +41,7 @@ The [level-74 replay](paired/logs/check74) verified 548 more leaves on the only 
 ## The full level-90 comparison
 
 The [new replay](paired/logs/check90) covers the 17 previously open boxes with 38 additional leaves. The complete coupled certificate now has 2,080 leaves. A different global minimizer must have a product below $543/1024$ in orbit 37 or below $545/1024$ in orbit 38. [Remaining proof obligations](paired/FRONTIER.md).
+
+## All 63-contact minimizers
+
+[The completed contact theorem](toward/README.md) covers any global minimizer with all edge products at least $542/1024$. It uses the new 240-leaf conditional trigger and 610 additional verified leaves beyond the level-90 result. Another 637 leaves establish a conditional restriction further below the contact threshold. Configurations with one or more weaker edges still need proof.
