@@ -4,6 +4,8 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/)
 
+**Latest progress** · [Stage 01](continuation/milestones.md) verifies 3,584 further exclusions within the alternative graphs. The [updated proof streams](continuation/) extend the four-graph result below.
+
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 
 $$E=\sum_{i<j}(2-2t_{ij})^{-1/2}.$$
