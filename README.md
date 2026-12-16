@@ -2,9 +2,9 @@
 
 **Status — open.** This repository contains a computer-assisted reduction of the Coulomb energy problem on the unit sphere. The proposed minimizer is locally isolated. Establishing global minimality and uniqueness still requires the continuous exclusions below.
 
-[Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/)
+[Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). On that graph, let $a$ and $b$ be the minimum edge products in orbits 37 and 38. [The new proof](paired/README.md) rules out a competing minimizer if $1024a\ge573$ and $1024b\ge575$, or if $a>0.580598595$ and $1024b\ge545$. The complement of this union is open.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). On that graph, let $a$ and $b$ be the minimum edge products in orbits 37 and 38. [The new proof](paired/README.md) rules out a competing minimizer if $1024a\ge559$ and $1024b\ge561$, or if $a>0.580598595$ and $1024b\ge545$. The complement of this union is open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

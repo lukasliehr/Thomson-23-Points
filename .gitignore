@@ -18,3 +18,7 @@ __pycache__/
 /jet/records/
 /jet/solo/
 /jet/inputs/
+/search/roots/
+/search/mtree/
+/search/trees/
+/search/level*.xz

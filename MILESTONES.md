@@ -29,3 +29,7 @@ The new [angular metric](crown/README.md) couples the 126 spherical angles and t
 ## A second coupled step
 
 The new [level-60 certificate](paired/logs/check60) gives sufficient lower bounds $573/1024$ and $575/1024$ for the two smallest orbit products. The checkpoint uses 142 angular-metric leaves on orbit 37, 39 on orbit 38, and 203 more comparisons on the other orbits. This strictly enlarges the level-49 region.
+
+## A competitor requires an edge product strictly below 561/1024
+
+The [level-74 replay](paired/logs/check74) verified 548 more leaves on the only possible graph. The 37 and 38 trigger regions use 194 and 60 leaves, respectively. It follows that if the 63 hull-edge products are all at least $561/1024=0.5478515625$, a global minimizer is congruent to the isolated solution. This is a sufficient condition. No proof that all global minimizers satisfy it is claimed.

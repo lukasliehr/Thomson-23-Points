@@ -14,5 +14,13 @@
   "denominator": 1024,
   "leaves": 384,
   "sha256": "79a8b9a2eecac41e0147f40cd83246da02ed9c164042d742a8047e95b12d9a30"
+ },
+ {
+  "level": 74,
+  "minimum37": 559,
+  "minimum38": 561,
+  "denominator": 1024,
+  "leaves": 548,
+  "sha256": "77e8d9dda99402a3b5156731c1647caa552a07606f4ef470bc08d88bffd32da9"
  }
 ]
