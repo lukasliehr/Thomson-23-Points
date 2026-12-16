@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). All alternatives have been excluded. The candidate is graph 600, queue index 1755. The remaining task is to exclude competing placements of the same graph in the [candidate exterior](terminal/CANDIDATE.md).
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). On that graph, let $a$ and $b$ be the minimum edge products in orbits 37 and 38. [The new proof](paired/README.md) rules out a competing minimizer if $1024a\ge584$ and $1024b\ge586$, or if $a>0.580598595$ and $1024b\ge545$. The complement of this union is open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

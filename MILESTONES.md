@@ -21,3 +21,7 @@ The three possible alternatives require two distinct edge products below 0.55273
 ## A single hull graph
 
 [The completed graph classification](continuation/CLASSIFICATION.md) excludes graph 486. The last step uses its nontrivial automorphism to reduce 19 surviving conjunctions to 11 representatives. All 43 resulting leaves passed the interval checker. Global optimality and uniqueness still require the candidate exterior argument.
+
+## Two larger certified regions on graph 600
+
+The new [angular metric](crown/README.md) couples the 126 spherical angles and the 63 edge products. [The orbit-38 proof](crown/proof.log) passed on 647 leaves. A further [361 leaves](paired/logs/check49) give a joint improvement of the two lower bounds. See [the precise union of sufficient regions](paired/README.md). Global uniqueness remains open.

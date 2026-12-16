@@ -18,7 +18,7 @@ extra=(poles/{*.py,README.md,pole.json,check.log,check.sh,seven,search}
  link/{README.md,verify.cpp,box.hpp,verify.py,caps.py,cap_trees.py,caps.csv,conditional.csv,conditional,ceilings,replay.sh}
  stage3/{README.md,bands.sh,bulk-replay.sh,capped.c,census.py,compare.py,charts.py,domain.py,ledger,logs,remaining,proofs/open-base.g6,proofs/relabel.json}
  rapid/{*.py,*.hpp,*.sh,second.xz,audit.cpp,README.md,logs,trees,simple.xz,simple.g6,partial,partial.log,replay.log}
- residual/{logs,prove.py} terminal families continuation disk-audit/timed)
+ residual/{logs,prove.py} terminal families crown paired continuation disk-audit/timed)
 tar --exclude='__pycache__' --exclude='*.pyc' --exclude='*/ws' --exclude='*/send' --exclude='*/check.????????' --exclude='*/run.????????' --exclude='*/directed.so' --exclude='*/cuts.so' --exclude='*/scalar.so' --exclude='*/pivot.so' --exclude='*/check.so' --transform='s|^|N23-disk/|' -I 'gzip -1' -cf N23-disk.tar.gz "${base[@]}" "${extra[@]}"
 tar --transform='s|^|N23-open/|' -cJf N23-open.tar.xz DISK.md families/{open,README.md,TIES.md,NEAR.md,SECOND.md,filter.py,logs/{coverage,chart,near,hinges,flip,ties,strata,quotient,filter}} terminal/{remaining.json,CANDIDATE.md,proof.log} candidate/{reference.txt,graph.json}
 sha256sum N23-disk.tar.gz N23-open.tar.xz >N23-disk.sha256
