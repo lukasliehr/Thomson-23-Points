@@ -19,3 +19,5 @@ A stage lists eleven lower endpoints, each at most the corresponding already est
 From the repository root run `JOBS=4 bash floors/check.sh`. The [arithmetic log](check.log) records 720 leaves with minimum certified excess greater than $2.10\cdot10^{-6}$. Setting `SCALAR=1` uses the scalar verifier alone. The program builds the existing verifiers in fresh temporary space and removes that space after replay.
 
 The [archive](floors.xz) decompresses to one JSON line followed by four byte planes of little-endian signed 32-bit words. Each stage is $[k,H,L,\text{tree}]$, where $L$ lists the eleven allowed lower endpoints. An internal node is $[e,m,\text{low},\text{high}]$ with queue edge index $e$ and cut numerator $m$. A leaf 0 consumes 4,952 words and a leaf 1 consumes 5,897 words, in depth-first order with the low child first. The proof uses the unmodified arithmetic kernels. No proposal optimization runs during replay.
+
+A [geometric consequence](HINGES.md) controls all five edge products adjacent to a large nonedge.

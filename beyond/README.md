@@ -1,10 +1,10 @@
-# Extending the coupled comparison through two higher-score tests
+# Completing the coupled comparison through level 125
 
 [Independent verifier](high.py) · [First replay](logs/high105) · [Certificate](blocks/high105.xz)
 
 Use the [candidate graph](../continuation/CLASSIFICATION.md) and [the notation of the joint comparison](../paired/README.md). Let $u$ and $v$ be 1024 times the minimum products in orbits 37 and 38. Let $M$ be the maximum eligible score on orbits 39 through 47, with value zero if none is eligible.
 
-**A global minimizer with $u\ge528$ and $v\ge510$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $528/1024=0.515625$. The weak-edge region is still open.
+**A global minimizer with $u\ge508$ and $v\ge510$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $510/1024=0.498046875$. In particular, if every chord along a hull edge has length at most one, the minimizer is congruent to the reference. The weak-edge region is still open.
 
 ## Level 105
 
@@ -21,11 +21,15 @@ We can therefore assume $M<105$. Use the above floors with $d=105$ in both of th
 
 The remaining case $u>543$, $v>545$ follows from [level 90](../paired/logs/check90). This proves the claimed sufficient condition. The three tests use 1,117 leaves altogether, of which 877 are new beyond the preceding contact and order-statistic results. In each test we relabel one edge and impose only invariant lower bounds on other orbits.
 
-## Extending the second bound
+## Level 125
 
 Under $u\ge508$, $v\ge510$ the argument of the first paragraph applies to $[125,150]$ and $[150,420]$. The [1,122 verified leaves](logs/high125) of the [second higher-score calculation](blocks/high125.xz) prove $M<125$ with smallest energy excess greater than $2.47\cdot10^{-6}$.
 
-Now impose $u\ge528$, keeping $v\ge510$. The case $v\ge530$ is already proved. For $510\le v\le530$ use $M<125$ and the [637 earlier leaves](../toward/logs/bands) for the corresponding orbit-38 trigger. This proves the stated sufficient condition. For the larger rectangle with $u\ge508$, $v\ge510$ the remaining case has $508\le u<528$ and $M<125$.
+When $508\le u\le528$, mark a minimum orbit-37 edge and use the higher floors at 125. The [799 new leaves](logs/first125) cover this case in full, with $v\ge510$. The [data](blocks/trigger37-105-125.xz) include the angular corrections, and the least certified excess is greater than $2.96\cdot10^{-6}$.
+
+We are left with $u>528$. For $510\le v\le530$ use $M<125$ and the [637 earlier leaves](../toward/logs/bands) for the corresponding orbit-38 trigger. Otherwise $v>530$, and level 105 finishes the proof.
+
+Any noncongruent global minimizer must therefore have a hull edge with product below $510/1024$. Its squared length exceeds $2-2(510/1024)=257/256$, so the subtended angle exceeds $60^\circ$. This conclusion concerns actual hull edges, independent of the products of nonedges.
 
 ## The next orbit-38 test
 

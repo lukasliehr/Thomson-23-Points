@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Every different global minimizer would have the candidate graph. Its smallest hull-edge product would lie [above $400/1024$](floors/README.md) and [below $528/1024$](beyond/README.md). Its [second smallest](toward/SECOND.md) would be below $9/16$. For the minimum products $a,b$ in orbits 37 and 38, the [coupled bound](beyond/README.md) also requires $1024a<528$ or $1024b<510$. The weak-edge problem remains open.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Every different global minimizer would have the candidate graph. Its smallest hull-edge product would lie [above $400/1024$](floors/README.md) and [below $510/1024$](beyond/README.md). Its [second smallest](toward/SECOND.md) would be below $9/16$. For the minimum products $a,b$ in orbits 37 and 38, the [coupled bound](beyond/README.md) also requires $1024a<508$ or $1024b<510$. In particular, **the reference is the only minimizer up to congruence if all hull edges have length at most one**. The longer-edge cases remain open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

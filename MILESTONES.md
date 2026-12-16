@@ -65,3 +65,7 @@ The [234-leaf calculation](floors/check.log) improves all eleven orbit minima wi
 ## Narrowing the admissible range from below
 
 The [720-leaf proof](floors/check.log) replaces the 234-leaf checkpoint. Every hull edge now has product strictly above $400/1024$, and a competitor still requires one below $528/1024$. In particular the maximum higher score is below 245. The [next conditional comparison](beyond/logs/second150) proves that $u\ge508$ and $485\le v\le510$ would require $M>150$.
+
+## Every competing minimizer needs a chord longer than one
+
+All [799 new leaves](beyond/logs/first125) passed. This [completes level 125](beyond/README.md) and forces $u<508$ or $v<510$ for every competitor. Its longest hull edge would have squared length strictly above $257/256$. The [opposite-vertex geometry](floors/HINGES.md) gives further restrictions where a nonedge has product at least $0.46$.
