@@ -1,0 +1,15 @@
+sha256 1739f6b8ee88eae062b0c54566497a7109336a4e574f9916e01cf37d3246aec0
+angular matrices floors 16 of 720
+positive eigenvalues, numerical extrema floors 5.349118498045741e-07 5.251498996523914
+level 125 sha256 11fa334506758aed65fb285b753da0a1f4a87b3ef12c9a7d47c93871a326eb31 cases 18 leaves 1122
+trigger 37 105 125 leaves 799 metric 799 sha256 0560569988655886a3356174cd900e44545136baa3c977b3ccd8ddfdc2de6e1e
+level 105 sha256 ec5993b2165e06fc8da249ba54fc36a1f41cc3d00480b02aafca8373add7b5ad cases 18 leaves 502
+trigger 37 90 105 leaves 375 metric 375 sha256 b5204bf5541e363f94c4cc86b323238d71d032a807670ec21be5a63a8529582d
+sufficient floors 508 510 source leaves 6402 omitted 1104 selected 5298
+angular matrices descent 3134 of 5298
+positive eigenvalues, numerical extrema descent 4.533696857185443e-07 34.62985892549122
+trigger 38 125 150 leaves 1233 metric 1233 sha256 764f0d3000a4fe4e54783659134ee64a77ace16afd1749603fdd4801b472df9a
+angular matrices trigger38 1233 of 1233
+positive eigenvalues, numerical extrema trigger38 4.5198128503496325e-07 24.89584318861251
+matrices tested 4383 CPU 8.55
+PASS records 50 faces 2100 sampled points 168000 interval comparisons 537600

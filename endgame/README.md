@@ -1,5 +1,7 @@
 # A two-face comparison for candidate hull 600
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 Run **bash endgame/check.sh** from the project root using python-flint 0.8.0. [Replay](replay.log) takes a few seconds on Worldstream. The [witness](candidate.xz) is checked with 130-bit Arb enclosures and exact integer arithmetic. The previous [candidate calculation](../candidate/README.md) supplies the stationary local solution and its comparison on Gram radius $0.37$. The [hull reduction](../HULL.md) and [label check](../targets/README.md) supply the initial domains.
 
 ## Result and what remains

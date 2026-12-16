@@ -1,0 +1,45 @@
+group 6 orbits [6, 6, 6, 6, 6, 6, 6, 6, 6, 3, 6] T {37: 595, 38: 607, 39: 626, 40: 655, 41: 677, 42: 678, 43: 715, 44: 716, 45: 726, 46: 734, 47: 734} q {37: 595, 38: 607, 39: 645, 40: 664, 41: 677, 42: 678, 43: 715, 44: 716, 45: 726, 46: 734, 47: 734}
+floors/floors.xz 1739f6b8ee88eae062b0c54566497a7109336a4e574f9916e01cf37d3246aec0 leaves 720 prior 0
+paired/level49.xz 0a9c6e12d86a5e3e06400a478bdb6ad0400c9992ce9b53d65e4be8b2fa95e35b leaves 361 prior 0
+paired/level60.xz 79a8b9a2eecac41e0147f40cd83246da02ed9c164042d742a8047e95b12d9a30 leaves 384 prior 0
+paired/level74.xz 77e8d9dda99402a3b5156731c1647caa552a07606f4ef470bc08d88bffd32da9 leaves 548 prior 0
+paired/level90.xz 43000922d07c16f75bb22c6e42696a0fcf2236fdfa18998ae2914e81ca41cf7c leaves 787 prior 0
+beyond/blocks/high105.xz ec5993b2165e06fc8da249ba54fc36a1f41cc3d00480b02aafca8373add7b5ad leaves 502 prior 0
+beyond/blocks/trigger37-90-105.xz b5204bf5541e363f94c4cc86b323238d71d032a807670ec21be5a63a8529582d leaves 375 prior 0
+toward/triggers.xz 9929ceceecef60aaf8b9780748535070174c29a463c0e3b1b8a20606b751d5d3 leaves 240 prior 0
+beyond/blocks/high125.xz 11fa334506758aed65fb285b753da0a1f4a87b3ef12c9a7d47c93871a326eb31 leaves 1122 prior 0
+beyond/blocks/trigger37-105-125.xz 0560569988655886a3356174cd900e44545136baa3c977b3ccd8ddfdc2de6e1e leaves 799 prior 0
+toward/trigger125.xz 9a47be89a7e0f4b158ba3592d2a4b4c7ae19df16bb69227fdcfa2384b57e09e9 leaves 637 prior 0
+crown/crown.xz 1d90ab2d42453c634cf5880cb71ed34feedc6431d721845ae48d01df6025a84a leaves 647 prior 0
+after 125 floors 528 530 M below 125
+after 105 floors 543 545 M below 105
+after 90 floors 559 561 M below 90
+after 74 floors 573 575 M below 74
+after 60 floors 584 586 M below 60
+after 49 floors 595 597 M below 49
+after 38 floors 595 607 M below 38
+beyond/blocks/march150.xz 756f29a820c111b382f80c857acf7b7e3a52fd0e1ad47959ecef7e65fc2f6953 leaves 1121 prior 3
+beyond/blocks/trigger38-125-150.xz 764f0d3000a4fe4e54783659134ee64a77ace16afd1749603fdd4801b472df9a leaves 1233 prior 0
+outer/blocks/prefix.xz 721a2174135507880df667fcac4cf4b5ba23070393afc390523bff7e2ebb4e21 leaves 1686 prior 0
+outer/blocks/tails.xz 874e27cae594544fa7f8eac9f893d97b1363e649e4c6da53587f787eb802238a leaves 1203 prior 0
+outer/blocks/case37.xz 7b9e2a44efca69f0c092eb53aee42236e5a14a725eb22f972ae1dd17f8aadc1c leaves 3209 prior 0
+PASS coverage 15574 stored leaves 14470 needed including 5298 descent
+arithmetic rows requested 320
+verified floors/floors.xz 16 margin 0.00031758218309985126 CPU 4.118
+verified paired/level49.xz 7 margin 7.642083622183542e-05 CPU 2.788
+verified paired/level60.xz 7 margin 3.793958208486711e-05 CPU 1.83
+verified paired/level74.xz 11 margin 0.0001624662644408302 CPU 3.398
+verified paired/level90.xz 16 margin 1.3953752698192533e-05 CPU 4.228
+verified beyond/blocks/high105.xz 8 margin 2.2428462613355273e-05 CPU 1.342
+verified beyond/blocks/trigger37-90-105.xz 9 margin 1.7348120848303933e-05 CPU 3.409
+verified toward/triggers.xz 6 margin 6.7266442015601e-05 CPU 2.493
+verified beyond/blocks/high125.xz 24 margin 6.66708865244558e-05 CPU 4.827
+verified beyond/blocks/trigger37-105-125.xz 18 margin 2.1302094778796723e-05 CPU 6.858
+verified toward/trigger125.xz 14 margin 6.266455446191083e-05 CPU 4.253
+verified crown/crown.xz 4 margin 5.572806199349851e-05 CPU 1.83
+verified beyond/blocks/march150.xz 24 margin 8.608515795938124e-05 CPU 5.205
+verified beyond/blocks/trigger38-125-150.xz 27 margin 2.0078027772818513e-05 CPU 7.092
+verified outer/blocks/prefix.xz 36 margin 2.9792571921483075e-05 CPU 8.895
+verified outer/blocks/tails.xz 26 margin 0.0002169922032910774 CPU 4.662
+verified outer/blocks/case37.xz 67 margin 3.7379389168812304e-05 CPU 13.086
+PASS arithmetic --spot 320 minimum excess 1.3953752698192533e-05 boxes 211687214 CPU 80.313 fallback 0

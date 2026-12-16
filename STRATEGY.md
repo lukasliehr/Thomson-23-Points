@@ -1,5 +1,7 @@
 # A route to a small computer-assisted proof for 23 charges
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 See [the follow-up](DAY.md) for completed full orders, new inequalities, refined intervals and measured timings. The calculations below describe the initial study.
 
 **Recommendation.** Work with triangulations of the actual convex hull. Eliminate a whole triangulation, including every compatible set of weak edges, in one comparison whenever possible. The [hull reduction](HULL.md), [universal edge polynomial](faces/README.md) and [local comparison](candidate/README.md) are proved. The number of difficult triangulations and the cost of the last comparisons are open. I would test the difficult end of the search before committing to a complete run.

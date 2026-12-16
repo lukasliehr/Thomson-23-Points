@@ -4,7 +4,7 @@
 
 ## Environment
 
-The reference platform is Worldstream, x86-64 Linux, little endian, IEEE binary64 with AVX-512, GNU C and C++ 15.3, Python 3.12.16, NumPy 2.5.5 and python-flint 0.8.0. Use the shell tools invoked by the scripts including Bash, GNU coreutils, tar, gzip, xz, sed, awk and xargs. The included generator archive provides plantri 5.8. The verifier checks the source hash. The replay makes no calls to a mathematical optimization solver.
+The reference platform is Worldstream, x86-64 Linux, little endian, IEEE binary64 with AVX-512, GNU C and C++ 15.3, Python 3.12.16, NumPy 2.5.5 and python-flint 0.8.0. Use the shell tools invoked by the scripts including Bash, GNU coreutils, tar, gzip, xz, sed, awk and xargs. The included generator archive provides plantri 5.8. The verifier checks the source hash. The bulk code proposes coefficients numerically and proves acceptance by integer inequalities. No external optimization solver is required.
 
 Use a clean checkout or an extracted source archive. The parent directory must be writable and have room for scratch copies, generated tables, programs, streams and logs. Keep Python assertions enabled. Retain the supplied compiler flags. In the Worldstream account the environment is selected by prepending the existing Python installation to the path.
 
@@ -41,3 +41,13 @@ JOBS=8 bash verification/review.sh --only-final
 The [integer check](verification/exact.py) verifies the orientation and orders of all six symmetries, the 20 regular-case identifiers, arithmetic margins and an elementary diagonal-flip invariant. The [second decoder](verification/review.py) reconstructs the orbit labels and interval schedule independently of the principal Python decoders. It uses the same C++ arithmetic kernels. The first review command checks domain coverage only. The second repeats the 3,209 final arithmetic comparisons. Omitting both flags rechecks the arithmetic for all 14,470 selected leaves. These controls are separate from discovery.
 
 For the three terminal regions in isolation run `JOBS=8 bash descent/complete.sh`. This alone does not establish the needed graph classification or geometric input bounds. `bash reduction.sh audit` alone also omits arithmetic stages. Earlier partial schedules are preserved as research history.
+
+## Independent reconstruction and diagnostics
+
+* The [two decoders](verification/compare_readers.py) built identical multisets of 14,470 complete records. This [comparison](verification/compare.log) checks byte equality of the interval matrices and signed coefficients, including multiplicities. Run `bash verification/compare_readers.sh` to repeat it.
+* The second decoder passed [all 3,209 final comparisons](verification/final.log) and [320 checks spread over the input files](verification/spot.log). For the latter use `JOBS=4 bash verification/review.sh --spot`.
+* The [kernel review](KERNEL_REVIEW.md) derives the enclosure formulas. The [arithmetic diagnostics](audit/README.md) include a numerical eigenvalue check of all 4,383 angular matrices, independent differentiation at selected boxes, and a tighter scalar replay of 16 narrow-margin leaves. These controls are additional to the directed proofs.
+
+## Export a source archive
+
+From a Git checkout run `bash package-disk.sh`. This exports the entire tracked revision with its witnesses and writes a SHA-256 file next to the repository. A directory can be passed as the first argument. Run the verification directly after extracting the archive. The export never depends on untracked files in a research directory.

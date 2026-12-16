@@ -1,5 +1,7 @@
 # The 63-contact case is sufficient for the reference solution
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 [Arithmetic checker](intact.py) · [Further orbit-38 checks](trigger.py) · [Orbit-38 records](logs/bands) · [Remaining boundary comparisons](logs/intact)
 
 **Theorem.** Assume the hypotheses and verified reductions in this repository. A global minimizer for 23 points whose smallest hull-edge product is at least $542/1024=0.529296875$ is congruent to the [isolated reference solution](../candidate/README.md). In particular this holds if there are 63 contacts at threshold $0.53$. Equivalently a noncongruent global minimizer would have to possess an edge of product strictly below $542/1024$.

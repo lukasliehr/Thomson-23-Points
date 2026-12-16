@@ -75,7 +75,7 @@ $$
 
 Some final comparisons use an additional [angular quadratic form](crown/README.md). Recenter the angle deviations at each vertex so they sum to zero. Eliminate one corner per vertex. Positivity on the resulting 166 variables permits subtracting a sum of face quadratics even when an individual summand has either sign. A preconditioned, outward-enclosed matrix test proves positivity.
 
-In each continuous test the energy must have a certified lower endpoint strictly above $U$. Every interval split requires both closed children. A potential minimum located by the optimizer is only a way to propose signed coefficients. The interval check accounts for all products in the box. In particular no approximate minimization, numerical Hessian sign or sample grid is a proof of exclusion.
+In each exclusion test the energy must have a certified lower endpoint strictly above $U$. Every interval split requires both closed children. A potential minimum located by the optimizer is only a way to propose signed coefficients. The interval check accounts for all products in the box. In particular no approximate minimization, numerical Hessian sign or sample grid is a proof of exclusion.
 
 | Exhaustive step | Remaining graph keys |
 |---|---:|
@@ -172,7 +172,7 @@ Suppose first $v\le485$. Move an orbit-38 edge realizing $v$ to $(0,2)$. The [in
 
 Now suppose $u\le508$. Move an orbit-37 edge realizing $u$ to $(2,6)$. Keep the upper bound 508 on this edge only, the lower bound 485 on all six edges of orbit 38 and the individual floors. The [final 3,209 leaves](outer/logs/case37) exclude the entire resulting box. Hence $u>508$.
 
-We have proved the two inequalities required in the preceding step. The local comparison forces $X\cong P$. This proves the claimed minimum and uniqueness. The last part of the proof uses exactly $720+5298+1121+1233+1686+1203+3209=14470$ signed leaves.
+We have reached the sufficient rectangle $u\ge508$, $v\ge485$ proved above. The local comparison forces $X\cong P$. This proves the claimed minimum and uniqueness. The last part of the proof uses exactly $720+5298+1121+1233+1686+1203+3209=14470$ signed leaves.
 
 ## 6. The symmetry and reflection distinction
 

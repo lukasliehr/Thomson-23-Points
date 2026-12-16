@@ -1,5 +1,7 @@
 # Complete hull exclusions in the 38-graph fullerene queue
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 [Replay results](verified.log) · [Excluded graph relabelings](matched.json) · [Remaining graph6 keys](remaining.g6)
 
 **The checker excludes 20 of the 38 graphs.** Fifteen need one comparison each. Five more use complete binary trees with 4, 4, 9, 13 and 14 leaves. The 59 leaves required 39,227,672 interval nodes in all. The recorded verifier times add to 58.077 CPU seconds on Worldstream, excluding compilation, label matching and numerical search. The minimum displayed lower bound across the admitted graphs is 203.93026584453, on graph 139.

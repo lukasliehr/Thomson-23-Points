@@ -1,6 +1,8 @@
 # The 378 hardest cases from the graph pass
 
-[Signed witnesses](certs/) · [Complete graph replay](replay.log) · [Conditional thresholds](caps.csv) · [Conditional tree thresholds](conditional.csv)
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
+[Signed witnesses](../rapid/trees/) · [Complete graph replay](../rapid/replay.log) · [Conditional thresholds](caps.csv) · [Conditional tree thresholds](conditional.csv)
 
 Of 378 graphs, **249 are excluded in full**, 125 by one comparison and 124 by trees. In total 719 leaves passed. The smallest certified excess over $U$ was greater than $7.85\cdot10^{-6}$. The 129 outstanding graphs include the reference solution.
 
@@ -30,7 +32,7 @@ This is Cauchy–Schwarz applied to $x_i+x_j$ and $\sum_{k\in C}x_k$. In the cod
 
 ## File format and continuous verification
 
-Each compressed JSON file is a pair consisting of the zero-based graph index in [the original queue](../next/queues/order23-through-six.g6) and a tree. A split is the four-element array $[e,m,L,R]$. The left child appends $t_e\le m/1024$ and the right one $t_e\ge m/1024$. All edges are indexed lexicographically from zero. [verify.py](verify.py) reconstructs the intervals and requires both closed children. At an uncut root they are $[319/1024,828/1024]$, supersets of the actual edge intervals.
+The original logical record is a pair consisting of the zero-based graph index in [the original queue](../next/queues/order23-through-six.g6) and a tree. The compact archive separates the JSON tree from the coefficient stream. A split is the four-element array $[e,m,L,R]$. The left child appends $t_e\le m/1024$ and the right one $t_e\ge m/1024$. All edges are indexed lexicographically from zero. [The current reader](../rapid/check.py) reconstructs the intervals and requires both closed children. At an uncut root they are $[319/1024,828/1024]$, supersets of the actual edge intervals.
 
 A leaf gives 4,952 signed integers. The first 3,312 are six $24\times23$ factors in units $2^{-25}$. Next are 23 angle multipliers, 63 rows of 12 hinge coefficients, 63 rows of 10 transfer coefficients, 63 opposite triples and 42 trial floors, all in units $2^{-28}$. Signs, magnitudes, opposite-pair reuse, face counts and final lower endpoints are checked by [verify.cpp](verify.cpp). The interval arithmetic and adaptive criteria are as in [the preceding comparison](../stage3/README.md). The depth guard keeps every dyadic endpoint exactly representable. The signed transfer and opposite triple are independent of any generator's labeling conventions once the graph key and its ordered pairs are fixed.
 
@@ -40,4 +42,4 @@ A separate family of 128 files in [ceilings](ceilings/) each has form $[i,a,W]$.
 
 The [final charts](../stage3/remaining/charts.jsonl.xz) take the best certified threshold per graph, including the independent [two earlier conditional bounds](../alternatives/README.md). The result requires a weak edge on 124 of 128 alternatives. All 128 require an edge product strictly below $.545$.
 
-Run `JOBS=8 bash link/replay.sh` on Worldstream. For just the conditional results use `bash link/replay.sh conditional`. The interpreter and optimizer that proposed the numerical parameters are unnecessary for validation. The recorded full-tree replay was run in six disjoint batches and joined by SHA-256 of every certificate. The default driver reads every certificate afresh.
+Run `JOBS=8 bash link/replay.sh conditional` on Worldstream for these conditional results. The complete records are now stored in the [compact archive](../rapid/README.md) and verified by `JOBS=8 bash rapid/replay.sh`. The [main entry point](../check.sh) invokes both.

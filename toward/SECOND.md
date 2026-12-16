@@ -1,5 +1,7 @@
 # A second weak edge is necessary on the candidate graph
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 Let $s_1\le s_2\le\ldots\le s_{63}$ be the hull-edge products in nondecreasing order with multiplicities. Every global minimizer not congruent to the isolated reference would have to satisfy
 $$s_1<542/1024,\qquad s_2<576/1024=9/16.$$
 

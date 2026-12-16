@@ -1,5 +1,7 @@
 # The 63-contact case has only the candidate graph
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 Use the hypotheses and 129 keys of [the global hull reduction](../GLOBAL.md). Let $s$ be the smallest of the 63 edge products in the chosen triangulation. If $s\ge542/1024=0.529296875$, its graph is the candidate, number 600 in [min5.g6](../maps/min5.g6) or 1755 in the [queue](../next/queues/order23-through-six.g6). In particular this applies if there are 63 contacts at threshold 0.53, by the exposed-edge result.
 
 The assertion concerns only the graph. The labeled realization on graph 600 and all weaker-edge configurations still require separate arguments.

@@ -1,5 +1,7 @@
 # The 23-point Thomson problem reduced to 129 triangulations
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 [Open graphs and degrees](stage3/remaining/open.csv) · [Combined check](stage3/logs/combine) · [Conditional comparisons](stage3/logs/charts) · [Candidate exterior](chamber/open-slabs.json) · [Replay](global.sh)
 
 The full census has been covered. Subject to the mathematical inputs, plantri 5.8 generation and the arithmetic checks below, a stationary configuration of 23 distinct unit vectors with

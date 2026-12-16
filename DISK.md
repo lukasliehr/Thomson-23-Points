@@ -1,5 +1,7 @@
 # The 23-point Thomson problem reduced to four triangulations
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 [Graph keys](families/open/graphs.csv) · [Three quadrilaterals](families/NEAR.md) · [Compact tests](families/open/three.json) · [Second cover](families/open/tests.json) · [Coverage audit](families/logs/coverage) · [Replay](reduction.sh)
 
 **Status.** The computer-assisted reduction excludes **125 of the previous 129 triangulations**. All four remaining graphs have twelve vertices of degree five and eleven of degree six. Each of the three alternatives differs from the proposed minimizer by just one or two diagonal exchanges after a suitable relabeling. The complete proof still requires two continuous exclusions. The first includes all three alternative graphs. Neither exclusion is established here. Global minimality and uniqueness remain open.

@@ -1,5 +1,7 @@
 # Replaying the 23-point work
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 There are two packages. The reduction package is sufficient for the new structural results, the isolated solution and the two comparisons on graph 744. The research package adds the sampled hull cells, two complete small map families with partial exclusions, the uncorrected contact pilots, proposal scripts and the counting source. **Neither package asserts global optimality.**
 
 All compilation was on Worldstream under `/home/lukas/N23-route`. I used the existing `$HOME/N16/env/py/bin` toolchain as a PATH prefix. The checked environment included Python 3.12.16, python-flint 0.8.0, NumPy 2.5.5 and a C++20 compiler supporting signed 128-bit integers. Use an x86-64 little-endian build with assertions enabled. No solver, numerical fitting, Lean installation or graph generator is needed for the compact replay.

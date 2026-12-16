@@ -1,5 +1,7 @@
 # What remains after the graph classification
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 [Graph classification](../continuation/CLASSIFICATION.md) · [Coupled proof](README.md) · [Arithmetic log](logs/check90)
 
 Let $a$ and $b$ be the minimum edge products on the following two orbits in the [reference labeling](../candidate/graph.json).

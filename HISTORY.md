@@ -1,5 +1,7 @@
 # Thomson 23 — a rigorous reduction and a route to the global proof
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 ## Current reduction to a common disk
 
 **[Two remaining comparisons](DISK.md)** · [Graph keys](families/open/graphs.csv) · [Shared chart](families/README.md) · [Compact verification](rapid/README.md) · [Timed parallel replay](parallel.sh)

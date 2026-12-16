@@ -1,5 +1,7 @@
 # Can a complete 23-point proof fit in one day on Worldstream?
 
+> Historical checkpoint. See the [final proof](PROOF.md) and [current verification instructions](VERIFICATION.md) for the complete argument.
+
 **The bulk computation looks affordable. The final exclusions remain the obstacle.** I estimate about **15.6 CPU-hours** to reach the difficult cases, before accounting for the unresolved part of the proof. I cannot yet support a 24-hour claim for the complete CAP. The largest advance since the first study is a global restriction proved by exhausting 46,196,160 cores. A triangulation of a minimizing hull has **at most one degree-three vertex**.
 
 [Proof of that restriction](next/PROOF.md) · [Verification guide](next/README.md) · [Measured counts](next/summary.log) · [Candidate endgame](endgame/README.md)

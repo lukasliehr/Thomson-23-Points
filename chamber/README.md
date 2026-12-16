@@ -1,5 +1,7 @@
 # A larger region for the candidate triangulation
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 **Seventeen exterior comparisons suffice in place of 22.** The five upper tests on pair orbits 43–47 may all be dropped from the cover. This removes upper restrictions on 27 individual edges simultaneously. The upper widths on another 12 edges double from 0.033 to 0.066. The [17 remaining comparisons](open-slabs.json) include both sides of the weakest orbit, including $t_{2,6}\le0.53$ in its lower test. None of these 17 exclusions is claimed here.
 
 Run `bash chamber/check.sh` from the project root using Python with python-flint 0.8.0. [The replay](replay.log) reuses the [previous endgame](../endgame/README.md) but recomputes its numerical bounds. It uses no numerical optimizer.

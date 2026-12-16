@@ -20,16 +20,9 @@ For the bulk inequalities use the [integer acceptance argument](../next/PROOF.md
 
 ## Matching the queue
 
-The 5,391 low-band keys consist of 5,363 byte matches to [the earlier 5,384 keys](../charges/open-first.g6), 21 relabelings of the other keys, and seven additional graphs. [match.py](match.py) verifies the [bijections](proofs/relabel.json) by equality of the entire adjacency matrix. All 5,384 earlier keys are thus used exactly once. The seven additions and all 212 keys in bands 7–10 are checked directly in [the 219-record stream](proofs/broad.xz). The older four high-band sample witnesses are redundant and are never added to coverage.
+The [graph coverage checker](../families/coverage.py) takes the exact union of the three ledger outputs. It replaces 21 keys using [full adjacency permutations](proofs/relabel.json). This gives 5,603 keys in the labels used for verification. The [compact arithmetic replay](../rapid/replay.sh) and the [regular graph comparisons](../regular/README.md) together account for all keys up to the four-graph checkpoint. The [continuation](../continuation/CLASSIFICATION.md) then excludes three more.
 
-| Check on the 5,384 mapped keys | New graph exclusions | Remaining |
-|---|---:|---:|
-| Graph-specific factors and signed transfers | 4,720 | 664 |
-| Added opposite-pair terms | 21 | 643 |
-| [Bounded hinge and degree-ten transfer](../charges/extended/README.md) | 254 | 389 |
-| [Fullerene checks including trees](../regular/README.md) | 11 | 378 |
-
-The third and fourth rows contain 332 and 20 certificates respectively before removing overlaps. The remaining [378](proofs/open-base.g6) are the inputs to [the joint comparison and deeper trees](../link/README.md). [combine.py](combine.py) constructs the final list by exact keys. A numerical deficit is never a certificate of a possible minimizer.
+The graph-specific inequality below describes the design. Its signed witnesses have been re-encoded in the [joint format](../link/README.md), so no earlier numerical fitting output is needed.
 
 ## A graph-specific face inequality
 
@@ -50,9 +43,9 @@ The optional opposite transfer uses [the midpoint and normal inequalities](../re
 
 ## Continuous arithmetic and validation
 
-[verify.cpp](verify.cpp) and [box.hpp](box.hpp) need no optimizer. Each plain record has 4,133 signed little-endian 32-bit entries. The six factors use scale $2^{-25}$, then the 23 angle coefficients, 63 rows of six hinge weights, 63 rows of six transfer coefficients and 42 trial floors use scale $2^{-28}$. Opposite records insert $63\times3$ additional coefficients before the trial floors. The magnitude guard on factors makes all partial 24-term integer scalar products smaller than $2^{57}$. The archives separate the four byte planes before XZ compression. [unpack.py](unpack.py) restores exact graph-key and witness order.
+The [scalar verifier](../link/verify.cpp) uses the [interval primitives](../link/box.hpp). Each compact record has 4,952 signed little-endian 32-bit entries as specified in the [replay guide](../rapid/README.md). Degree-ten transfers and the bounded hinge supplement the notation above. The magnitude guard on factors makes all partial 24-term integer scalar products smaller than $2^{57}$. The archives separate the four byte planes before XZ compression.
 
-All proof arithmetic is binary64 round-to-nearest with contraction disabled. Basic operations and square roots are enclosed by padding each computed endpoint $x$ by $(1+|x|)2^{-50}$ outward, which covers both roundings even near zero. The arctangent uses reciprocal reduction, halving twice or three times and a checked $|z|<.2$. The alternating series through degree 23 has error at most $.2^{25}/25<2\cdot10^{-19}$. The original exploratory checker had an incorrect double alternation in this series. It was corrected before the 5,388 proposals were rechecked, including the failures. The stored decisions all come from the corrected version. The current [test](test.cpp) and [long-double cross-check](../chamber/audit/README.md) are regression tests. The proof uses the enclosures.
+The scalar arithmetic here uses binary64 round-to-nearest with contraction disabled. Basic operations and square roots are enclosed by padding each computed endpoint $x$ by $(1+|x|)2^{-50}$ outward, which covers both roundings even near zero. The arctangent uses reciprocal reduction, halving twice or three times and a checked $|z|<.2$. The alternating series through degree 23 has error at most $.2^{25}/25<2\cdot10^{-19}$. The original exploratory checker had an incorrect double alternation in this series. It was corrected before the 5,388 proposals were rechecked, including the failures. The stored decisions all come from the corrected version. The [long-double cross-check](../audit/README.md) is a regression test. The proof uses the enclosures.
 
 Edge-product boxes start at $[319/1024,828/1024]^3$. Dyadic centers, radii and endpoints stay exact under the index limit. Let $G=\det(\operatorname{Gram}-.81^2\mathbf1\mathbf1^T)$. The supporting plane implies $G\ge0$. A negative upper bound rejects a box. Otherwise, when $D^2$ is proved above $.001$, the verifier encloses the face value at the midpoint and its derivatives over the box. It may subtract $\mu G$ for any $\mu\ge0$. The midpoint lower bound minus each coordinate radius times the maximum absolute derivative is valid throughout the box. The two children are necessary whenever this bound fails. The centered angular derivative (times $D$) is
 $$
@@ -67,4 +60,4 @@ The univariate verifier uses derivative signs and a centered Taylor bound, with 
 
 ## Replay
 
-Run the commands in [the global guide](../GLOBAL.md) in a fresh extraction. The full generation driver is [bulk-replay.sh](bulk-replay.sh). For the two continuous checks alone use `JOBS=8 bash stage3/replay.sh base broad`. These checks process 4,745 and 219 signed records, including the four redundant sample records. The helper for examining the final keys is `(cd stage3 && python3 -B combine.py)`. The comparison script checks aggregate coverage and assumes all individual programs have been verified separately.
+Follow the [complete verification guide](../VERIFICATION.md). To regenerate only the streams run `CORES=26 bash stage3/bulk-replay.sh`. The [bulk driver](bulk-replay.sh) compiles its programs, runs the three bands and compares all regenerated outputs to the [ledger](ledger/). Run `JOBS=8 bash rapid/replay.sh` for the continuous compact checks, including the final continuations. Neither command by itself is the entire proof.

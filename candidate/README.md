@@ -1,5 +1,7 @@
 # Candidate comparison for 23 points
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 Run `bash candidate/check.sh` from the project root using Python, python-flint 0.8.0 and NumPy. [The replay](replay.log) ran on worldstream. The [survey's local argument](../references/study/study/LOCAL.md) and its two checks supply an exact stationary local minimizer $P$ within $10^{-43}$ coordinatewise of the row-normalized [integer table](reference.txt), $E(P)<203.930190663$, and six graph symmetries.
 
 Write $D=Y-P$ after orthogonal alignment minimizing $\|D\|_F$. Let $d$ stack its rows, $s_i=\|d_i\|^2$, $S=\sum s_i$, $\Delta=YY^T-PP^T$, and $\delta^2=\sum_{i<j}\Delta_{ij}^2$. The new checks prove

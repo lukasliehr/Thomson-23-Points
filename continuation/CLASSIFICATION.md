@@ -1,5 +1,7 @@
 # Graph 600 is forced
 
+> This section records one stage of the proof. [The final argument](../PROOF.md) resolves the cases that remained at this checkpoint.
+
 Write $E(X)=\sum_{i<j}(2-2x_i\cdot x_j)^{-1/2}$ for 23 distinct unit vectors. Subject to the [earlier lemmas and exhaustive plantri enumeration](../DISK.md), every stationary configuration with $E\le203.930190663$ has a simplicial convex hull whose graph is isomorphic to **600** in the [minimum-degree-five list](../maps/min5.g6), equivalently queue 1755. All indices start at zero. In particular this holds for a global minimizer, since the [validated reference solution](../candidate/README.md) has smaller energy than this ceiling.
 
 The [four-graph reduction](../DISK.md) and [continued interval comparisons](milestones.md) leave two cases after stage 03. All 63 single changes of diagonal on each remaining triangulation have been checked. None yields either of those two graphs. Hence the actual hull must be simplicial, since a flat facet would allow another triangulation by changing a diagonal. The stage 04 comparison leaves 25 unresolved conjunctions for graph 486 and the candidate. The following last step removes graph 486.
