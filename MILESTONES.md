@@ -25,3 +25,7 @@ The three possible alternatives require two distinct edge products below 0.55273
 ## Two larger certified regions on graph 600
 
 The new [angular metric](crown/README.md) couples the 126 spherical angles and the 63 edge products. [The orbit-38 proof](crown/proof.log) passed on 647 leaves. A further [361 leaves](paired/logs/check49) give a joint improvement of the two lower bounds. See [the precise union of sufficient regions](paired/README.md). Global uniqueness remains open.
+
+## A second coupled step
+
+The new [level-60 certificate](paired/logs/check60) gives sufficient lower bounds $573/1024$ and $575/1024$ for the two smallest orbit products. The checkpoint uses 142 angular-metric leaves on orbit 37, 39 on orbit 38, and 203 more comparisons on the other orbits. This strictly enlarges the level-49 region.

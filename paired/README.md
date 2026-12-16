@@ -5,8 +5,8 @@
 This calculation starts after [the hull classification](../continuation/CLASSIFICATION.md). Let $a$ and $b$ be the smallest inner products in edge orbits 37 and 38 respectively, in the [candidate labeling](../candidate/graph.json). They are minima of six products each. No symmetry of the point configuration is assumed.
 
 A global minimizer with
-$$1024a\ge584,\qquad1024b\ge586$$
-is congruent to the isolated candidate. The [first coupled replay](logs/check49) verifies 361 additional leaves. Independently, [the orbit-38 reduction](../crown/proof.log) gives the same conclusion for $a>0.580598595$ and $1024b\ge545$. These two sufficient conditions apply on different rectangles. The two loosest thresholds cannot be combined.
+$$1024a\ge573,\qquad1024b\ge575$$
+is congruent to the isolated candidate. The [replay through level 60](logs/check60) verifies 745 additional leaves, 361 at level 49 and 384 at level 60. Independently, [the orbit-38 reduction](../crown/proof.log) gives the same conclusion for $a>0.580598595$ and $1024b\ge545$. These two sufficient conditions apply on different rectangles. The two loosest thresholds cannot be combined.
 
 ## Proof of the coupled condition
 
