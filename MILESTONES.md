@@ -49,3 +49,7 @@ The [new replay](paired/logs/check90) covers the 17 previously open boxes with 3
 ## A second weak edge
 
 The [430-leaf check](toward/SECOND.md) proves that a noncongruent global minimizer would have to have at least two hull-edge products strictly below $9/16$, including at least one strictly below $542/1024$. The [remaining regions](OPEN.md) are expressed with both of these necessary conditions.
+
+## First extension below the level-90 rectangle
+
+A further [502 interval leaves](beyond/logs/high105) establish $M<105$ under $u\ge528$, $v\ge530$. This completes the [sufficient condition](beyond/README.md) $u\ge543$ and $v\ge530$. A different minimizer must have $u<543$ or $v<530$.

@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Any different global minimizer would have to have the same graph as the candidate and a [smallest edge product below $542/1024$ and a second below $9/16$](toward/SECOND.md). If $a$ and $b$ are the minimum products in orbits 37 and 38, it must also satisfy $1024a<543$ or $1024b<545$. The weak-edge problem remains open.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Any different global minimizer would have to have the same graph as the candidate and a [smallest edge product below $542/1024$ and a second below $9/16$](toward/SECOND.md). If $a$ and $b$ are the minimum products in orbits 37 and 38, it must [also satisfy](beyond/README.md) $1024a<543$ or $1024b<530$. The weak-edge problem remains open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 
