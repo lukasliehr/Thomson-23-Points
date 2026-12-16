@@ -13,3 +13,4 @@ ln -s vector.so cuts.so
 python3 -B ../high.py ../blocks/high105.xz
 python3 -B ../first.py 90 105
 python3 -B ../high.py ../blocks/high125.xz
+python3 -B ../first.py 125 150 38

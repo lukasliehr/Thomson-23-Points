@@ -52,7 +52,7 @@ def unpack(source):
 
 if __name__=='__main__':
     tasks,parts,lo=unpack(sys.argv[1])
-    assert lo==[380,380,388,414,410,438,476,530,552,604,594]
+    assert lo==[400,400,410,438,432,456,494,552,570,622,611]
     with Pool(int(os.environ.get('JOBS',4))) as pool:
         rows=pool.map(prove,tasks,chunksize=1)
     assert len(rows)==len(tasks)

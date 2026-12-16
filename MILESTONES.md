@@ -61,3 +61,7 @@ The [first trigger](beyond/logs/first105) closes with 375 angular comparisons. T
 ## Upper and lower restrictions on the weak edge
 
 The [234-leaf calculation](floors/check.log) improves all eleven orbit minima without assumptions on contact counts. The [1,122 additional higher-score leaves](beyond/logs/high125) complete the condition $u\ge528$, $v\ge510$. A different minimizer must therefore have $380<1024s_1<528$. The condition on the smallest hull edge alone suffices at threshold $0.515625$. The earlier nonedge cap exceeds this threshold, so a count of all pairs above this lower threshold need not give the same criterion.
+
+## Narrowing the admissible range from below
+
+The [720-leaf proof](floors/check.log) replaces the 234-leaf checkpoint. Every hull edge now has product strictly above $400/1024$, and a competitor still requires one below $528/1024$. In particular the maximum higher score is below 245. The [next conditional comparison](beyond/logs/second150) proves that $u\ge508$ and $485\le v\le510$ would require $M>150$.

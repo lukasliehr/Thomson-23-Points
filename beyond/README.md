@@ -27,6 +27,10 @@ Under $u\ge508$, $v\ge510$ the argument of the first paragraph applies to $[125,
 
 Now impose $u\ge528$, keeping $v\ge510$. The case $v\ge530$ is already proved. For $510\le v\le530$ use $M<125$ and the [637 earlier leaves](../toward/logs/bands) for the corresponding orbit-38 trigger. This proves the stated sufficient condition. For the larger rectangle with $u\ge508$, $v\ge510$ the remaining case has $508\le u<528$ and $M<125$.
 
+## The next orbit-38 test
+
+[Another 1,233 leaves](logs/second150) rule out $u\ge508$, $485\le v\le510$ under $M\le150$. Indeed, move a minimum orbit-38 edge to its representative, keep all six orbit-37 products at least $508/1024$ and use the higher floors at 150. The [archive](blocks/trigger38-125-150.xz) has the same two streams as the first trigger, with the second-trigger formula for the orbit-37 floor. The [verifier](first.py) checks the marked edge, both floors and all splits. The minimum excess is greater than $1.86\cdot10^{-6}$. Configurations with $M>150$ need separate treatment.
+
 ## Replay
 
 From the repository root on Worldstream run `JOBS=10 bash beyond/replay.sh`. This supplementary calculation relies on the preceding proofs in the repository. The main replay also calls it. The numerical fitting algorithm does not participate in verification.
