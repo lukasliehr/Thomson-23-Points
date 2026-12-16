@@ -1,12 +1,12 @@
-# Extending the coupled comparison to level 105
+# Extending the coupled comparison through two higher-score tests
 
 [Independent verifier](high.py) · [First replay](logs/high105) · [Certificate](blocks/high105.xz)
 
 Use the [candidate graph](../continuation/CLASSIFICATION.md) and [the notation of the joint comparison](../paired/README.md). Let $u$ and $v$ be 1024 times the minimum products in orbits 37 and 38. Let $M$ be the maximum eligible score on orbits 39 through 47, with value zero if none is eligible.
 
-**A global minimizer with $u\ge528$ and $v\ge530$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $530/1024=0.517578125$. The weak-edge region is still open.
+**A global minimizer with $u\ge528$ and $v\ge510$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $528/1024=0.515625$. The weak-edge region is still open.
 
-## Proof
+## Level 105
 
 Assume first $u\ge528$, $v\ge530$. If $M\ge105$, choose a maximizing eligible edge and move it to the representative of its orbit $k$. The maximum does not exceed 420. For each of the nine orbits the proof covers $[105,150]$ and $[150,420]$. In each interval $[c,d]$, every product of orbit $j\ge39$ obeys
 $$1024 t_e\ge\max(319,\min(T_j-1,T_j+\beta_j-d)),$$
@@ -20,6 +20,12 @@ We can therefore assume $M<105$. Use the above floors with $d=105$ in both of th
 2. Thus $u>543$. If $v\le545$, move an orbit-38 edge attaining its minimum to the representative. The [240 earlier comparisons](../toward/logs/bands) apply because $530\le v\le545$.
 
 The remaining case $u>543$, $v>545$ follows from [level 90](../paired/logs/check90). This proves the claimed sufficient condition. The three tests use 1,117 leaves altogether, of which 877 are new beyond the preceding contact and order-statistic results. In each test we relabel one edge and impose only invariant lower bounds on other orbits.
+
+## Extending the second bound
+
+Under $u\ge508$, $v\ge510$ the argument of the first paragraph applies to $[125,150]$ and $[150,420]$. The [1,122 verified leaves](logs/high125) of the [second higher-score calculation](blocks/high125.xz) prove $M<125$ with smallest energy excess greater than $2.47\cdot10^{-6}$.
+
+Now impose $u\ge528$, keeping $v\ge510$. The case $v\ge530$ is already proved. For $510\le v\le530$ use $M<125$ and the [637 earlier leaves](../toward/logs/bands) for the corresponding orbit-38 trigger. This proves the stated sufficient condition. For the larger rectangle with $u\ge508$, $v\ge510$ the remaining case has $508\le u<528$ and $M<125$.
 
 ## Replay
 

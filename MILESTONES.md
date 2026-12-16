@@ -57,3 +57,7 @@ A further [502 interval leaves](beyond/logs/high105) establish $M<105$ under $u\
 ## Complete level 105
 
 The [first trigger](beyond/logs/first105) closes with 375 angular comparisons. Together with the 502 higher-score leaves and the earlier 240 second-trigger leaves this [proves congruence](beyond/README.md) when $u\ge528$, $v\ge530$. The necessary smallest edge product for a distinct minimizer drops below $530/1024$.
+
+## Upper and lower restrictions on the weak edge
+
+The [234-leaf calculation](floors/check.log) improves all eleven orbit minima without assumptions on contact counts. The [1,122 additional higher-score leaves](beyond/logs/high125) complete the condition $u\ge528$, $v\ge510$. A different minimizer must therefore have $380<1024s_1<528$. The condition on the smallest hull edge alone suffices at threshold $0.515625$. The earlier nonedge cap exceeds this threshold, so a count of all pairs above this lower threshold need not give the same criterion.
