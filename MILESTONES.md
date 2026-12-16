@@ -37,3 +37,7 @@ The [level-74 replay](paired/logs/check74) verified 548 more leaves on the only 
 ## A sharper joint condition and an explicit remaining cover
 
 [The partial level-90 proof](paired/FRONTIER.md) adds 749 checked leaves. It improves the sufficient joint lower bounds to $559/1024$ and $545/1024$. This is an implication for a global minimizer on the candidate graph. Seventeen explicit open boxes remain within the next rectangle, in addition to the parts below that rectangle.
+
+## The full level-90 comparison
+
+The [new replay](paired/logs/check90) covers the 17 previously open boxes with 38 additional leaves. The complete coupled certificate now has 2,080 leaves. A different global minimizer must have a product below $543/1024$ in orbit 37 or below $545/1024$ in orbit 38. [Remaining proof obligations](paired/FRONTIER.md).

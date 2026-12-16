@@ -34,7 +34,6 @@ if [[ "$mode" == full || "$mode" == records || "$mode" == endpoint ]]; then
     bash terminal/check.sh
     bash crown/validate.sh
     bash paired/replay.sh
-    bash paired/partial.sh
 fi
 (cd stage3 && python3 -B charts.py)
 python3 -B families/coverage.py

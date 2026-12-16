@@ -5,8 +5,8 @@
 This calculation starts after [the hull classification](../continuation/CLASSIFICATION.md). Let $a$ and $b$ be the smallest inner products in edge orbits 37 and 38 respectively, in the [candidate labeling](../candidate/graph.json). They are minima of six products each. No symmetry of the point configuration is assumed.
 
 A global minimizer with
-$$1024a\ge559,\qquad1024b\ge561$$
-is congruent to the isolated candidate. The [replay through level 74](logs/check74) verifies 1,293 additional leaves, 361 at level 49, 384 at level 60 and 548 at level 74. Independently, [the orbit-38 reduction](../crown/proof.log) gives the same conclusion for $a>0.580598595$ and $1024b\ge545$. These two sufficient conditions apply on different rectangles. The two loosest thresholds cannot be combined.
+$$1024a\ge543,\qquad1024b\ge545$$
+is congruent to the isolated candidate. The [replay through level 90](logs/check90) verifies 2,080 additional leaves, 361 at level 49, 384 at level 60, 548 at level 74 and 787 at level 90. Independently, [the orbit-38 reduction](../crown/proof.log) gives the same conclusion for $a>0.580598595$ and $1024b\ge545$. The coupled result at level 90 contains that earlier rectangle.
 
 ## Proof of the coupled condition
 
@@ -26,4 +26,4 @@ All numerical comparisons here are closed and include their splitting endpoints.
 
 Run `JOBS=8 bash paired/replay.sh` after the baseline and the orbit-38 input. The [independent decoder](check.py) regenerates every required domain from the stated levels. A level file contains one JSON header and two byte-plane streams, with the [same scalar and angular-metric records](../crown/README.md) as the orbit-38 proof. The first 4,952 words of each witness are mandatory. The additional 945 words occur exactly at a leaf marked 1. Leaf 0 is an ordinary signed comparison. Every other node gives an edge index, a dyadic split numerator, the low child and the high child.
 
-No bound stated here is assumed on a configuration outside the union of the proved rectangles. In particular, proving the hull graph has not established that its coordinates lie in either rectangle.
+No bound stated here is assumed on a configuration outside the proved rectangle. In particular, proving the hull graph has not established that its coordinates lie in either rectangle.

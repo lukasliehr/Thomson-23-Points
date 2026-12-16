@@ -1,25 +1,24 @@
-# The next candidate range
+# What remains after the graph classification
 
-[Exact remaining boxes](frontier.json) · [Certificate](partial90.xz) · [Arithmetic log](logs/check-partial90) · [Replay](partial.sh)
+[Graph classification](../continuation/CLASSIFICATION.md) · [Coupled proof](README.md) · [Arithmetic log](logs/check90)
 
-Continue to write $a,b$ for the minimum products in orbits 37 and 38 on the unique possible triangulation. Set $u=1024a$ and $v=1024b$. As in the [coupled proof](README.md), take the maximum eligible score on orbits 39 through 47. The new comparison is on the rectangle $u\ge543,\ v\ge545$. All higher-score cases above 90 and the entire orbit-38 case are proved. The orbit-37 case has 17 boxes left at this checkpoint.
+Let $a$ and $b$ be the minimum edge products on the following two orbits in the [reference labeling](../candidate/graph.json).
 
-## Consequence valid even with the open boxes
+| Minimum | Orbit | Pairs |
+|---|---:|---|
+| $a$ | 37 | 2–6, 3–6, 5–21, 6–9, 11–21, 14–21 |
+| $b$ | 38 | 0–2, 0–11, 3–7, 4–9, 4–14, 5–7 |
 
-**Any global minimizer with $u\ge559$ and $v\ge545$ is congruent to the isolated candidate.**
+A global minimizer that is not congruent to the isolated reference must satisfy
+$$a<543/1024\quad\text{or}\quad b<545/1024.$$
+In particular any global minimizer with all 63 edge products at least $545/1024=0.5322265625$ is congruent to the reference. This gives no guarantee that a global minimizer meets that hypothesis.
 
-Indeed, if $v\ge561$, use the previous result. Otherwise some orbit-38 edge has scaled product at most 561. If the maximum eligible score exceeds 90, the new higher-score comparisons apply under the weaker floors 543 and 545. In the remaining case move the small orbit-38 edge to its representative. The orbit-38 trigger uses its upper bound 561 and the floors 559 and 545, so this is excluded too. This argument includes equality at $u=559$.
+## How the previous 17 boxes closed
 
-## Exact remaining cover
+The [earlier partial proof](https://github.com/lukasliehr/Thomson-23-Points/tree/123a810fd7eac7ccf6ef632c0ff9bb84691bbc9e/paired) used 749 leaves and left 17 boxes in the level-90 comparison on orbit 37. The updated level file contains those 749 leaves and 38 additional ones. For the latter the search often chose the center of the angular quadratic correction using products sampled at a constrained numerical configuration. No assertion concerning optimality, stationarity or even exact feasibility of that numerical configuration is needed. The checker reads the dyadic center, recomputes the corrections, verifies positive definiteness on the linear subspace, and compares energy using interval arithmetic.
 
-A noncongruent global minimizer must therefore have at least one of the following properties.
+[The resulting proof](level90.xz) covers all 292 leaves on orbit 37, 118 on orbit 38, and 377 on higher-score cases. The new stage has minimum excess over the ceiling greater than $5.76\cdot10^{-7}$. The decoder accepts no unproved leaves for this file.
 
-* $u<543$.
-* $v<545$.
-* $543\le u<559$ and $v\ge545$, with one of the 17 recorded conjunctions after moving a minimum edge of orbit 37 to $(2,6)$.
+## Further work
 
-To prove the last statement, first exclude higher scores above 90. Then use the orbit-37 trigger with $543\le1024t_{2,6}\le559$ and $v\ge545$. Its 254 accepted leaves and 17 unproved boxes cover the whole domain. [partial.py](partial.py) reconstructs the exact intervals by traversing both children of every split. Each negative-one leaf is an unproved box. A negative-one leaf is rejected on every case other than orbit 37. All other leaves are checked exactly as in the coupled proof. For the 38 trigger there are 118 accepted leaves. There are another 377 accepted leaves in the higher-score cases.
-
-In the last bullet the other products are quite restricted. The 17 boxes all require $v\ge587$ and at least four of the five other orbit-37 products to be at least $586/1024$. In fact, in these labels only $(2,6)$ and $(11,21)$ can fall below $586/1024$ in orbit 37. These are the two disjoint diagonals that also occur in the [graph reduction](../continuation/TWO.md). This is a necessary condition in this part of the domain. The other two bullets still require proof, and the number 17 does not measure their difficulty.
-
-The entries of `boxes` are integer pairs of endpoints divided by 1024, indexed by `edge_order` in candidate labels. The arrays `lower` and `upper` are the coordinatewise minima and maxima of these endpoints. The verifier regenerates the JSON byte for byte. Run `JOBS=8 bash paired/partial.sh` after the preceding stages.
+One sufficient plan is to choose a minimum edge of orbit 37 and exclude $1024a\le543$ on the whole candidate domain. Then exclude $1024b\le545$ assuming all six products in orbit 37 are at least $543/1024$. Each representative is justified by the graph action. Bounds proved only inside the higher rectangle cannot be used unconditionally here. The cost of the missing regions is unknown.
