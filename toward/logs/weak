@@ -1,0 +1,10 @@
+archive d44c1b491de2e069efc2aa63af55cee28fe1774da47ade8a5752917bf886b0ef
+orbit 37 minimum 319 440 other floor 576 leaves 1 excess 0.00112073397264023
+orbit 37 minimum 440 480 other floor 576 leaves 10 excess 6.503805933810719e-06
+orbit 37 minimum 480 510 other floor 576 leaves 39 excess 4.0216726062247654e-05
+orbit 37 minimum 510 542 other floor 576 leaves 195 excess 1.89375611192588e-07
+orbit 38 minimum 319 440 other floor 576 leaves 1 excess 0.00022780918447917723
+orbit 38 minimum 440 480 other floor 576 leaves 11 excess 2.9175568101003053e-05
+orbit 38 minimum 480 510 other floor 576 leaves 29 excess 1.1207971282622954e-05
+orbit 38 minimum 510 542 other floor 576 leaves 144 excess 4.9334233827025244e-06
+PASS second smallest below 576 /1024, leaves 430 least 1.89375611192588e-07 CPU 58.485517377 fallback 0

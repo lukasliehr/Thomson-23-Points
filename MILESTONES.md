@@ -45,3 +45,7 @@ The [new replay](paired/logs/check90) covers the 17 previously open boxes with 3
 ## All 63-contact minimizers
 
 [The completed contact theorem](toward/README.md) covers any global minimizer with all edge products at least $542/1024$. It uses the new 240-leaf conditional trigger and 610 additional verified leaves beyond the level-90 result. Another 637 leaves establish a conditional restriction further below the contact threshold. Configurations with one or more weaker edges still need proof.
+
+## A second weak edge
+
+The [430-leaf check](toward/SECOND.md) proves that a noncongruent global minimizer would have to have at least two hull-edge products strictly below $9/16$, including at least one strictly below $542/1024$. The [remaining regions](OPEN.md) are expressed with both of these necessary conditions.

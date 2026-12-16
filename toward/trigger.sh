@@ -14,3 +14,4 @@ python3 -B ../trigger.py ../triggers.xz
 python3 -B ../trigger.py ../trigger125.xz
 
 python3 -B ../intact.py
+python3 -B ../weak.py ../weak.xz
