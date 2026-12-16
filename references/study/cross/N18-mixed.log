@@ -1,0 +1,19 @@
+Checking N 18 target 2401689349/20000000 threshold 7/20 upper 93/125
+Additional hypothesis of diagonal sum >= 18/25
+  radial checks S 3
+  radial checks D 3
+  radial checks X 22
+  radial checks Y 22
+Raw 120.08473679860018
+SSD scale 46 magnitude 0.07898209814794654
+SSD nodes 41 loss 0.0
+SXX scale 46 magnitude 0.5549597433486326
+SXX nodes 4033 loss 0.0
+DXX scale 46 magnitude 0.785781238102274
+DXX nodes 2257 loss 0.0
+XXY scale 46 magnitude 38.75536026058148
+XXY nodes 5239 loss 0.0
+YYY scale 46 magnitude 20.295448361214156
+YYY nodes 7011 loss 0.0
+Bound 120.08473679860018 margin 0.00026934860018250475
+PASS crossing excluded, margin in units of 1e-9 >= 269348

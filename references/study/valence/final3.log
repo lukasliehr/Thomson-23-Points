@@ -1,0 +1,11 @@
+N 18 degree 3 exact 0 threshold 37/100 cap 93/125 raw 120.08833538645614
+0 scale 46 magnitude 62.25504794885592
+boxes 483 loss 0.0
+1 scale 46 magnitude 63.577775931826935
+boxes 1155 loss 0.0
+2 scale 46 magnitude 64.92629760425187
+boxes 3695 loss 0.0
+3 scale 46 magnitude 124.99000911914825
+boxes 11815 loss 0.0
+verified lower bound 120.08833538645614 margin 0.0038679384561371437
+PASS degree <= 3 excluded, margin >= 3867938 x 10^-9

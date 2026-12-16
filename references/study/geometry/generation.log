@@ -1,0 +1,48 @@
+./poly -pc3m4f4 -e42:48 -u 18 0/6 
+raw 246144278 low 19952383
+18870976 polytopes generated; cpu=172.90 sec
+./poly -pc3m4f4 -e42:48 -u 18 1/6 
+raw 258580400 low 20894652
+19731785 polytopes generated; cpu=170.43 sec
+./poly -pc3m4f4 -e42:48 -u 18 2/6 
+raw 237458009 low 20329979
+19376727 polytopes generated; cpu=149.77 sec
+./poly -pc3m4f4 -e42:48 -u 18 3/6 
+raw 246900831 low 20341584
+19111736 polytopes generated; cpu=171.83 sec
+./poly -pc3m4f4 -e42:48 -u 18 4/6 
+raw 250694366 low 21229901
+20078736 polytopes generated; cpu=171.21 sec
+./poly -pc3m4f4 -e42:48 -u 18 5/6 
+raw 244933210 low 21229107
+20060373 polytopes generated; cpu=161.91 sec
+./poly -pc3m4f4 -e39:45 -u 17 
+raw 161351474 low 21220960
+20175643 polytopes generated; cpu=120.15 sec
+./poly -pc3m4f4 -e46:48 -u 18 
+raw 127579942 low 380924
+372197 polytopes generated; cpu=48.89 sec
+./p17 -pc3m4f5 -e39:45 -u 17 0/2 
+raw 134434559
+19076489 polytopes generated; cpu=56.28 sec
+./p17 -pc3m4f5 -e39:45 -u 17 1/2 
+raw 134515883
+19708922 polytopes generated; cpu=57.94 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 0/6 
+raw 203858245 low 10464020
+9888422 polytopes generated; cpu=100.97 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 1/6 
+raw 214225273 low 10918589
+10338846 polytopes generated; cpu=111.62 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 2/6 
+raw 196783235 low 10900958
+10386181 polytopes generated; cpu=104.35 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 3/6 
+raw 204469399 low 10736590
+10095888 polytopes generated; cpu=103.86 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 4/6 
+raw 207718164 low 11356621
+10726241 polytopes generated; cpu=104.06 sec
+./poly_links -pc3m4f4 -e43:48 -u 18 5/6 
+raw 202818471 low 11315062
+10658124 polytopes generated; cpu=104.63 sec

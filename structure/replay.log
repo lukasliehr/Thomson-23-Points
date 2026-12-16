@@ -1,0 +1,76 @@
+N 23 degree 2 exact 0 threshold 53/100 cap 102/125 raw 203.93292607785006
+0 scale 46 magnitude 60.576943535051
+boxes 351 loss 0.0
+1 scale 46 magnitude 60.19003087979358
+boxes 905 loss 0.0
+2 scale 46 magnitude 59.090261821905955
+boxes 2607 loss 0.0
+3 scale 46 magnitude 91.98002810046398
+boxes 13789 loss 0.0003103588477415542
+verified lower bound 203.9326157190023 margin 0.002425056002324539
+PASS degree <= 2 excluded, margin >= 2425056 x 10^-9
+N 23 degree 8 exact 0 threshold 53/100 cap 102/125 raw 203.94570735651672
+0 scale 46 magnitude 4.098540006972527
+boxes 6297 loss 0.0
+1 scale 46 magnitude 6.3356340972428455
+boxes 2207 loss 0.0
+2 scale 46 magnitude 8.622081616374075
+boxes 2277 loss 0.0
+3 scale 46 magnitude 15.787863070386749
+boxes 965 loss 0.0
+verified lower bound 203.94570735651672 margin 0.015516693516717113
+PASS degree >= 8 excluded, margin >= 15516693 x 10^-9
+Testing H
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 38.30914463478828
+  subdivisions 6025 per-triple loss 0
+1 scale 46 magnitude 1.0168724524425272
+  subdivisions 1587 per-triple loss 0
+2 scale 46 magnitude 1465.6320836350937
+  subdivisions 1707 per-triple loss 0
+3 scale 46 magnitude 0.08636173371918687
+  subdivisions 171 per-triple loss 0
+raw 203.7986424605915 constant loss 0.014168 weighted False bound 1009091841277980966441096281207993097/4951760157141521099596496896000000
+checked: 0 m -1 H +0 V >= -3.797295068
+PASS H <= 3
+Testing m
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 64.18017800212512
+  subdivisions 4121 per-triple loss 0
+1 scale 46 magnitude 2.475885297308281
+  subdivisions 4245 per-triple loss 0
+2 scale 46 magnitude 2483.399910507773
+  subdivisions 2211 per-triple loss 0
+3 scale 46 magnitude 0.06745415751751693
+  subdivisions 251 per-triple loss 0
+raw 204.70824594287228 constant loss 0.008855 weighted False bound 202724457652410180291459603807687809/990352031428304219919299379200000
+checked: 1 m +0 H +0 V >= 49.233788422
+PASS m >= 50
+Testing v
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 173.68760252852914
+  subdivisions 14697 per-triple loss 0
+1 scale 46 magnitude 12.861166061461375
+  subdivisions 14929 per-triple loss 4227495/17592186044416
+2 scale 46 magnitude 1078.8663384320814
+  subdivisions 21949 per-triple loss 5807961/70368744177664
+3 scale 46 magnitude 0.07761547420918191
+  subdivisions 201 per-triple loss 0
+raw 203.7967909930288 constant loss 0.0030820806314290567 weighted False bound 1009137568068506183112682094606511401/4951760157141521099596496896000000
+checked: -8.05746e-13 m +0 H -1 V >= -20.635806850
+PASS V <= 20
+N 23 K 14 cap 102/125 raw 114763341105371497/562949953421312 allowance 1/5000000
+0 scale 45 magnitude 16402.97702213938
+boxes 12533 additional per-triple loss 0
+1 scale 46 magnitude 3.249309595341643
+boxes 9321 additional per-triple loss 0
+2 scale 46 magnitude 81.82948567967523
+boxes 5317 additional per-triple loss 0
+3 scale 46 magnitude 0.004450157731810123
+boxes 475 additional per-triple loss 0
+Verified energy >= 8965870445976405872757/43980465111040000000
+Strict floor in 1e-9 units 203860291683
+PASS E > 203.860291683

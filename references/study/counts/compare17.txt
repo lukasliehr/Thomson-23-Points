@@ -1,0 +1,43 @@
+N=17, explicit normalized competitor E < 106050404829/1000000000
+radial checks 0 3
+radial checks 1 3
+checking n17H, N=17, theta=7/20, cap=367/500, per-triple allowance 8000e-9
+0 scale 46 magnitude 36.89742346255825
+  subdivisions 763 per-triple loss 0
+1 scale 46 magnitude 0.02324436928557816
+  subdivisions 1451 per-triple loss 0
+2 scale 46 magnitude 25.17686812749463
+  subdivisions 229 per-triple loss 0
+3 scale 46 magnitude 0.047498598542560444
+  subdivisions 189 per-triple loss 0
+raw 106.01130379244441 constant loss 0.00544 weighted False bound 52491561275079722998093207056322951/495176015714152109959649689600000
+checked: 5.63835e-14 m -1 H +0 V >= -1.413780300
+PASS H <= 1 at 7/20
+radial checks 0 3
+radial checks 1 3
+checking n17m, N=17, theta=7/20, cap=367/500, per-triple allowance 900e-9
+0 scale 46 magnitude 17.60150072111597
+  subdivisions 2331 per-triple loss 0
+1 scale 46 magnitude 0.05685469284556177
+  subdivisions 2299 per-triple loss 0
+2 scale 46 magnitude 37.78868311732782
+  subdivisions 6167 per-triple loss 0
+3 scale 46 magnitude 0.026944557189878537
+  subdivisions 231 per-triple loss 0
+raw 106.55260898413059 constant loss 0.000612 weighted False bound 527619933329881348379443380077290273/4951760157141521099596496896000000
+checked: 1 m +0 H +0 V >= 38.022703334
+PASS m >= 39
+radial checks 0 3
+radial checks 1 3
+checking wide17v, N=17, theta=7/20, cap=367/500, per-triple allowance 4700e-9
+0 scale 46 magnitude 610.0975543809025
+  subdivisions 3203 per-triple loss 0
+1 scale 46 magnitude 4.719372401805046
+  subdivisions 2549 per-triple loss 0
+2 scale 46 magnitude 292.58166227217924
+  subdivisions 12849 per-triple loss 0
+3 scale 46 magnitude 0.02977498588376193
+  subdivisions 231 per-triple loss 0
+raw 106.00440727649278 constant loss 0.003196 weighted False bound 524892574607677505782144257445936009/4951760157141521099596496896000000
+checked: 7.02065e-13 m +0 H -1 V >= -9.721318086
+PASS V <= 9

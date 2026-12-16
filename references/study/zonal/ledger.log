@@ -1,0 +1,31 @@
+n stratum deficit keys open_after_one_box open_after_31 open_after_4095 open_final
+tree 17 5330bc3a12485fbd 9104 7.2796451e-07
+tree 17 fb5af7a0228032d4 52361 2.4008786e-08
+tree 17 13769c107a83b653 2519 6.2363937e-06
+open 17 3016d90b86545bd8 P|fIJCpCGo``@`?o_MG?x?@{
+17 full 0 230 10 7 4 1
+17 full 1 8414 102 58 58 58
+17 full 2 136860 583 214 214 214
+17 extras 1 116 0 0 0 0
+17 extras 2 8469 0 0 0 0
+17 reservoir 3 8000 28 28 28 28
+17 reservoir 4 8000 10 10 10 10
+17 reservoir 5 8000 1 1 1 1
+17 reservoir 6 8000 3 3 3 3
+tree 18 b82a68904c714a4e 5289 1.1374658e-07
+tree 18 d3209fba140475d3 3970 7.3702944e-07
+tree 18 a661ca60df9e5cb6 6399 1.4577671e-07
+tree 18 338efc4fcf7a4a88 2572 4.4457667e-06
+open 18 7ec43f949b6be987 Q|eMID@WH_b@B@@o_KG@p?BK?Fg
+open 18 c7a3111550ac9a5d Q|fIID`KG_b@B@@o_GGB`?FK?Fg
+open 18 7a1f54d669e0d349 Q|fIID`KG_b@B`?`_WGB@?MC?Lw
+open 18 4aefe3edf5d3831e Q|fIID`KGo`@B@@o_GGB`?FK?Fg
+18 full 0 373 35 16 8 4
+18 full 1 16589 317 116 116 116
+18 full 2 337823 1446 401 401 401
+18 extras 1 174 0 0 0 0
+18 extras 2 17238 0 0 0 0
+18 reservoir 3 8000 6 6 6 6
+18 reservoir 4 8000 2 2 2 2
+18 reservoir 5 8000 1 1 1 1
+18 reservoir 6 8000 0 0 0 0

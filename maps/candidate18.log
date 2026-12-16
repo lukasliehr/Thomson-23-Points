@@ -1,0 +1,5 @@
+candidate 18 80 6 penalty 0 fans 0 (3692, 3158) AlmostSolved 24 margin -0.112010665 secs 4.49
+candidate 18 80 6 penalty 0 fans 1 (44899, 43982) AlmostSolved 30 margin -0.018325365 secs 11.81
+candidate 18 80 8 penalty 0 fans 1 (45061, 43982) AlmostSolved 31 margin -0.018234528 secs 11.65
+candidate 18 80 8 penalty 0.01 fans 1 (45061, 43982) AlmostSolved 28 margin -0.036796419 secs 11.57
+candidate 18 80 8 penalty 0.001 fans 1 (45061, 43982) AlmostSolved 30 margin -0.019547808 secs 10.29

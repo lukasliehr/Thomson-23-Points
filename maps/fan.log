@@ -1,0 +1,4 @@
+sample tight 10 30 6 0 (2560, 1960) Solved 23 margin -0.0217085 secs 0.61
+sample tight 10 30 6 1 (15959, 14960) Solved 29 margin 0.04159116 secs 3.28
+sample broad 10 30 6 0 (2560, 1960) Solved 24 margin -0.08130242 secs 0.62
+sample broad 10 30 6 1 (15959, 14960) AlmostSolved 27 margin 0.02719496 secs 2.61

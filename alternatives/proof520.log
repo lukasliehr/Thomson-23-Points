@@ -1,0 +1,16 @@
+graph 744 edge floor [0.52000000000000000000000 +/- 1.26e-24] target [203.9304170340939422971 +/- 5.79e-20]
+pairs OK 56546 nodes
+face OK 0 68366 nodes
+face OK 1 12000 nodes
+face OK 2 17772 nodes
+face OK 3 18375 nodes
+face OK 4 62098 nodes
+face OK 5 11854 nodes
+face OK 6 14271 nodes
+face OK 7 12267 nodes
+face OK 8 24372 nodes
+face OK 9 9620 nodes
+face OK 10 11190 nodes
+face OK 11 14143 nodes
+face OK 12 16579 nodes
+verified energy lower bound [203.9304170340939422971 +/- 5.79e-20]

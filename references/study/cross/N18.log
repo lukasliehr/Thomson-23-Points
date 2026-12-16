@@ -1,0 +1,18 @@
+Checking N 18 target 2401689349/20000000 threshold 37/100 upper 93/125
+  radial checks S 3
+  radial checks D 3
+  radial checks X 22
+  radial checks Y 22
+Raw 120.09764688017745
+SSD scale 46 magnitude 0.10157549425832713
+SSD nodes 23 loss 0.0
+SXX scale 46 magnitude 0.07480761585527773
+SXX nodes 1897 loss 0.0
+DXX scale 46 magnitude 0.29726964244733267
+DXX nodes 1111 loss 0.0
+XXY scale 46 magnitude 1.0274889157187204
+XXY nodes 1953 loss 0.0
+YYY scale 46 magnitude 3.3004196229421154
+YYY nodes 2791 loss 0.0
+Bound 120.09764688017745 margin 0.013179430177453056
+PASS crossing excluded, margin in units of 1e-9 >= 13179430

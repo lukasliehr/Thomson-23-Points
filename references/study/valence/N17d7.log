@@ -1,0 +1,11 @@
+N 17 degree 7 exact 0 threshold 7/20 cap 367/500 raw 106.06029324723512
+0 scale 46 magnitude 4.632994695916366
+boxes 441 loss 0.0
+1 scale 46 magnitude 32.29440122443742
+boxes 593 loss 0.0
+2 scale 46 magnitude 336.207473441797
+boxes 2101 loss 0.0
+3 scale 46 magnitude 3.7416432407872264
+boxes 849 loss 0.0
+verified lower bound 106.06029324723512 margin 0.009888418235119196
+PASS degree >= 7 excluded, margin >= 9888418 x 10^-9

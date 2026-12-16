@@ -1,0 +1,122 @@
+N=23: explicit normalized competitor E < 2039301906628785498/10000000000000000 < 203930190663/1000000000.
+  With one pair >= 883/1000, the energy exceeds U by at least 49578182299/10000000000000.
+Degree 10 minorant, 24 pieces.
+  Excluded [169/200, 883/1000] with third point limits 883/1000, 883/1000 using 414 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [41/50, 169/200] with third point limits 169/200, 169/200 using 600 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [409/500, 41/50] with third point limits 41/50, 41/50 using 725 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [817/1000, 409/500] with third point limits 409/500, 409/500 using 1006 rectangles.
+Degree 13 minorant, 23 pieces.
+  Excluded [102/125, 817/1000] with third point limits 817/1000, 817/1000 using 1358 rectangles.
+PASS N=23: stationary E <= 203930190663/1000000000 forces all pair products below 102/125. 4103 rectangles.
+Pair bound 101/125 102/125 target 20393019067/100000000
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.93206830838452
+DXX scale 46 magnitude 0.20989797483461814
+(0, 0, 0) 1503 0
+DXX scale 46 magnitude 74.68404546512339
+(0, 0, 1) 271 0
+DXX scale 46 magnitude 0.6189105280138847
+(0, 1, 1) 499 0
+DXX nodes 2273 loss 0.0
+XXY scale 46 magnitude 667.2587284473623
+(0, 0, 0) 1073 0
+XXY scale 46 magnitude 1.6186077436894237
+(0, 0, 1) 717 0
+XXY scale 46 magnitude 3.45953177554091
+(0, 1, 0) 621 0
+XXY scale 46 magnitude 114.03171731735524
+(0, 1, 1) 1055 0
+XXY scale 46 magnitude 164.51428232582822
+(1, 1, 0) 2429 0
+XXY scale 46 magnitude 0.6642681832800434
+(1, 1, 1) 807 0
+XXY nodes 6702 loss 0.0
+YYY scale 46 magnitude 907.6899991740321
+(0, 0, 0) 1385 0
+YYY scale 46 magnitude 3.089910354979338
+(0, 0, 1) 3053 0
+YYY scale 46 magnitude 181.0325517197412
+(0, 1, 1) 3627 0
+YYY scale 46 magnitude 0.2535289913418808
+(1, 1, 1) 4939 0
+YYY nodes 13004 loss 0.0
+Bound 203.93206830838452 margin 0.0018776383845162054
+PASS pair excluded, margin in units of 1e-9 >= 1877638
+Checking N 23 target 20393019067/100000000 threshold 501/1000 upper 81/100
+Additional hypothesis of diagonal sum >= 129/125
+  radial checks S 3
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.9314379158217
+SSD scale 46 magnitude 0.12133919674734273
+SSD nodes 31 loss 0.0
+SXX scale 46 magnitude 1.3649031725861107
+SXX nodes 2247 loss 0.0
+DXX scale 46 magnitude 1.5142986743691722
+DXX nodes 3007 loss 0.0
+XXY scale 46 magnitude 6.712761339277421
+XXY nodes 5663 loss 0.0
+YYY scale 46 magnitude 1.934317842040869
+YYY nodes 2273 loss 0.0
+Bound 203.9314379158217 margin 0.0012472458217020997
+PASS crossing excluded, margin in units of 1e-9 >= 1247245
+Pair bound 81/100 102/125 target 20393019067/100000000
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.93132490983004
+DXX scale 46 magnitude 0.005791617819440376
+(0, 0, 0) 513 0
+DXX scale 46 magnitude 70.72742355902301
+(0, 0, 1) 77 0
+DXX scale 46 magnitude 0.2650111083188449
+(0, 1, 1) 3759 0
+DXX nodes 4349 loss 0.0
+XXY scale 46 magnitude 1288.363852361216
+(0, 0, 0) 6107 0
+XXY scale 46 magnitude 1.028573896795578
+(0, 0, 1) 3681 0
+XXY scale 46 magnitude 4.53609318769341
+(0, 1, 0) 1009 0
+XXY scale 46 magnitude 103.23648856235255
+(0, 1, 1) 721 0
+XXY scale 46 magnitude 125.00024245202768
+(1, 1, 0) 403 0
+XXY scale 46 magnitude 0.2738294992509793
+(1, 1, 1) 785 0
+XXY nodes 12706 loss 0.0
+YYY scale 46 magnitude 1947.046342394785
+(0, 0, 0) 263 0
+YYY scale 46 magnitude 4.194629303654267
+(0, 0, 1) 2973 232101/70368744177664
+YYY scale 46 magnitude 159.55900808508304
+(0, 1, 1) 2299 0
+YYY scale 46 magnitude 0.28080288696887123
+(1, 1, 1) 1845 0
+YYY nodes 7380 loss 4.386810275036623e-06
+Bound 203.93132052301976 margin 0.001129853019752076
+PASS pair excluded, margin in units of 1e-9 >= 1129853
+Checking N 23 target 20393019067/100000000 threshold 259/500 upper 81/100
+  radial checks S 3
+  radial checks D 3
+  radial checks X 21
+  radial checks Y 21
+Raw 203.96641998827903
+SSD scale 46 magnitude 0.13223763889460827
+SSD nodes 15 loss 0.0
+SXX scale 46 magnitude 1.5483388141355618
+SXX nodes 2179 loss 0.0
+DXX scale 46 magnitude 2.953410434944189
+DXX nodes 2129 loss 0.0
+XXY scale 46 magnitude 4.441547628210628
+XXY nodes 6687 loss 0.0
+YYY scale 46 magnitude 5.853358457541944
+YYY nodes 2693 loss 0.0
+Bound 203.96641998827903 margin 0.03622931827902313
+PASS crossing excluded, margin in units of 1e-9 >= 36229318

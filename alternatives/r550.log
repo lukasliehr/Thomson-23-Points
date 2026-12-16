@@ -1,0 +1,12 @@
+sample 486 0.55 (20536, 19192) Solved 40 margin 0.026887676 secs 8.54
+continuum guess 486 0.55 -0.028762212942837095
+sample 486 0.55 (41742, 40398) AlmostSolved 62 margin 0.004410426 secs 8.59
+continuum guess 486 0.55 -0.02194075293334663
+sample 486 0.55 (44718, 43374) AlmostSolved 62 margin 0.003385034 secs 8.69
+continuum guess 486 0.55 -0.00392354850757215
+sample 486 0.55 (38272, 36928) AlmostSolved 59 margin 0.003217218 secs 24.22
+continuum guess 486 0.55 -0.007459694890059154
+sample 486 0.55 (39421, 38077) AlmostSolved 61 margin 0.003113009 secs 24.24
+continuum guess 486 0.55 -0.0024961259475446695
+sample 486 0.55 (38900, 37556) AlmostSolved 54 margin 0.003087849 secs 21.55
+continuum guess 486 0.55 0.001509210347194312

@@ -1,0 +1,24 @@
+graph 486 edge floor [0.54500000000000000000000 +/- 1.59e-24] target [203.9302156033405407123 +/- 6.76e-20]
+pairs OK 138362 nodes
+face OK 0 19495 nodes
+face OK 1 11832 nodes
+face OK 2 24141 nodes
+face OK 3 22859 nodes
+face OK 4 14556 nodes
+face OK 5 22649 nodes
+face OK 6 16472 nodes
+face OK 7 74513 nodes
+face OK 8 17733 nodes
+face OK 9 25810 nodes
+face OK 10 18578 nodes
+face OK 11 11811 nodes
+face OK 12 18735 nodes
+face OK 13 18315 nodes
+face OK 14 16269 nodes
+face OK 15 21215 nodes
+face OK 16 34885 nodes
+face OK 17 23453 nodes
+face OK 18 14491 nodes
+face OK 19 4702 nodes
+face OK 20 25681 nodes
+verified energy lower bound [203.9302156033405407123 +/- 6.76e-20]

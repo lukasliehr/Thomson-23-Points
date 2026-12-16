@@ -1,0 +1,11 @@
+input 105 reused 4 new 31 final 70
+project_to_pilot 0 13 4 10 2 5 7 8 6 15 14 1 9 3 16 11 12 17
+max_gram_difference 1.028497171873255e-07
+d open edited deletion_only
+0 4 4 1
+1 16 12 1
+2 24 16 4
+3 17 10 4
+4 8 5 5
+5 1 0 0
+total 70 alternatives 69 edited 47 including_candidate

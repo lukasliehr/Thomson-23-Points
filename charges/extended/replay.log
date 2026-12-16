@@ -1,0 +1,12 @@
+Selected 389 successful 332 unresolved 57
+Nonnegative previous raw margin True selected 228 successful 228
+Nonnegative previous raw margin False selected 161 successful 104
+Attached 332 records to queue keys
+PASS 111 minimum gap 0.000170599 boxes 104022538 + 1784836 CPU 175.024
+PASS 111 minimum gap 0.000158547 boxes 103041248 + 1780248 CPU 166.751
+PASS 110 minimum gap 0.00020639 boxes 102625778 + 1772418 CPU 169.517
+PASS all extended records
+
+real	2m57.980s
+user	8m32.858s
+sys	0m1.370s

@@ -1,0 +1,3 @@
+Checking cap obstruction, constant 81/100 degrees (28, 28, 43) terms 3054 norm bits 73
+SUCCESS. Nodes 2223115 certified 497415 outside 614143 max_depth 44 products 261600381
+Proved for every unit y some x.y > 81/100

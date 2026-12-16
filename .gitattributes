@@ -5,3 +5,7 @@
 *.bin binary
 *.jsonl -text
 *.table binary
+*.npy binary
+*.npz binary
+references/study/zonal/n18-queue.csv -text
+references/study/zonal/n18-refined.edits.csv -text

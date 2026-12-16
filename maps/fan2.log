@@ -1,0 +1,4 @@
+sample broad 15 65 6 1 (49189, 47995) Solved 36 margin 0.01777269 secs 12.63
+sample broad 20 65 6 1 (109604, 108215) AlmostSolved 37 margin 0.01515981 secs 22.04
+sample tight 15 65 6 1 (49189, 47995) Solved 38 margin 0.0360073 secs 10.38
+sample tight 20 65 6 1 (109604, 108215) Solved 41 margin 0.03375222 secs 23.42

@@ -1,0 +1,11 @@
+100 3 7.8
+200 3 15.5
+300 5 21.4
+400 5 27.5
+500 6 33.6
+600 6 39.3
+700 6 42.8
+small PASS path extras 6 of 440 minimum 1188091125651129/8589934592000000000 rules [(1, 6)]
+additional indices [1027, 1075, 1161, 1933, 2031, 2266]
+min5 PASS path extras 0 of 330 minimum None rules []
+additional indices []
