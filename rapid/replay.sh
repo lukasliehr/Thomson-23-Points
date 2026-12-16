@@ -14,3 +14,4 @@ diff <(awk '/^proved /{print $2,$3,$4}' replay.log) <(awk '/^proved /{print $2,$
 
 python3 -B second.py second.xz 566 --check |tee "$d/second"
 python3 -B "$N23_BASE/continuation/refinement.py" |tee "$d/continuation"
+python3 -B "$N23_BASE/continuation/last.py" |tee "$d/last"

@@ -12,7 +12,7 @@ From the repository root on Worldstream with the baseline environment, run
 JOBS=8 bash continuation/replay.sh
 ~~~
 
-This builds the original directed checkers and verifies the extra streams. The result uses the baseline exclusions as inputs. Run `bash parallel.sh` for the whole reduction including these new exclusions. With `--lists` the continuation script checks just the splitting, hashes, permutations and output file. Use the normal mode for the arithmetic.
+This builds the original directed checkers and verifies the extra streams. This includes the final orbit check on graph 486. The result uses the baseline exclusions as inputs. Run `bash parallel.sh` for the whole reduction including these new exclusions. With `--lists` the continuation script checks just the splitting, hashes, permutations and output file. Use the normal mode for the arithmetic.
 
 ## Proof of coverage
 
@@ -23,7 +23,7 @@ An edge bit is low if its product is at most $576/1024=9/16$. Classify equality 
 3. At a new proof leaf call the [packed interval checker](../rapid/README.md) on the actual inherited edge intervals. Only a strictly positive lower-bound excess over the rational energy ceiling closes the leaf. At an unproved leaf retain its entire conjunction for the next stage.
 4. Only after the last stage, intersect the remaining disjunction with every checked adjacency automorphism image. Any physical configuration gives a consistent binary assignment, including ties. That assignment must have survived in every labeling. The resulting disjunction is a necessary condition, and its size does not measure continuous volume or computational cost.
 
-The file [coverage.json.xz](coverage.json.xz) is compressed JSON. For each graph the field `edges` gives the queue-label order and `open` gives the low and high bit masks as hexadecimal strings. The candidate itself, queue 1755, is not tested by these streams. Its separate comparisons remain necessary.
+The file [coverage.json.xz](coverage.json.xz) is compressed JSON. For each graph the field `edges` gives the queue-label order and `open` gives the low and high bit masks as hexadecimal strings. The [last orbit check](CLASSIFICATION.md) closes the nonempty intersection left by stage 04. The candidate itself, queue 1755, is not tested by these streams. Its separate comparisons remain necessary.
 
 ## Byte format
 

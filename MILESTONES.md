@@ -17,3 +17,7 @@ The three possible alternatives require two distinct edge products below 0.55273
 ## Two triangulations and no flat facets
 
 [Stage 03](continuation/milestones.md#stage-03) excludes graph 800. The actual hull must have 63 edges and 42 triangular facets. The remaining graph numbers are 600 and 486.
+
+## A single hull graph
+
+[The completed graph classification](continuation/CLASSIFICATION.md) excludes graph 486. The last step uses its nontrivial automorphism to reduce 19 surviving conjunctions to 11 representatives. All 43 resulting leaves passed the interval checker. Global optimality and uniqueness still require the candidate exterior argument.
