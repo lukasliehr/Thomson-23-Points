@@ -15,3 +15,9 @@ All three alternatives still have unresolved regions. The two exterior compariso
 ## Stage 02
 
 [Graph 130 is excluded in full](TWO.md). Its remaining 72 conjunctions were covered by 505 leaves, verified in 101.23 CPU seconds. [The resulting chart](two.json.xz) uses two disjoint quadrilaterals.
+
+## Stage 03
+
+The [1,301 added leaves](logs/check03) exclude graph 800. The interval replay used 245.62 CPU seconds and the minimum lower-bound excess was greater than $1.49\cdot10^{-6}$. The final trees in this stage include adaptive subdivisions below depth 38. Both children of every adaptive split were checked. With graphs 130 and 800 excluded, only the candidate and graph 486 remain.
+
+**Every minimizing hull is simplicial.** Suppose a facet had four or more vertices. Triangulate it and switch a diagonal separating two of its triangles. The modified triangulation would also have to be one of the two remaining classes. The [full list of switches](logs/topology03) verifies that not one of the 63 possible changes on either graph yields either of the two classes, including self-isomorphisms. This is impossible. In particular every edge is a strict convex hinge. No numerical lower bound on its bending angle is claimed.

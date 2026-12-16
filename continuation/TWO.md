@@ -1,8 +1,8 @@
-# Three graphs on two disjoint quadrilaterals
+# Two disjoint quadrilaterals at stage 02
 
 [Verification](topology.py) · [Common coordinates](two.json.xz) · [Verified counts](logs/topology02) · [Exclusion of graph 130](logs/check02)
 
-The two remaining alternative triangulations are the graphs numbered 800 and 486 in the minimum-degree-five list. They and the proposed solution 600 admit a common labeling in which only two quadrilaterals vary. Both diagonals belong to candidate orbit 37. The following symmetries are graph relabelings. None requires positions to be symmetric.
+At stage 02 the two remaining alternative triangulations are the graphs numbered 800 and 486 in the minimum-degree-five list. They and the proposed solution 600 admit a common labeling in which only two quadrilaterals vary. Both diagonals belong to candidate orbit 37. The following symmetries are graph relabelings. None requires positions to be symmetric.
 
 | Patch | Oriented rim | Candidate diagonal | Exchanged diagonal |
 |---|---|---|---|
@@ -22,7 +22,7 @@ For the unmodified candidate graph the identification uses the certified referen
 | No | Yes | 2458 | 800 |
 | Yes | Yes | 530 | 486 |
 
-Therefore every alternative admits a labeling with $t_{2,6}<0.5264$ by the nonedge theorem. In the last row $t_{11,21}<0.5264$ as well. Choose the first one-change representative for graph 800. The file [two.json.xz](two.json.xz) contains entries for codes 0, 1 and 3. For each entry `label_to_queue` translates the common labels into the labels of its graph in [the continued coverage data](coverage.json.xz). The original binary conjunctions must be transformed by this permutation. The five-patch and three-patch labelings from the previous reduction are different.
+Therefore every alternative admits a labeling with $t_{2,6}<0.5264$ by the nonedge theorem. In the last row $t_{11,21}<0.5264$ as well. Choose the first one-change representative for graph 800. The file [two.json.xz](two.json.xz) contains entries for the codes that remain after the latest stage. See [the milestones](milestones.md) for subsequent exclusions. For each entry `label_to_queue` translates the common labels into the labels of its graph in [the continued coverage data](coverage.json.xz). The original binary conjunctions must be transformed by this permutation. The five-patch and three-patch labelings from the previous reduction are different.
 
 ## Actual flat facets
 

@@ -13,3 +13,7 @@ The three possible alternatives require two distinct edge products below 0.55273
 ## Three triangulations on two disjoint quadrilaterals
 
 [Stage 02](continuation/TWO.md) eliminates graph 130. The remaining graphs are 600, 800 and 486. Their actual geometric hulls can have at most two quadrilateral facets. The candidate exterior and the two remaining alternatives are open.
+
+## Two triangulations and no flat facets
+
+[Stage 03](continuation/milestones.md#stage-03) excludes graph 800. The actual hull must have 63 edges and 42 triangular facets. The remaining graph numbers are 600 and 486.

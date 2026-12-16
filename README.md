@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/)
 
-**Latest progress** · [Three possible triangulations](continuation/TWO.md) remain. Graphs 600, 800 and 486 have 61 common edges and 38 common faces. They differ only on two vertex-disjoint quadrilaterals. [Stages 01 and 02](continuation/milestones.md) add 4,089 interval leaves to the baseline. The candidate exterior and two alternatives remain open.
+**Latest progress** · [Only two possible triangulations remain](continuation/milestones.md#stage-03), the proposed minimizer 600 and graph 486. In the [common labels](continuation/TWO.md) both disjoint diagonals must change to get the alternative. Every minimizing hull is simplicial. The two candidate exterior comparisons and one alternative remain open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 
@@ -19,7 +19,7 @@ At the four-graph checkpoint, every triangulation of a minimizing convex hull ha
 | Graph in the minimum-degree-five list | Queue index | Changes |
 |---:|---:|---|
 | 600 | 1755 | None, the reference graph |
-| 800 | 2458 | $A$ |
+| 800 | 2458 | $A$, excluded in stage 03 |
 | 130 | 3822 | $B$, excluded in stage 02 |
 | 486 | 530 | $B,C$ |
 
