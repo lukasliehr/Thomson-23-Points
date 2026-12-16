@@ -10,4 +10,4 @@ cp "$N23_BASE"/crown/{metric.cpp,metric.hpp,metric8.inc,build.sh} "$work/"
 cd "$work"
 bash build.sh
 ln -s vector.so cuts.so
-python3 -B "$here/verify.py" prefix tails
+python3 -B "$here/verify.py" prefix tails case37

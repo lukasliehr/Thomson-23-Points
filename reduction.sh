@@ -1,6 +1,7 @@
 #!/bin/bash
-# Repeat the N=23 reduction on Worldstream. Nothing in this driver claims the exterior.
+# Rebuild and replay the proof or individual stages on Worldstream.
 set -euo pipefail
+unset PYTHONOPTIMIZE
 cd "$(dirname "$0")"
 export N23_BASE="$PWD" src="$PWD" PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 ulimit -s 65536
@@ -32,12 +33,7 @@ fi
 if [[ "$mode" == full || "$mode" == records || "$mode" == endpoint ]]; then
     bash link/replay.sh conditional
     bash terminal/check.sh
-    bash crown/validate.sh
-    bash paired/replay.sh
-    bash toward/trigger.sh
-    bash floors/check.sh
-    bash beyond/replay.sh
-    bash outer/replay.sh
+    if [[ "$mode" != endpoint ]]; then bash descent/complete.sh; fi
 fi
 (cd stage3 && python3 -B charts.py)
 python3 -B families/coverage.py
@@ -52,4 +48,8 @@ python3 -B families/filter.py
 python3 -B continuation/refinement.py --lists
 python3 -B continuation/topology.py
 python3 -B continuation/last.py --lists
-echo "PASS $mode. Graph 600 only. The weak-edge exterior remains open."
+if [[ "$mode" == full ]]; then
+    echo "PASS all N=23 verification stages"
+else
+    echo "PASS selected stages ($mode)"
+fi

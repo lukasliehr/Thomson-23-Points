@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export src="$PWD" N23_BASE="$PWD" PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-bash check.sh
+bash initial.sh
 python3 -B targets/make.py
 bash distances/replay.sh
 (cd angles && python3 -B replay_angles.py "${JOBS:-3}" anon.json peak.json low.json high.json deg.json)
