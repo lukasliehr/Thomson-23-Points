@@ -53,3 +53,7 @@ The [430-leaf check](toward/SECOND.md) proves that a noncongruent global minimiz
 ## First extension below the level-90 rectangle
 
 A further [502 interval leaves](beyond/logs/high105) establish $M<105$ under $u\ge528$, $v\ge530$. This completes the [sufficient condition](beyond/README.md) $u\ge543$ and $v\ge530$. A different minimizer must have $u<543$ or $v<530$.
+
+## Complete level 105
+
+The [first trigger](beyond/logs/first105) closes with 375 angular comparisons. Together with the 502 higher-score leaves and the earlier 240 second-trigger leaves this [proves congruence](beyond/README.md) when $u\ge528$, $v\ge530$. The necessary smallest edge product for a distinct minimizer drops below $530/1024$.

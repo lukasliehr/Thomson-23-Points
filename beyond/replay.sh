@@ -11,3 +11,4 @@ cd "$d"
 bash build.sh
 ln -s vector.so cuts.so
 python3 -B ../high.py ../blocks/high105.xz
+python3 -B ../first.py 90 105

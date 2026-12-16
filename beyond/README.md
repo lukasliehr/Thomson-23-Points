@@ -1,10 +1,10 @@
-# Higher-score exclusions below level 90
+# Extending the coupled comparison to level 105
 
 [Independent verifier](high.py) · [First replay](logs/high105) · [Certificate](blocks/high105.xz)
 
 Use the [candidate graph](../continuation/CLASSIFICATION.md) and [the notation of the joint comparison](../paired/README.md). Let $u$ and $v$ be 1024 times the minimum products in orbits 37 and 38. Let $M$ be the maximum eligible score on orbits 39 through 47, with value zero if none is eligible.
 
-**A global minimizer with $u\ge543$ and $v\ge530$ is congruent to the isolated reference.** There is also a useful implication for a larger domain. Under $u\ge528$ and $v\ge530$, any hypothetical competing minimizer must have $M<105$.
+**A global minimizer with $u\ge528$ and $v\ge530$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $530/1024=0.517578125$. The weak-edge region is still open.
 
 ## Proof
 
@@ -14,7 +14,12 @@ and the marked product satisfies $1024t_{e_*}\le T_k+\beta_k-c$. This follows fr
 
 [The 502 verified leaves](logs/high105) exclude all 18 cases. The smallest certified energy excess over $U$ is greater than $6.74\cdot10^{-6}$. The decoder reconstructs every root from the earlier rational ceilings, and checks that every required interval appears exactly once. It requires both closed children at each split. The ordinary comparison uses the original 4,952 signed integers in four byte planes per leaf.
 
-Now assume the stronger $u\ge543$. If $v\ge545$, apply [level 90](../paired/logs/check90). Otherwise $530\le v<545$ and we just proved $M<105$. This is excluded by the [orbit-38 calculation on scores 90 through 105](../toward/logs/bands). The remaining issue in the rectangle with floors 528 and 530 is orbit 37.
+We can therefore assume $M<105$. Use the above floors with $d=105$ in both of the following steps.
+
+1. If $u\le543$, move a smallest orbit-37 edge to the representative. The [375 angular comparisons](logs/first105) cover $528\le u\le543$ with $v\ge530$. The least certified energy excess over $U$ is greater than $3.42\cdot10^{-6}$. The [decoder](first.py) checks every split and recovers the first trigger using the [same floor function](../paired/check.py) as in the coupled proof. Each leaf in the [data](blocks/trigger37-90-105.xz) also contains the 945 words of the [angular correction](../crown/README.md).
+2. Thus $u>543$. If $v\le545$, move an orbit-38 edge attaining its minimum to the representative. The [240 earlier comparisons](../toward/logs/bands) apply because $530\le v\le545$.
+
+The remaining case $u>543$, $v>545$ follows from [level 90](../paired/logs/check90). This proves the claimed sufficient condition. The three tests use 1,117 leaves altogether, of which 877 are new beyond the preceding contact and order-statistic results. In each test we relabel one edge and impose only invariant lower bounds on other orbits.
 
 ## Replay
 
