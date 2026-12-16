@@ -73,3 +73,7 @@ All [799 new leaves](beyond/logs/first125) passed. This [completes level 125](be
 ## Two direct exterior tests
 
 The [seven higher-score cases](beyond/logs/march150) use 1,121 new leaves and three references to the previous level. This proves congruence if $u\ge508$, $v\ge485$. A [shorter descending argument](descent/README.md) eliminates 1,104 repeated interval comparisons from the proof through level 125.
+
+## Only one orbit left
+
+The [complete orbit-38 proof](outer/README.md) has 1,686 initial leaves and 1,203 more covering all 280 pending nodes. Therefore $v>485$ for every global minimizer. The [only unresolved condition](OPEN.md) is $u\le508$ on orbit 37.

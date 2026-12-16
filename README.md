@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md) · [Shorter score proof](descent/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Every different global minimizer would have the candidate graph. Its smallest hull-edge product would lie [above $400/1024$](floors/README.md) and [below $508/1024$](beyond/README.md). Its [second smallest](toward/SECOND.md) would be below $9/16$. For the minimum products $a,b$ in orbits 37 and 38, the [coupled bound](beyond/README.md) also requires $1024a<508$ or $1024b<485$. In particular, **the reference is the only minimizer up to congruence if all hull edges have length at most one**. The longer-edge cases remain open.
+**Latest progress** · The [hull graph is forced](continuation/CLASSIFICATION.md). The [orbit-38 exclusion](outer/README.md) and [coupled proof](beyond/README.md) leave a single orbit-37 comparison. Any different minimizer must have an edge in orbit 37 with product below $508/1024$, and all edges in orbit 38 have product above $485/1024$. In particular, if every hull edge has length at most one, the minimizer is congruent to the reference.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

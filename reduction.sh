@@ -37,6 +37,7 @@ if [[ "$mode" == full || "$mode" == records || "$mode" == endpoint ]]; then
     bash toward/trigger.sh
     bash floors/check.sh
     bash beyond/replay.sh
+    bash outer/replay.sh
 fi
 (cd stage3 && python3 -B charts.py)
 python3 -B families/coverage.py
