@@ -33,3 +33,7 @@ The new [level-60 certificate](paired/logs/check60) gives sufficient lower bound
 ## A competitor requires an edge product strictly below 561/1024
 
 The [level-74 replay](paired/logs/check74) verified 548 more leaves on the only possible graph. The 37 and 38 trigger regions use 194 and 60 leaves, respectively. It follows that if the 63 hull-edge products are all at least $561/1024=0.5478515625$, a global minimizer is congruent to the isolated solution. This is a sufficient condition. No proof that all global minimizers satisfy it is claimed.
+
+## A sharper joint condition and an explicit remaining cover
+
+[The partial level-90 proof](paired/FRONTIER.md) adds 749 checked leaves. It improves the sufficient joint lower bounds to $559/1024$ and $545/1024$. This is an implication for a global minimizer on the candidate graph. Seventeen explicit open boxes remain within the next rectangle, in addition to the parts below that rectangle.

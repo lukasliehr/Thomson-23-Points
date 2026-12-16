@@ -19,7 +19,7 @@ def floors(k,a,b,prev,level):
     X[rep[k],1]=(633-prev if k==37 else 635-prev if k==38 else T[k]+bonus.get(k,0)-a)
     assert np.all(X[:,0]<X[:,1])
     return X
-def unpack(p,expected):
+def unpack(p,expected,unresolved=None):
     a,d=lzma.decompress(p.read_bytes()).split(b'\n',1);header=json.loads(a)
     n,m=header['n'],header['m'];j=4*4952*n
     assert type(n)==type(m)==int and n>0 and 0<=m<=n and len(d)==j+4*945*m
@@ -28,7 +28,7 @@ def unpack(p,expected):
     W=ints(d[:j],n,4952);Q=ints(d[j:],m,945)
     prev,level=header['prev'],header['level']
     assert type(prev)==type(level)==int and prev==expected and prev<level<=316
-    assert p.stem=='level'+str(level)
+    assert p.stem==('level' if unresolved is None else 'partial')+str(level)
     breaks=[level]+[t for t in (60,76,100,150,420)if t>level]
     order=[(37,prev,level)]
     if prev!=38:order.append((38,prev,level))
@@ -38,6 +38,9 @@ def unpack(p,expected):
     def visit(t,X):
         nonlocal q
         if type(t)==int:
+            if t==-1 and unresolved is not None:
+                assert k==37
+                unresolved.append(X.tolist());return
             assert t in (0,1)
             tasks.append((W[len(tasks)],X,Q[q] if t else None));q+=t;return
         assert type(t)==list and len(t)==4

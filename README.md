@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). On that graph, let $a$ and $b$ be the minimum edge products in orbits 37 and 38. [The new proof](paired/README.md) rules out a competing minimizer if $1024a\ge559$ and $1024b\ge561$, or if $a>0.580598595$ and $1024b\ge545$. The complement of this union is open.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md). On that graph let $a$ and $b$ be the minimum edge products in orbits 37 and 38. [A different global minimizer](paired/FRONTIER.md) must satisfy $1024a<559$ or $1024b<545$. The finer range $1024a\ge543$, $1024b\ge545$ has 17 open boxes at this checkpoint. The regions below it remain open too.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 
