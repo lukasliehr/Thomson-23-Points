@@ -2,6 +2,8 @@
 
 [Run the checks](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [The last two trees](outer/README.md)
 
+The [complete replay](verification/run/README.md) passed on 16 December 2026. A second decoder reconstructed the 14,470 exterior records and their domains [byte for byte](verification/compare.log).
+
 ## Statement and normalization
 
 For an ordered tuple of 23 unit vectors in $\mathbb R^3$, put
@@ -172,7 +174,7 @@ Suppose first $v\le485$. Move an orbit-38 edge realizing $v$ to $(0,2)$. The [in
 
 Now suppose $u\le508$. Move an orbit-37 edge realizing $u$ to $(2,6)$. Keep the upper bound 508 on this edge only, the lower bound 485 on all six edges of orbit 38 and the individual floors. The [final 3,209 leaves](outer/logs/case37) exclude the entire resulting box. Hence $u>508$.
 
-We have reached the sufficient rectangle $u\ge508$, $v\ge485$ proved above. The local comparison forces $X\cong P$. This proves the claimed minimum and uniqueness. The last part of the proof uses exactly $720+5298+1121+1233+1686+1203+3209=14470$ signed leaves.
+Thus $u\ge508$ and $v\ge485$. Applying the sufficient condition just proved and then the local comparison gives $X\cong P$. This proves the claimed minimum and uniqueness. The last part of the proof uses exactly $720+5298+1121+1233+1686+1203+3209=14470$ signed leaves.
 
 ## 6. The symmetry and reflection distinction
 

@@ -1,0 +1,67 @@
+{
+  "start": "2026-12-16T12:14:50,842121880+01:00",
+  "end": "2026-12-16T13:18:54,012738222+01:00",
+  "elapsed_seconds": 3843.171,
+  "timings_seconds": {
+    "bulk": {
+      "real": 3831.149,
+      "user": 14425.754,
+      "sys": 33.041
+    },
+    "compact": {
+      "real": 3678.345,
+      "user": 8245.028,
+      "sys": 8.552
+    },
+    "endpoint": {
+      "real": 3252.911,
+      "user": 2156.439,
+      "sys": 1.845
+    },
+    "exterior": {
+      "real": 2880.603,
+      "user": 3519.705,
+      "sys": 4.763
+    },
+    "inputs": {
+      "real": 2799.281,
+      "user": 875.175,
+      "sys": 2.991
+    },
+    "shared": {
+      "real": 671.278,
+      "user": 359.438,
+      "sys": 0.188
+    },
+    "regular": {
+      "real": 322.28,
+      "user": 63.014,
+      "sys": 0.201
+    },
+    "audit": {
+      "real": 10.616,
+      "user": 10.144,
+      "sys": 0.473
+    }
+  },
+  "graph_residues": 400,
+  "fresh_survivors": [
+    5391,
+    212,
+    0
+  ],
+  "terminal_signed_leaves": 1400,
+  "exterior_signed_leaves": 14470,
+  "energy_lower_open": "203.9301906628785361625711746375921873625629992865384612333789737795671338727815034909012213560492584470",
+  "energy_width": "1e-100",
+  "stages_passed": [
+    "bulk",
+    "compact",
+    "endpoint",
+    "exterior",
+    "inputs",
+    "shared",
+    "regular",
+    "audit"
+  ]
+}

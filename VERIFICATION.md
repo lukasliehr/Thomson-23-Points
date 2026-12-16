@@ -2,6 +2,10 @@
 
 [Theorem and derivation](PROOF.md) · [Code and witness snapshot](https://github.com/lukasliehr/Thomson-23-Points/tree/4536096ad973dddecf3cca77d64c4e58e8be81fc) · [Final interval results](outer/logs/)
 
+## Completed replay
+
+[All eight stages](verification/run/summary.json) passed on Worldstream in 3,843.171 seconds of wall time. The [run directory](verification/run/README.md) records the inputs, timings, exit statuses and logs. The graph generation reproduced all 2,800 intermediate and final streams in the published ledger. These measurements include compilation and verification, and exclude discovery.
+
 ## Environment
 
 The reference platform is Worldstream, x86-64 Linux, little endian, IEEE binary64 with AVX-512, GNU C and C++ 15.3, Python 3.12.16, NumPy 2.5.5 and python-flint 0.8.0. Use the shell tools invoked by the scripts including Bash, GNU coreutils, tar, gzip, xz, sed, awk and xargs. The included generator archive provides plantri 5.8. The verifier checks the source hash. The bulk code proposes coefficients numerically and proves acceptance by integer inequalities. No external optimization solver is required.
@@ -55,3 +59,14 @@ From a Git checkout run `bash package-disk.sh`. This exports the entire tracked 
 ## A smaller logical schedule
 
 [Reordering the last comparisons](verification/SHORT.md) saves another 366 signed leaves. The rerun of the full pipeline includes the superset of all these comparisons and checks the stronger intermediate statements as well.
+
+## Reading a fresh run
+
+Point the following commands at the sibling directory printed by `bash check.sh`. The first summarizes the logged results and requires all eight statuses to be zero. The second requires the fresh generated files and makes the extra comparison against all archived stream digests. A different toolchain can propose different coefficients and leave a smaller list. The main coverage test permits a subset of the archived survivors, while this additional check tests for exact reproduction.
+
+~~~bash
+python3 -B verification/report.py /path/to/full.XXXXXXXX
+python3 -B verification/streams.py /path/to/full.XXXXXXXX
+~~~
+
+With no path, `verification/report.py` summarizes the published run. Checking logs is a consistency check. Repeating the mathematical verification requires `bash check.sh`.

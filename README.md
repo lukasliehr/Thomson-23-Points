@@ -2,7 +2,9 @@
 
 [Proof](PROOF.md) · [Verification guide](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [Final comparisons](outer/README.md) · [Milestones](MILESTONES.md)
 
-**All individual proof stages have passed. A [clean combined replay](verification/run/README.md) is in progress.** The computer-assisted argument gives a unique minimizing configuration on the unit sphere up to orthogonal transformations and relabeling. Its symmetry group is the rotational group $D_3$ of order six. Reflections exchange the two classes modulo proper rotations.
+**[The complete verification passed](verification/run/README.md)** on 16 December 2026 in **1 h 4 min 3 s** on Worldstream. The [clean run](verification/run/progress) included all 400 graph partitions and all eight verification stages. This time measures verification from the code and witnesses. It excludes the preceding search for the witnesses.
+
+The computer-assisted argument gives a unique minimizing configuration on the unit sphere up to orthogonal transformations and relabeling. Its symmetry group is the rotational group $D_3$ of order six. Reflections exchange the two classes modulo proper rotations.
 
 For energy counted over unordered pairs, the result is
 
@@ -19,7 +21,7 @@ The [integer triples](candidate/reference.txt) are normalized row by row to loca
 1. A [trivalent-vertex exclusion](poles/README.md) eliminates all insertion cases. Three [degree inequalities](universal/README.md) and an [exhaustive graph computation](stage3/README.md) reduce the search to 5,603 graph keys.
 2. [Signed interval comparisons](rapid/README.md) and [the continued proof](continuation/CLASSIFICATION.md) force graph 600. Every minimizing hull is simplicial with twelve degree-five and eleven degree-six vertices.
 3. On this graph the [terminal argument](terminal/CANDIDATE.md) gives a sufficient pair of lower bounds. A [descending score comparison](descent/README.md) and [seven higher-score cases](beyond/README.md) relax them. Each orbit is used only to move one marked edge by relabeling.
-4. The [two outer exclusions](outer/README.md) establish the relaxed bounds. They finish with 2,889 leaves for orbit 38 and 3,209 for orbit 37. The proof from the terminal reduction to the global conclusion checks 14,470 leaves in total.
+4. The [two outer exclusions](outer/README.md) establish the relaxed bounds. They finish with 2,889 leaves for orbit 38 and 3,209 for orbit 37. The proof after the terminal reduction checks 14,470 leaves. An [optional reordering](verification/SHORT.md) saves another 366 comparisons across the terminal and exterior steps.
 
 ## Run the verification
 

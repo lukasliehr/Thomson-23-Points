@@ -85,3 +85,7 @@ The [3,209-leaf comparison](outer/logs/case37) covers the entire remaining case.
 ## Shorter candidate verification
 
 The [optional order of the argument](verification/SHORT.md) uses the outer exclusions first and carries the final strict score bound into the terminal inequalities. It drops a further 366 comparisons. Of 15,870 terminal and exterior leaves, 15,504 suffice. The main run preserves the larger set for verification of the separate intermediate statements.
+
+## Complete verification on Worldstream
+
+On 16 December 2026 [all eight stages](verification/run/progress) passed from one clean source export in 1 h 4 min 3 s. The [generated graph streams](verification/run/streams.log) matched all 2,800 recorded stream digests. The proof uses all 400 enumeration partitions. There are no unresolved graph keys or exterior cases beyond the isolated reference. The [proof](PROOF.md) states the conclusion, the reflection distinction and the verification assumptions.
