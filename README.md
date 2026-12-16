@@ -1,41 +1,34 @@
-# Thomson problem for 23 points
+# The Thomson problem for 23 points
 
-**Status — open.** This repository contains a computer-assisted reduction of the Coulomb energy problem on the unit sphere. The proposed minimizer is locally isolated. Establishing global minimality and uniqueness still requires the continuous exclusions below.
+[Proof](PROOF.md) · [Verification guide](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [Final comparisons](outer/README.md) · [Milestones](MILESTONES.md)
 
-[Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md) · [Shorter score proof](descent/README.md)
+**All individual proof stages have passed. A clean combined replay is in progress.** The computer-assisted argument gives a unique minimizing configuration on the unit sphere up to orthogonal transformations and relabeling. Its symmetry group is the rotational group $D_3$ of order six. Reflections exchange the two classes modulo proper rotations.
 
-**Latest progress** · The [hull graph is forced](continuation/CLASSIFICATION.md). The [orbit-38 exclusion](outer/README.md) and [coupled proof](beyond/README.md) leave a single orbit-37 comparison. Any different minimizer must have an edge in orbit 37 with product below $508/1024$, and all edges in orbit 38 have product above $485/1024$. In particular, if every hull edge has length at most one, the minimizer is congruent to the reference.
+For energy counted over unordered pairs, the result is
 
-For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
+$$
+203.93019066287853616257
+< \min_{x_i\in S^2}\sum_{i<j}\frac1{\|x_i-x_j\|}
+<203.93019066287853616258.
+$$
 
-$$E=\sum_{i<j}(2-2t_{ij})^{-1/2}.$$
+The [integer triples](candidate/reference.txt) are normalized row by row to locate the exact solution. The [local proof](candidate/README.md) encloses its stationary representative and proves strict energy growth in a Gram ball.
 
-The [reference solution](candidate/README.md) has energy beginning $203.93019066287853616$. The graph enumeration and certified inequalities apply to stationary configurations with $E\le203.930190663$, including any global minimizer. Completeness of the graph generation relies on plantri 5.8.
+## How the proof closes
 
-## Baseline reduction to four possible triangulations
+1. A [trivalent-vertex exclusion](poles/README.md) eliminates all insertion cases. Three [degree inequalities](universal/README.md) and an [exhaustive graph computation](stage3/README.md) reduce the search to 5,603 graph keys.
+2. [Signed interval comparisons](rapid/README.md) and [the continued proof](continuation/CLASSIFICATION.md) force graph 600. Every minimizing hull is simplicial with twelve degree-five and eleven degree-six vertices.
+3. On this graph the [terminal argument](terminal/CANDIDATE.md) gives a sufficient pair of lower bounds. A [descending score comparison](descent/README.md) and [seven higher-score cases](beyond/README.md) relax them. Each orbit is used only to move one marked edge by relabeling.
+4. The [two outer exclusions](outer/README.md) establish the relaxed bounds. They finish with 2,889 leaves for orbit 38 and 3,209 for orbit 37. The proof from the terminal reduction to the global conclusion checks 14,470 leaves in total.
 
-At the four-graph checkpoint, every triangulation of a minimizing convex hull has twelve degree-five and eleven degree-six vertices. After relabeling, all remaining cases have **60 edges and 36 oriented triangles in common**. The only possible changes are to three diagonals. Write $A$ for replacing 2–6 by 13–17, $B$ for replacing 0–2 by 17–22, and $C$ for replacing 5–7 by 15–18. The numbers in the two index columns are zero-based.
+## Run the verification
 
-| Graph in the minimum-degree-five list | Queue index | Changes |
-|---:|---:|---|
-| 600 | 1755 | None, the reference graph |
-| 800 | 2458 | $A$, excluded in stage 03 |
-| 130 | 3822 | $B$, excluded in stage 02 |
-| 486 | 530 | $B,C$, excluded in stage 04 and the final orbit check |
-
-The [three-patch comparison](families/NEAR.md) covers the candidate exterior with two ordered tests on $t_{2,6}$ and $t_{0,2}$. The [continued proof](continuation/milestones.md) has now excluded all three alternatives. The two labelings in [the disk guide](families/README.md) use the same 43 input pairs. Their coordinate values can represent different physical pairs. The [second-edge comparison](families/SECOND.md) and [binary restrictions](families/open/README.md) narrow the alternatives further.
-
-## Reproduce the checked part
-
-Use a fresh clone or an exported source tree. The reference environment is Linux on Worldstream with AVX-512, GCC 15.3, Python 3.12, NumPy and python-flint. Keep assertions enabled. The verification reads integer certificates and needs no optimization solver.
+From a clean source tree in the [documented Worldstream environment](VERIFICATION.md) run
 
 ~~~bash
-bash reduction.sh audit
-nice -n 12 bash parallel.sh
+bash check.sh
 ~~~
 
-The audit checks recorded data, some initial inequalities and the final combinatorics. The parallel replay regenerates the graphs and reruns the mathematical checks. It creates private scratch directories beside the repository. For a lower worker count run `CORES=12 JOBS=8 bash reduction.sh full` instead. Use [the complete instructions](DISK.md#reproduction-on-worldstream) for the other modes.
+This regenerates the graphs and checks the signed witnesses. The proof relies on the bundled plantri 5.8 source and its filters, the stated mathematical lemmas and the arithmetic implementation. The numerical search that discovered the witnesses is unnecessary for verification.
 
-The [Worldstream run](disk-audit/timed/progress) took 10 minutes 31 seconds for the four-graph reduction. The later [second-edge proof](rapid/logs/second) took 30.7 CPU seconds separately. These timings exclude the continuation beyond the four-graph checkpoint. The cost of the missing exclusions remains undetermined.
-
-The repository includes the numerical certificates in their replayable layout. The [historical notes](HISTORY.md) and [method comparison](STRATEGY.md) describe earlier stages. The current case files take precedence over earlier counts.
+The [case history](MILESTONES.md) records earlier intermediate results. Open-case descriptions in the development notes apply to their respective checkpoints. [The final case table](OPEN.md) supersedes them.

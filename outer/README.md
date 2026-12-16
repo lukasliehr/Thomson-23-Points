@@ -10,9 +10,11 @@ Suppose $v\le485$. Move an edge attaining this minimum to the orbit representati
 
 At each such node keep every inherited restriction, reduce the marked upper endpoint to 485, and impose the [eleven individual floors](../floors/check.log). The [second file](blocks/tails.xz) supplies a complete subdivision for every one of these intersections. All 1,203 continuation leaves have [verified energy excess](logs/tails) greater than $1.42\cdot10^{-6}$. There is no assumption on $u$ beyond the individual floors in that computation. Thus $v>485$.
 
-## Remaining orbit-37 comparison
+## The final orbit-37 comparison
 
-It now suffices to exclude $u\le508$ under $v\ge485$. After relabeling, only the representative of $(2,6)$ needs the upper bound. Its other five images need only the individual lower bound. This condition is still under investigation.
+Suppose $u\le508$. We have proved $v>485$. Move an orbit-37 edge attaining its minimum to the representative $(2,6)$. The [last tree](blocks/case37.xz) imposes an upper bound of 508 on this one product, a lower bound of 485 on all six images of orbit 38, and the eleven individual floors everywhere. In particular it allows the other five products in orbit 37 to vary independently.
+
+All [3,209 leaves](logs/case37) passed with certified excess greater than $7.62\cdot10^{-7}$. This is a complete tree, with no markers for continuations. Consequently $u>508$. Both sufficient conditions for the [coupled theorem](../beyond/README.md) hold. This finishes the global argument.
 
 ## Replay
 

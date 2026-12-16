@@ -77,3 +77,7 @@ The [seven higher-score cases](beyond/logs/march150) use 1,121 new leaves and th
 ## Only one orbit left
 
 The [complete orbit-38 proof](outer/README.md) has 1,686 initial leaves and 1,203 more covering all 280 pending nodes. Therefore $v>485$ for every global minimizer. The [only unresolved condition](OPEN.md) is $u\le508$ on orbit 37.
+
+## Both exterior tests close
+
+The [3,209-leaf comparison](outer/logs/case37) covers the entire remaining case. The [proof overview](PROOF.md) combines the three regions, with 14,470 interval leaves in the part after the terminal reduction. The last step has no unfinished branches. A clean export of [the operative code and certificate tree](https://github.com/lukasliehr/Thomson-23-Points/tree/4536096ad973dddecf3cca77d64c4e58e8be81fc) is the input for the complete verification.
