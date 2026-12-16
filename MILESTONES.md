@@ -81,3 +81,7 @@ The [complete orbit-38 proof](outer/README.md) has 1,686 initial leaves and 1,20
 ## Both exterior tests close
 
 The [3,209-leaf comparison](outer/logs/case37) covers the entire remaining case. The [proof overview](PROOF.md) combines the three regions, with 14,470 interval leaves in the part after the terminal reduction. The last step has no unfinished branches. A clean export of [the operative code and certificate tree](https://github.com/lukasliehr/Thomson-23-Points/tree/4536096ad973dddecf3cca77d64c4e58e8be81fc) is the input for the complete verification.
+
+## Shorter candidate verification
+
+The [optional order of the argument](verification/SHORT.md) uses the outer exclusions first and carries the final strict score bound into the terminal inequalities. It drops a further 366 comparisons. Of 15,870 terminal and exterior leaves, 15,504 suffice. The main run preserves the larger set for verification of the separate intermediate statements.

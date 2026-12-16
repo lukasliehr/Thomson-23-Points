@@ -51,3 +51,7 @@ For the three terminal regions in isolation run `JOBS=8 bash descent/complete.sh
 ## Export a source archive
 
 From a Git checkout run `bash package-disk.sh`. This exports the entire tracked revision with its witnesses and writes a SHA-256 file next to the repository. A directory can be passed as the first argument. Run the verification directly after extracting the archive. The export never depends on untracked files in a research directory.
+
+## A smaller logical schedule
+
+[Reordering the last comparisons](verification/SHORT.md) saves another 366 signed leaves. The rerun of the full pipeline includes the superset of all these comparisons and checks the stronger intermediate statements as well.

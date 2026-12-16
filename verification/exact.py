@@ -77,3 +77,25 @@ for i,n,hist in [(1755,6,{-1:51,4:6,5:6}),(530,2,{-1:55,3:2,4:4,5:2})]:
         D[invariant(E-{(a,b)}|{(x,y)})]+=1
     assert D==hist
     print('Diagonal changes',i,'original',n,'outcomes',sorted(D.items()))
+# The determinant is separately concave on the full product cube.
+from itertools import product
+def determinant_numerator(a,b,c):
+    return 1024**3-1024*(a*a+b*b+c*c)+2*a*b*c
+d=min(determinant_numerator(*p) for p in product([319,828],repeat=3))
+assert d==2865120 and 10000*d>26*1024**3
+print('Full face cube determinant lower bound',d,'/ 2^30')
+import csv
+rows=csv.DictReader((base/'census/degrees.csv').read_text().splitlines())
+allmaps=selected=both=0
+for row in rows:
+    n,n4,n7,n8,num=map(int,(row[k]for k in ('n','n4','n7','n8','count')))
+    if n!=23:continue
+    b=n4+n7+2*n8
+    lower=max(-138933+9604*b+10533*n8,-145589+8228*b+25253*n8,-162582+6371*b+39668*n8)
+    permitted=n8<=3 and b<=[14,13,11,6][n8]
+    if not permitted:assert lower>0
+    allmaps+=num
+    if permitted:selected+=num
+    elif b<=10:both+=num
+assert (allmaps,selected,both)==(748415022,171946087,662273)
+print('Census from degree tuples',allmaps,'retained',selected,'overlap',both)
