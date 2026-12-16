@@ -4,7 +4,7 @@
 
 Use the [candidate graph](../continuation/CLASSIFICATION.md) and [the notation of the joint comparison](../paired/README.md). Let $u$ and $v$ be 1024 times the minimum products in orbits 37 and 38. Let $M$ be the maximum eligible score on orbits 39 through 47, with value zero if none is eligible.
 
-**A global minimizer with $u\ge508$ and $v\ge510$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $510/1024=0.498046875$. In particular, if every chord along a hull edge has length at most one, the minimizer is congruent to the reference. The weak-edge region is still open.
+**A global minimizer with $u\ge508$ and $v\ge485$ is congruent to the isolated reference.** In particular this holds if all 63 hull-edge products are at least $508/1024=0.49609375$. In particular, if every chord along a hull edge has length at most one, the minimizer is congruent to the reference. The weak-edge region is still open.
 
 ## Level 105
 
@@ -34,6 +34,14 @@ Any noncongruent global minimizer must therefore have a hull edge with product b
 ## The next orbit-38 test
 
 [Another 1,233 leaves](logs/second150) rule out $u\ge508$, $485\le v\le510$ under $M\le150$. Indeed, move a minimum orbit-38 edge to its representative, keep all six orbit-37 products at least $508/1024$ and use the higher floors at 150. The [archive](blocks/trigger38-125-150.xz) has the same two streams as the first trigger, with the second-trigger formula for the orbit-37 floor. The [verifier](first.py) checks the marked edge, both floors and all splits. The minimum excess is greater than $1.86\cdot10^{-6}$. Configurations with $M>150$ need separate treatment.
+
+## The next higher-score proof
+
+Under $u\ge483$, $v\ge485$, any competing minimizer must have **$M<150$**. Assume otherwise. Relabel a maximizing eligible edge to its orbit representative. Intersect the earlier higher bound at $[150,420]$ with the [independently proved lower endpoints](../floors/README.md). The last two orbits cannot attain this maximum since $734-622<150$ and $734-611<150$. On the first seven possible orbits one may round the lower endpoints outwards to the earlier vector stored in the [verifier](bridge.py).
+
+There are [1,121 new interval leaves](logs/march150) and three branches whose lower endpoints on all twelve weak products already imply $u\ge508$, $v\ge510$. On each such branch the previous higher-score proof gives $M<125$, contradicting the marked score. In [this archive](blocks/march150.xz) a zero consumes one ordinary 4,952-word record and a one is a reference to that previous bound. The checker verifies both lower bounds before accepting a reference. This use of an earlier result does not require either trigger at the new level.
+
+It follows that **$u\ge508$, $v\ge485$ suffice for congruence**. Indeed, $485\le v\le510$ is excluded by the preceding orbit-38 test and $v\ge510$ is covered by level 125. This leaves [two direct comparisons](../OPEN.md).
 
 ## Replay
 

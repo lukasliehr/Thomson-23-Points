@@ -15,3 +15,4 @@ python3 -B ../first.py 90 105
 python3 -B ../high.py ../blocks/high125.xz
 python3 -B ../first.py 105 125
 python3 -B ../first.py 125 150 38
+python3 -B ../bridge.py march

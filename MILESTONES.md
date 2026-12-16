@@ -69,3 +69,7 @@ The [720-leaf proof](floors/check.log) replaces the 234-leaf checkpoint. Every h
 ## Every competing minimizer needs a chord longer than one
 
 All [799 new leaves](beyond/logs/first125) passed. This [completes level 125](beyond/README.md) and forces $u<508$ or $v<510$ for every competitor. Its longest hull edge would have squared length strictly above $257/256$. The [opposite-vertex geometry](floors/HINGES.md) gives further restrictions where a nonedge has product at least $0.46$.
+
+## Two direct exterior tests
+
+The [seven higher-score cases](beyond/logs/march150) use 1,121 new leaves and three references to the previous level. This proves congruence if $u\ge508$, $v\ge485$. A [shorter descending argument](descent/README.md) eliminates 1,104 repeated interval comparisons from the proof through level 125.

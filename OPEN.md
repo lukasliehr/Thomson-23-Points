@@ -9,7 +9,7 @@ Let $X$ be such a competitor. Work in the stationary sublevel $E(X)\le U=203.930
 All of the following hold simultaneously.
 
 * The convex hull has 42 triangular faces and 63 edges. All products of distinct points are below $.808$, [every hull-edge product is above $400/1024$](floors/README.md), and every nonedge product is below $.5264$.
-* The [extended comparison](beyond/README.md) gives $u<508$ or $v<510$. Consequently $400<1024s_1<510$.
+* The [extended comparison](beyond/README.md) gives $u<508$ or $v<485$. Consequently $400<1024s_1<508$.
 * The [earlier order-statistic result](toward/SECOND.md) gives $1024s_2<576$.
 
 The case of 63 contacts at threshold $.53$ is settled. A contact here means a pair with $t_{ij}\ge.53$. The theorem does not prove that the minimizer must have that many contacts.
@@ -18,14 +18,13 @@ The case of 63 contacts at threshold $.53$ is settled. A contact here means a pa
 
 Use the [previous score definition](paired/README.md) on orbits 39 through 47. For an eligible edge of orbit $k$, the score is $T_k+\beta_k-1024t_e$. Write $M$ for the maximum eligible score, with value zero if none is eligible.
 
-The following three cases suffice. Use the [new individual floors](floors/README.md) on the other edges. These imply $M<245$ by taking the maximum of $T_k+\beta_k-L_k$ for $39\le k\le47$.
+The following two cases suffice. Use the [new individual floors](floors/README.md) on the other edges. These imply $M<245$ by taking the maximum of $T_k+\beta_k-L_k$ for $39\le k\le47$.
 
-| Conditions on $u$ | Conditions on $v$ | Additional necessary condition |
+| Conditions on $u$ | Conditions on $v$ | Marked edge |
 |---|---|---|
-| $400<u<508$ | Any | |
-| $u\ge508$ | $400<v<485$ | |
-| $u\ge508$ | $485\le v<510$ | $M>150$ by the [next orbit-38 test](beyond/logs/second150) |
+| Any | $400<v<485$ | $(0,2)$ in orbit 38 |
+| $400<u<508$ | $v\ge485$ | $(2,6)$ in orbit 37 |
 
-In the first row move a smallest orbit-37 edge to $(2,6)$. In either of the last two rows one can move a smallest orbit-38 edge to $(0,2)$. If a different edge is chosen as the score maximizer and moved to its representative, transport the first representative as well or retain every possible location. The symmetries only relabel a configuration. They do not allow different edges in one orbit to be identified numerically.
+In the second row, $u\ge483$ also implies $M<150$ by the [next higher-score proof](beyond/logs/march150). Move one minimum edge to the indicated representative. If a different edge is later chosen as a score maximizer and moved to its representative, transport the first representative as well or retain every possible location. The symmetries only relabel a configuration. They do not allow different edges in one orbit to be identified numerically.
 
 For an exclusion it suffices to prove $E>U$ in the relevant domain. A separate proof of $E>E(P)$ for the stationary reference $P$, or a proof that the configuration cannot be a global minimum, also suffices. No numerical estimate of the outstanding time follows from the count of these cases.

@@ -2,9 +2,9 @@
 
 **Status — open.** This repository contains a computer-assisted reduction of the Coulomb energy problem on the unit sphere. The proposed minimizer is locally isolated. Establishing global minimality and uniqueness still requires the continuous exclusions below.
 
-[Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md)
+[Proof of the reduction](DISK.md) · [Remaining cases](OPEN.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/) · [Search tools](search/README.md) · [Shorter score proof](descent/README.md)
 
-**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Every different global minimizer would have the candidate graph. Its smallest hull-edge product would lie [above $400/1024$](floors/README.md) and [below $510/1024$](beyond/README.md). Its [second smallest](toward/SECOND.md) would be below $9/16$. For the minimum products $a,b$ in orbits 37 and 38, the [coupled bound](beyond/README.md) also requires $1024a<508$ or $1024b<510$. In particular, **the reference is the only minimizer up to congruence if all hull edges have length at most one**. The longer-edge cases remain open.
+**Latest progress** · [The hull graph is forced](continuation/CLASSIFICATION.md) and [the 63-contact case is proved](toward/README.md). Every different global minimizer would have the candidate graph. Its smallest hull-edge product would lie [above $400/1024$](floors/README.md) and [below $508/1024$](beyond/README.md). Its [second smallest](toward/SECOND.md) would be below $9/16$. For the minimum products $a,b$ in orbits 37 and 38, the [coupled bound](beyond/README.md) also requires $1024a<508$ or $1024b<485$. In particular, **the reference is the only minimizer up to congruence if all hull edges have length at most one**. The longer-edge cases remain open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 

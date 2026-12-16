@@ -1,0 +1,9 @@
+march 150 420 records 1121 recursive calls 3 sha256 756f29a820c111b382f80c857acf7b7e3a52fd0e1ad47959ecef7e65fc2f6953
+proved 39 leaves 518 minimum 1.1505523416666098e-05
+proved 40 leaves 418 minimum 7.79663048344758e-06
+proved 41 leaves 67 minimum 0.000207867392957972
+proved 42 leaves 94 minimum 3.835069074309413e-05
+proved 43 leaves 10 minimum 0.00027892071236035294
+proved 44 leaves 10 minimum 0.00020178378110724518
+proved 45 leaves 4 minimum 5.973553078231214e-05
+PASS march leaves 1121 boxes 665794469 minimum excess 7.79663048344758e-06 CPU 218.042 fallback 0
