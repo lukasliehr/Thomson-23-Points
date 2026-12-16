@@ -1,6 +1,6 @@
 # The Thomson problem for 23 points
 
-[Proof](PROOF.md) · [Verification guide](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [Final comparisons](outer/README.md) · [Milestones](MILESTONES.md)
+[Proof](PROOF.md) · [Verification guide](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [Final comparisons](outer/README.md) · [Milestones](MILESTONES.md) · [Download verified archives](https://github.com/lukasliehr/Thomson-23-Points/releases/tag/n23-cap-verified)
 
 **[The complete verification passed](verification/run/README.md)** on 16 December 2026 in **1 h 4 min 3 s** on Worldstream. The [clean run](verification/run/progress) included all 400 graph partitions and all eight verification stages. This time measures verification from the code and witnesses. It excludes the preceding search for the witnesses.
 
@@ -34,3 +34,7 @@ bash check.sh
 This regenerates the graphs and checks the signed witnesses. The proof relies on the bundled plantri 5.8 source and its filters, the stated mathematical lemmas and the arithmetic implementation. The numerical search that discovered the witnesses is unnecessary for verification.
 
 The [case history](MILESTONES.md) records earlier intermediate results. Open-case descriptions in the development notes apply to their respective checkpoints. [The final case table](OPEN.md) supersedes them.
+
+## Supplementary research
+
+[Additional certificates, proposal code and earlier comparison files](SUPPLEMENTS.md) are available on this branch. The [verified release](https://github.com/lukasliehr/Thomson-23-Points/releases/tag/n23-cap-verified) keeps the proof and replay logs together in their original form.

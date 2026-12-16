@@ -42,4 +42,4 @@ A separate family of 128 files in [ceilings](ceilings/) each has form $[i,a,W]$.
 
 The [final charts](../stage3/remaining/charts.jsonl.xz) take the best certified threshold per graph, including the independent [two earlier conditional bounds](../alternatives/README.md). The result requires a weak edge on 124 of 128 alternatives. All 128 require an edge product strictly below $.545$.
 
-Run `JOBS=8 bash link/replay.sh conditional` on Worldstream for these conditional results. The complete records are now stored in the [compact archive](../rapid/README.md) and verified by `JOBS=8 bash rapid/replay.sh`. The [main entry point](../check.sh) invokes both.
+Run `JOBS=8 bash link/replay.sh conditional` on Worldstream for these conditional results. The complete records are now stored in the [compact archive](../rapid/README.md) and verified by `JOBS=8 bash rapid/replay.sh`. The [main entry point](../check.sh) invokes both. The earlier [249 original certificates](certs/) and [their log](replay.log) can also be exercised with `JOBS=8 bash link/replay.sh`.

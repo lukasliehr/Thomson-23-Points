@@ -1,0 +1,4 @@
+Replay scratch /home/lukas/N23-route/stem38/check.a2wQ1iRu
+sha256 c6fa7d65a615255060c86e11470fb5eb3f9e6754fdc3ba1c9ee41261ee6bb586 trigger38-150-180.xz
+orbit-38 interval 455 485 orbit-37 floor 483 score upper bound 180
+PASS complete leaves 1334 boxes 836225197 minimum excess 9.41288177980225e-06 CPU 337.3585 fallback 0 unresolved 0

@@ -1,4 +1,6 @@
-# Search for further candidate exclusions
+# Numerical discovery for the candidate exclusions
+
+See [the final searches](FINAL.md) for the exterior trees, later score bounds and a short test.
 
 These are optional numerical search tools. [The interval replay](../paired/check.py) is independent of them. The integer proof records for each published case are already in the repository. Numerical optimization and the precise order of visited cells need not be reproduced.
 

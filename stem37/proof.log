@@ -1,0 +1,3 @@
+sha256 35ce02f8673ec25051f0b28a14950f85cabb27a2b8379000daa3b44540794998 trigger37-125-150-m125.xz
+orbit-37 interval 483 508 orbit-38 floor 485 score upper bound 125
+PASS complete leaves 1126 boxes 813553490 minimum excess 3.30609736032272e-07 CPU 414.262 fallback 0 unresolved 0

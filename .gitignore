@@ -22,3 +22,11 @@ __pycache__/
 /search/mtree/
 /search/trees/
 /search/level*.xz
+/search/prefix_cache/
+/search/prefix.xz
+/search/tails.xz
+/search/case37.xz
+/search/march150.xz
+/search/mid150.xz
+/stem37/mtree/
+/stem38/mtree/
