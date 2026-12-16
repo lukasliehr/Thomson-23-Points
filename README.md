@@ -2,7 +2,7 @@
 
 [Proof](PROOF.md) · [Verification guide](VERIFICATION.md) · [Reference coordinates](candidate/reference.txt) · [Final comparisons](outer/README.md) · [Milestones](MILESTONES.md)
 
-**All individual proof stages have passed. A clean combined replay is in progress.** The computer-assisted argument gives a unique minimizing configuration on the unit sphere up to orthogonal transformations and relabeling. Its symmetry group is the rotational group $D_3$ of order six. Reflections exchange the two classes modulo proper rotations.
+**All individual proof stages have passed. A [clean combined replay](verification/run/README.md) is in progress.** The computer-assisted argument gives a unique minimizing configuration on the unit sphere up to orthogonal transformations and relabeling. Its symmetry group is the rotational group $D_3$ of order six. Reflections exchange the two classes modulo proper rotations.
 
 For energy counted over unordered pairs, the result is
 
