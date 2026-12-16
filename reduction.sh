@@ -44,4 +44,5 @@ python3 -B families/strata.py
 python3 -B families/quotient.py
 python3 -B families/filter.py
 python3 -B continuation/refinement.py --lists
+python3 -B continuation/topology.py
 echo "PASS $mode. See families/open/three.json and families/open/tests.json for the two covers."

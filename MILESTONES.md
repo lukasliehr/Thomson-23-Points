@@ -9,3 +9,7 @@ The three possible alternatives require two distinct edge products below 0.55273
 ## Continued exclusions on all three alternatives
 
 [Stage 01](continuation/milestones.md) adds 3,584 verified leaves on graphs 486, 800 and 130. The baseline trees are unchanged. The new streams continue only their unresolved portions.
+
+## Three triangulations on two disjoint quadrilaterals
+
+[Stage 02](continuation/TWO.md) eliminates graph 130. The remaining graphs are 600, 800 and 486. Their actual geometric hulls can have at most two quadrilateral facets. The candidate exterior and the two remaining alternatives are open.

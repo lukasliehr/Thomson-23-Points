@@ -4,7 +4,7 @@
 
 [Proof of the reduction](DISK.md) · [Remaining cases](families/NEAR.md) · [Milestones](MILESTONES.md) · [Verification logs](disk-audit/timed/)
 
-**Latest progress** · [Stage 01](continuation/milestones.md) verifies 3,584 further exclusions within the alternative graphs. The [updated proof streams](continuation/) extend the four-graph result below.
+**Latest progress** · [Three possible triangulations](continuation/TWO.md) remain. Graphs 600, 800 and 486 have 61 common edges and 38 common faces. They differ only on two vertex-disjoint quadrilaterals. [Stages 01 and 02](continuation/milestones.md) add 4,089 interval leaves to the baseline. The candidate exterior and two alternatives remain open.
 
 For 23 distinct unit vectors put $t_{ij}=x_i\cdot x_j$ and
 
@@ -12,15 +12,15 @@ $$E=\sum_{i<j}(2-2t_{ij})^{-1/2}.$$
 
 The [reference solution](candidate/README.md) has energy beginning $203.93019066287853616$. The graph enumeration and certified inequalities apply to stationary configurations with $E\le203.930190663$, including any global minimizer. Completeness of the graph generation relies on plantri 5.8.
 
-## Four possible triangulations
+## Baseline reduction to four possible triangulations
 
-Every triangulation of a minimizing convex hull has twelve degree-five and eleven degree-six vertices. After relabeling, all remaining cases have **60 edges and 36 oriented triangles in common**. The only possible changes are to three diagonals. Write $A$ for replacing 2–6 by 13–17, $B$ for replacing 0–2 by 17–22, and $C$ for replacing 5–7 by 15–18. The numbers in the two index columns are zero-based.
+At the four-graph checkpoint, every triangulation of a minimizing convex hull has twelve degree-five and eleven degree-six vertices. After relabeling, all remaining cases have **60 edges and 36 oriented triangles in common**. The only possible changes are to three diagonals. Write $A$ for replacing 2–6 by 13–17, $B$ for replacing 0–2 by 17–22, and $C$ for replacing 5–7 by 15–18. The numbers in the two index columns are zero-based.
 
 | Graph in the minimum-degree-five list | Queue index | Changes |
 |---:|---:|---|
 | 600 | 1755 | None, the reference graph |
 | 800 | 2458 | $A$ |
-| 130 | 3822 | $B$ |
+| 130 | 3822 | $B$, excluded in stage 02 |
 | 486 | 530 | $B,C$ |
 
 The [three-patch comparison](families/NEAR.md) covers the candidate exterior with two ordered tests on $t_{2,6}$ and $t_{0,2}$. The three alternatives each require a separate exclusion, which can be grouped with these tests. The two labelings in [the disk guide](families/README.md) use the same 43 input pairs. Their coordinate values can represent different physical pairs. The [second-edge comparison](families/SECOND.md) and [binary restrictions](families/open/README.md) narrow the alternatives further.

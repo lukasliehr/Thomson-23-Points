@@ -11,3 +11,7 @@ All three streams were [replayed](logs/check01) from the packed integers. A tota
 | 130 | 1,190 | $157/65536$ | $37/16777216$ |
 
 All three alternatives still have unresolved regions. The two exterior comparisons on the candidate remain open.
+
+## Stage 02
+
+[Graph 130 is excluded in full](TWO.md). Its remaining 72 conjunctions were covered by 505 leaves, verified in 101.23 CPU seconds. [The resulting chart](two.json.xz) uses two disjoint quadrilaterals.
