@@ -1,5 +1,0 @@
-530 486 [(0, 2), (5, 7)] [(15, 18), (17, 22)] edges retained 61
-1755 600 [] [] edges retained 63
-2458 800 [(2, 6)] [(13, 17)] edges retained 62
-3822 130 [(0, 2)] [(17, 22)] edges retained 62
-PASS at most two changes in an alternative labeling of every graph, with the same 43 input pairs

@@ -1,32 +1,21 @@
+# Lean build output and downloaded dependencies
+.lake/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
 __pycache__/
 *.pyc
-*.so
-*.o
-*.partial
-*.tmp
-**/check.????????/
-**/scanner.????????/
-**/run.????????/
-/rapid/stream.cpp
-/rapid/tight.cpp
-/rapid/careful.cpp
-/rapid/audit
-/universal/face
-/jet/memo/
-/jet/logs/
-/jet/trees/
-/jet/records/
-/jet/solo/
-/jet/inputs/
-/search/roots/
-/search/mtree/
-/search/trees/
-/search/level*.xz
-/search/prefix_cache/
-/search/prefix.xz
-/search/tails.xz
-/search/case37.xz
-/search/march150.xz
-/search/mid150.xz
-/stem37/mtree/
-/stem38/mtree/
+.DS_Store
+
+# The data modules of the certificates are unpacked from Certificates/*/*.tar.xz into
+# LeanCode/T23 by Certificates/unpack.py. The file LeanCode/T23/.gitignore lists them.

@@ -1,8 +1,0 @@
-Replay scratch /home/lukas/N23-route/stage3/check.2n5qagIv
-atan encloses long-double values at 60003 test points
-broad 219 proofs
-broad.1 PASS 55 minimum gap 0.00794712 boxes 16618154 + 795040 CPU 21.0033
-broad.3 PASS 54 minimum gap 0.00640543 boxes 16125680 + 782354 CPU 21.2226
-broad.2 PASS 55 minimum gap 0.00153869 boxes 16759788 + 801546 CPU 22.3941
-broad.0 PASS 55 minimum gap 0.0083731 boxes 16144646 + 799614 CPU 22.547
-certificates 219 min 0.00153869 faces 65648268 pairs 3178554 CPU 87.167

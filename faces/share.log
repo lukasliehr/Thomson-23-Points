@@ -1,6 +1,0 @@
-Degree 11 target 0
-Matrices, hinge weight and other pairs passed. 53 boxes
-boxes 100000 stack 7 sec 5.1
-boxes 200000 stack 10 sec 10.1
-boxes 300000 stack 7 sec 14.97
-PASS universal edge polynomial. Boxes 349743

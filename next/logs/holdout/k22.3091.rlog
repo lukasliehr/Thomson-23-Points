@@ -1,9 +1,0 @@
-D 6 29 1 21 5 2
-D 7 62 2 58 2 0
-D 8 86 0 84 2 0
-D 9 79 0 79 0 0
-D 10 64 0 64 0 0
-D 11 38 0 38 0 0
-D 12 12 0 12 0 0
-D 13 6 0 6 0 0
-tested 376 passed 373 left 3 counts 362 9 2 mean calls 9.07 mean CPU 255.74us CPU 0.0962

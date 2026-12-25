@@ -1,3 +1,0 @@
-PASS arc, inclination, empty triangles and hinge lower bound
-mode 0 t>=.193 pass nodes=352215 depth=97
-mode 1 t>=.498 pass nodes=2325 depth=45

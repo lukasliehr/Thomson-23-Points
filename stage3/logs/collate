@@ -1,9 +1,0 @@
-original 5384 4 base corrected 4724 coupled extra 21
-extended 332 new 254
-regular 20 new 11
-net open 378
-provisional margins of open cases [(-16, 1), (-14, 4), (-13, 2), (-12, 4), (-11, 6), (-10, 9), (-9, 11), (-8, 18), (-7, 24), (-6, 32), (-5, 36), (-4, 52), (-3, 79), (-2, 65), (-1, 24), (0, 11)]
-profiles Counter({(1, 1, 0): 112, (0, 1, 0): 51, (1, 0, 0): 48, (2, 1, 0): 43, (2, 2, 0): 29, (1, 2, 0): 25, (0, 0, 0): 18, (2, 0, 0): 17, (0, 2, 0): 16, (3, 2, 0): 8, (3, 1, 0): 6, (3, 0, 0): 4, (3, 3, 0): 1})
-base margin 1.509e-06 CPU 2206.07231 accepted CPU 2137.63974
-packing plain 4724
-packing opp 21

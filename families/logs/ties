@@ -1,6 +1,0 @@
-530 eligible 4 adjacent 0 max independent 2 targets Counter({2458: 2, 3822: 2})
-1755 eligible 12 adjacent 0 max independent 3 targets Counter({2458: 6, 3822: 6})
-2458 eligible 2 adjacent 0 max independent 2 targets Counter({530: 1, 1755: 1})
-3822 eligible 4 adjacent 0 max independent 3 targets Counter({3822: 2, 530: 1, 1755: 1})
-All simultaneous flat facets are quadrilaterals, at most three
-PASS flip constraints 4 keys

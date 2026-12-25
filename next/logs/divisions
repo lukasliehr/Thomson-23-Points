@@ -1,4 +1,0 @@
-tested 5 closed 5 left 0 nodes 237 positive leaves 121 empty 0 maxdepth 6 calls 13548 CPU 0.5250
-tested 89 closed 89 left 0 nodes 7059 positive leaves 3532 empty 1 maxdepth 12 calls 435003 CPU 15.0769
-tested 1444 closed 1162 left 282 nodes 57234 positive leaves 26044 empty 0 maxdepth 6 calls 3328820 CPU 103.9659
-tested 282 closed 0 left 282 nodes 5558 positive leaves 0 empty 0 maxdepth 6 calls 1066224 CPU 37.0414

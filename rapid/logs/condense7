@@ -1,7 +1,0 @@
-trees 5 leaves 517
-leaves 100 /  517 CPU 26.42
-leaves 200 /  517 CPU 54.927
-leaves 300 /  517 CPU 83.94
-leaves 400 /  517 CPU 115.438
-leaves 500 /  517 CPU 152.303
-done Counter({0: 508, 1: 8, 3: 1}) 160.238

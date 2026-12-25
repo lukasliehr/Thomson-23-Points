@@ -1,4 +1,0 @@
-PASS two disjoint patches [{'rim': [2, 17, 6, 13], 'zero': [2, 6], 'one': [13, 17]}, {'rim': [11, 20, 21, 15], 'zero': [11, 21], 'one': [15, 20]}] codes [0, 3] depth 6
-530 eligible 0 simultaneous 0
-1755 eligible 0 simultaneous 0
-PASS maximum quadrilateral facets 0

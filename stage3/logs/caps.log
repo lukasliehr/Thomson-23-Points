@@ -1,3 +1,0 @@
-Replay scratch /home/lukas/N23-route/deliver/extraction.bw8LHzak/N23-global/link/check.TSi8wNMj
-PASS conditional 128 profiles [(500, 6), (516, 63), (528, 27), (541, 26), (550, 2), (558, 3), (586, 1)] margin 4.130909927902e-06 CPU 63.8318
-PASS conditional trees 2 leaves 10 CPU 9.864360000000001

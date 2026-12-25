@@ -1,3 +1,0 @@
-prefix leaves 1686 continuations 280 sha256 721a2174135507880df667fcac4cf4b5ba23070393afc390523bff7e2ebb4e21
-tails leaves 1203 continuations 0 sha256 874e27cae594544fa7f8eac9f893d97b1363e649e4c6da53587f787eb802238a
-PASS tails leaves 1203 boxes 630995585 minimum excess 1.4268682653195684e-06 CPU 197.9359 fallback 0

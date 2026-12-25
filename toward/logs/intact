@@ -1,5 +1,0 @@
-sha256 88dc082ccd30d194b04f7452becd5957f828b496c1b37d19870da4ed46c23990
-PASS 37 under score 90 292 leaves 7.45026437609652e-06 excess 235918714 boxes 75.81348 CPU
-PASS 37 above score 90 270 leaves 2.554794206410802e-06 excess 123123197 boxes 36.12968 CPU
-PASS 38 above score 105 48 leaves 0.0002539504987444372 excess 21578228 boxes 5.96876 CPU
-PASS extra all-strong leaves 610 minimum 2.554794206410802e-06 fallback 0

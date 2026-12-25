@@ -1,9 +1,0 @@
-mid 125 150 records 1051 recursive calls 3 sha256 d69457ad3ddcb893766d4a0f36fc724860eb4372b4e0cd363ef287fef9410c42
-proved 39 leaves 502 minimum 2.099092880847307e-06
-proved 40 leaves 310 minimum 1.0293469613564801e-05
-proved 41 leaves 78 minimum 8.026875869315824e-05
-proved 42 leaves 122 minimum 3.881886169576628e-05
-proved 43 leaves 13 minimum 0.00032722849346011857
-proved 44 leaves 16 minimum 7.252853690964394e-06
-proved 45 leaves 10 minimum 0.00024413166715842017
-PASS mid leaves 1051 boxes 465530233 minimum excess 2.099092880847307e-06 CPU 138.2693 fallback 0

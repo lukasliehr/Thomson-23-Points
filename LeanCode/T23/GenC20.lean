@@ -1,0 +1,82 @@
+import T23.GenRoot
+import T23.GenUnit
+import T23.GenZero
+import T23.GenC20U0
+import T23.GenC20U1
+
+/-! # Class 20: the hull of a minimizer is excluded by the test with nine labels, or it is a hull of the list, or its mirror image -/
+
+set_option maxRecDepth 100000
+set_option Elab.async false
+namespace T23.Gen.C20
+open Hull27 Finset
+
+theorem good : goodHulls HH nH 0 = true := by decide +kernel
+theorem h28 : ∀ k, cn N k ≤ 23 := by
+  intro k; unfold cn N; rcases k - 4 with _ | _ | _ | _ | _ <;> simp
+theorem e0 : encB w0_14 (stV R0 (cn N)) = true := by decide +kernel
+theorem a0_0 : Closes C0 J w0_0 b0_0 h0_0 := unit_shut u0_0 trivial
+theorem a0_1 : Closes C0 J w0_1 b0_1 h0_1 := unit_shut u0_1 ⟨a0_0, trivial⟩
+theorem a0_2 : Closes C0 J w0_2 b0_2 h0_2 := unit_shut u0_2 trivial
+theorem a0_3 : Closes C0 J w0_3 b0_3 h0_3 := unit_shut u0_3 trivial
+theorem a0_4 : Closes C0 J w0_4 b0_4 h0_4 := unit_shut u0_4 ⟨a0_1, a0_2, a0_3, trivial⟩
+theorem a0_5 : Closes C0 J w0_5 b0_5 h0_5 := unit_shut u0_5 ⟨a0_4, trivial⟩
+theorem a0_6 : Closes C0 J w0_6 b0_6 h0_6 := unit_shut u0_6 ⟨a0_5, trivial⟩
+theorem a0_7 : Closes C0 J w0_7 b0_7 h0_7 := unit_shut u0_7 trivial
+theorem a0_8 : Closes C0 J w0_8 b0_8 h0_8 := unit_shut u0_8 ⟨a0_7, trivial⟩
+theorem a0_9 : Closes C0 J w0_9 b0_9 h0_9 := unit_shut u0_9 trivial
+theorem a0_10 : Closes C0 J w0_10 b0_10 h0_10 := unit_shut u0_10 trivial
+theorem a0_11 : Closes C0 J w0_11 b0_11 h0_11 := unit_shut u0_11 ⟨a0_10, trivial⟩
+theorem a0_12 : Closes C0 J w0_12 b0_12 h0_12 := unit_shut u0_12 ⟨a0_8, a0_9, a0_11, trivial⟩
+theorem a0_13 : Closes C0 J w0_13 b0_13 h0_13 := unit_shut u0_13 trivial
+theorem a0_14 : Closes C0 J w0_14 b0_14 h0_14 := unit_shut u0_14 ⟨a0_6, a0_12, a0_13, trivial⟩
+theorem c0 : (⟨R0, C0⟩ : Stage).Closed J N := closed_shut e0 h28 a0_14
+theorem a1_0 : Closes C0 J w1_0 b1_0 h1_0 := unit_shut u1_0 trivial
+theorem a1_1 : Closes C0 J w1_1 b1_1 h1_1 := unit_shut u1_1 trivial
+theorem a1_2 : Closes C0 J w1_2 b1_2 h1_2 := unit_shut u1_2 trivial
+theorem a1_3 : Closes C0 J w1_3 b1_3 h1_3 := unit_shut u1_3 ⟨a1_0, a1_1, a1_2, trivial⟩
+theorem a1_4 : Closes C0 J w1_4 b1_4 h1_4 := unit_shut u1_4 trivial
+theorem a1_5 : Closes C0 J w1_5 b1_5 h1_5 := unit_shut u1_5 ⟨a1_4, trivial⟩
+theorem a1_6 : Closes C0 J w1_6 b1_6 h1_6 := unit_shut u1_6 trivial
+theorem a1_7 : Closes C0 J w1_7 b1_7 h1_7 := unit_shut u1_7 ⟨a1_6, trivial⟩
+theorem a1_8 : Closes C0 J w1_8 b1_8 h1_8 := unit_shut u1_8 ⟨a1_3, a1_5, a1_7, trivial⟩
+theorem a1_9 : Closes C0 J w1_9 b1_9 h1_9 := unit_shut u1_9 ⟨a1_8, trivial⟩
+theorem c1 : (⟨R1, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a1_9
+theorem a2_0 : Closes C0 J w2_0 b2_0 h2_0 := unit_shut u2_0 trivial
+theorem a2_1 : Closes C0 J w2_1 b2_1 h2_1 := unit_shut u2_1 ⟨a2_0, trivial⟩
+theorem a2_2 : Closes C0 J w2_2 b2_2 h2_2 := unit_shut u2_2 ⟨a2_1, trivial⟩
+theorem a2_3 : Closes C0 J w2_3 b2_3 h2_3 := unit_shut u2_3 ⟨a2_2, trivial⟩
+theorem c2 : (⟨R2, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a2_3
+theorem a3_0 : Closes C0 J w3_0 b3_0 h3_0 := unit_shut u3_0 trivial
+theorem a3_1 : Closes C0 J w3_1 b3_1 h3_1 := unit_shut u3_1 trivial
+theorem a3_2 : Closes C0 J w3_2 b3_2 h3_2 := unit_shut u3_2 ⟨a3_0, a3_1, trivial⟩
+theorem a3_3 : Closes C0 J w3_3 b3_3 h3_3 := unit_shut u3_3 trivial
+theorem a3_4 : Closes C0 J w3_4 b3_4 h3_4 := unit_shut u3_4 ⟨a3_2, a3_3, trivial⟩
+theorem c3 : (⟨R3, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a3_4
+theorem a4_0 : Closes C0 J w4_0 b4_0 h4_0 := unit_shut u4_0 trivial
+theorem c4 : (⟨R4, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a4_0
+theorem a5_0 : Closes C0 J w5_0 b5_0 h5_0 := unit_shut u5_0 trivial
+theorem c5 : (⟨R5, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a5_0
+theorem a6_0 : Closes C0 J w6_0 b6_0 h6_0 := unit_shut u6_0 trivial
+theorem a6_1 : Closes C0 J w6_1 b6_1 h6_1 := unit_shut u6_1 ⟨a6_0, trivial⟩
+theorem c6 : (⟨R6, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a6_1
+theorem a7_0 : Closes C0 J w7_0 b7_0 h7_0 := unit_shut u7_0 trivial
+theorem c7 : (⟨R7, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a7_0
+theorem a8_0 : Closes C0 J w8_0 b8_0 h8_0 := unit_shut u8_0 trivial
+theorem c8 : (⟨R8, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a8_0
+theorem a9_0 : Closes C0 J w9_0 b9_0 h9_0 := unit_shut u9_0 trivial
+theorem c9 : (⟨R9, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a9_0
+theorem a10_0 : Closes C0 J w10_0 b10_0 h10_0 := unit_shut u10_0 trivial
+theorem c10 : (⟨R10, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a10_0
+theorem a11_0 : Closes C0 J w11_0 b11_0 h11_0 := unit_shut u11_0 trivial
+theorem c11 : (⟨R11, C0⟩ : Stage).Closed J N := closed_shut (encR_ok e0 rfl (by decide +kernel)) h28 a11_0
+def Q0 : List (List ℕ) := [R0, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11]
+theorem q0 : Shuts J N C0 Q0 := .cons c0 (.cons c1 (.cons c2 (.cons c3 (.cons c4 (.cons c5 (.cons c6 (.cons c7 (.cons c8 (.cons c9 (.cons c10 (.cons c11 (.nil))))))))))))
+theorem search : Search J C00 N :=
+  roots_ok (rh := 4) (R := Q0) tabOk_C00 (q0)
+    (by decide +kernel) (by norm_num) (by norm_num) (by decide)
+/-- **The hull of a minimizer of this class is one of the hulls of the list.** -/
+theorem among (h07 : Known) : Among HH nH 2 0 := search_zero h07 search good rfl rfl none9_noH
+
+end T23.Gen.C20
+#print axioms T23.Gen.C20.among

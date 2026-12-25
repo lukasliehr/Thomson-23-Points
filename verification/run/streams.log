@@ -1,4 +1,0 @@
-band 0-6 parts 64 matching intermediate and final streams 448 matching final keys 5391
-band 7-10 parts 144 matching intermediate and final streams 1008 matching final keys 212
-band 11-14 parts 192 matching intermediate and final streams 1344 matching final keys 0
-PASS 2800 streams and the two regular-graph files

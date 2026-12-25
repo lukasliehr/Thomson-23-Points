@@ -1,6 +1,0 @@
-Reusing the previously verified stages through 3
-proved 04 530 d1ba6d67983da72f9b798659563f029cc9a67e121f826e1c3aaaee8315e2a678 2395 5.149733501852434e-07 1719663926 439.58745 0
-530 open 25 intersection 19 mass 473/274877906944
-2458 open 0 intersection 0 mass 0
-3822 open 0 intersection 0 mass 0
-PASS cumulative with reused prefix 7785 additional leaves, remaining queue keys [530, 1755]

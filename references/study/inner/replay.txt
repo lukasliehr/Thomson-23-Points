@@ -1,3 +1,0 @@
-PASS N=18. Gram halfwidth 0.032, penalty 0.003, sigma < 0.99.
-For the enclosed stationary root P and aligned Y,
-E(Y) - E(P) >= 0.003 sum_{i<j} Delta_ij^2 + 0.0005 ||Y-P||_F^2.
